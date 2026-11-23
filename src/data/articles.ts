@@ -7108,4 +7108,115 @@ export const articles = [
 <\/script>
     `,
   },
+  {
+    id: 62,
+    title: "ทำไมอาคารราชการชอบใช้แผ่นอะคูสติก?",
+    slug: "ทำไมอาคารราชการชอบใช้แผ่นอะคูสติก",
+    excerpt: "ทำไมอาคารราชการหลายแห่งเลือกใช้แผ่นอะคูสติก (ฝ้าอะคูสติก) บนโครงทีบาร์ สรุปเหตุผลหลัก ทั้งเรื่องเสียงก้อง การดูแล และความคุ้มค่า",
+    image: "/articles/article62.webp",
+    date: "2026-11-23",
+    readTime: "3",
+    content: `
+<p style="font-size:28px; font-weight:700;">ทำไมอาคารราชการชอบใช้แผ่นอะคูสติก?</p>
+<p>สวัสดีครับ ถ้าเคยไปติดต่อที่อาคารราชการ ลองแหงนมองเพดานดูครับ หลายแห่งจะเห็นฝ้าแผ่นสี่เหลี่ยมวางบนโครงทีบาร์ ผิวหน้ามีลายรูเล็กๆ นั่นคือแผ่นอะคูสติก (ฝ้าอะคูสติก) ครับ แล้วทำไมอาคารราชการถึงเลือกใช้กันเยอะ? บทความนี้สรุปเหตุผลหลักๆ ให้ครับ</p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">1. คนมาติดต่อเยอะ</strong>
+<p>โถงรับบริการประชาชนมีคนนั่งรอพร้อมกันจำนวนมาก ทั้งเสียงคุย เสียงเรียกคิว เสียงประกาศ ถ้าพื้น ผนัง และฝ้าเป็นผิวแข็งทั้งหมด เสียงจะสะท้อนไปมาจนก้อง ยิ่งก้องคนก็ยิ่งพูดดังขึ้น สุดท้ายฟังเสียงเรียกคิวไม่ชัด แผ่นอะคูสติกบนฝ้าช่วยดูดซับเสียงสะท้อน ทำให้โถงไม่ก้อง ฟังเสียงประกาศได้ชัดขึ้นครับ</p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">2. ห้องประชุมมีการใช้งานบ่อย</strong>
+<p>หน่วยงานราชการมีการประชุมแทบทุกวัน ตั้งแต่ห้องประชุมเล็กไปจนถึงหอประชุมใหญ่ ถ้าห้องก้อง คนที่นั่งแถวหลังจะฟังผู้พูดไม่ชัด การใช้แผ่นอะคูสติกบนฝ้าช่วยให้เสียงพูดคมชัด ประชุมได้ไม่เหนื่อยฟังครับ</p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">3. ดูแลง่าย ยกแผ่นเปลี่ยนได้ทีละแผ่น</strong>
+<p>แผ่นอะคูสติกส่วนใหญ่ติดตั้งแบบวางบนโครงทีบาร์ เวลาช่างต้องขึ้นไปซ่อมแอร์ สายไฟ หรือท่อเหนือฝ้า ก็ยกแผ่นขึ้นได้เลย ไม่ต้องรื้อฝ้า แผ่นไหนเปื้อนหรือเสียหายก็เปลี่ยนเฉพาะแผ่นนั้น เหมาะกับอาคารที่ใช้งานต่อเนื่องหลายปีครับ และระบบฝ้าเพดานของอาคารราชการมักจะเป็นฝ้าระบบทีบาร์ด้วยครับ</p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">4. ราคาต่อตารางเมตรคุ้มค่า</strong>
+<p>อาคารราชการมักมีพื้นที่ใหญ่ <a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">แผ่นฝ้าอะคูสติก</a>แบบใยแร่มีราคาต่อตารางเมตรไม่สูง ติดตั้งบนโครงทีบาร์ได้เร็ว จึงคุ้มค่าเมื่อทำพื้นที่ใหญ่ และเป็นอีกเหตุผลที่วัสดุนี้นิยมใช้ทั้งในงานราชการและอาคารสาธารณะครับ</p>
+<p>อ่านข้อดีข้อเสียของแผ่นอะคูสติกเพิ่มเติมได้ที่ <a href="/articles/ข้อดีข้อเสียแผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">ข้อดี ข้อเสีย แผ่นอะคูสติก</a></p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ห้องในอาคารราชการที่นิยมใช้</strong>
+<table style="width:100%; border-collapse:collapse; font-size:14px; margin:16px 0;">
+  <thead>
+    <tr>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">พื้นที่</th>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">ปัญหาเสียง</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background:#eef2f7;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">โถงรับบริการประชาชน</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">เสียงคุยกับเสียงเรียกคิว</td>
+    </tr>
+    <tr style="background:#f8f9fc;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ห้องประชุม</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ฟังผู้พูดไม่ชัด และมักมีการประชุมบ่อย</td>
+    </tr>
+    <tr style="background:#eef2f7;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">หอประชุม / ห้องอเนกประสงค์</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">เพดานสูง เสียงก้องนาน ทำให้เวลาปราศรัยฟังลำบาก</td>
+    </tr>
+    <tr style="background:#f8f9fc;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ห้องทำงาน / ส่วนสำนักงาน</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">เสียงคุยโทรศัพท์รบกวนกันหรือเสียงคุยงาน</td>
+    </tr>
+    <tr style="background:#eef2f7;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ทางเดิน / โถงลิฟต์</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">เสียงเดิน เสียงคุยสะท้อนยาว</td>
+    </tr>
+  </tbody>
+</table>
+<p>อยากรู้ว่ามีพื้นที่แบบไหนอีกบ้าง อ่านต่อได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a> ส่วนงานโรงเรียน อ่านได้ที่ <a href="/articles/ฝ้าอะคูสติกในโรงเรียน" style="color:#1a73e8; text-decoration:underline;">ฝ้าอะคูสติกทำไมถึงใช้ในโรงเรียนเยอะ?</a></p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<p><strong>Q:</strong> อาคารเก่าที่จะรีโนเวท เปลี่ยนเป็นแผ่นอะคูสติกได้ไหม?<br /><strong>A:</strong> ได้ครับ ถ้าฝ้าเดิมเป็นโครงทีบาร์ ให้เช็คขนาดช่องโครงเดิมก่อนว่าตรงกับขนาดแผ่นที่จะสั่ง ส่งรูปและขนาดมาให้ทีมงานช่วยดูได้ครับ</p>
+<p> </p>
+<p><strong>Q:</strong> แผ่นอะคูสติกช่วยกันเสียงระหว่างห้องได้ไหม?<br /><strong>A:</strong> ไม่ได้ครับ แผ่นอะคูสติกช่วยลดเสียงก้องในห้อง ถ้าต้องการกันเสียงข้ามห้อง ต้องทำผนังกั้นถึงใต้พื้นชั้นบนและใส่ฉนวนร่วมด้วย</p>
+<p> </p>
+<p><strong>Q:</strong> ห้องน้ำในอาคารราชการ ใช้แผ่นอะคูสติกได้ไหม?<br /><strong>A:</strong> ไม่แนะนำครับ แผ่นอะคูสติกแบบใยแร่ไม่ถูกกับความชื้น ห้องน้ำควรใช้ฝ้ายิปซั่มทนชื้นแทนครับ</p>
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ผลงานอาคารราชการที่ผ่านมา</strong>
+<p>ไคสแตนดาร์ดได้มีโอกาสจัดส่งแผ่นอะคูสติกให้กับงานอาคารราชการมาแล้วหลายโครงการ อาทิ มหาวิทยาลัย ที่ว่าการอำเภอ และโรงเรียน ตัวอย่างผลงานดังภาพด้านล่างครับ</p>
+<div style="display:flex; flex-wrap:wrap; gap:12px; margin:16px 0;">
+  <img src="/articles/article62-1.webp" alt="จัดส่งแผ่นอะคูสติกถึงหน้าอาคารราชการ" style="flex:1 1 200px; max-width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px;" />
+  <img src="/articles/article62-2.webp" alt="แผ่นอะคูสติกที่จัดส่งถึงภายในอาคารราชการ" style="flex:1 1 200px; max-width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px;" />
+  <img src="/articles/article62-3.webp" alt="กองแผ่นอะคูสติกที่จัดส่งถึงหน้าอาคารสำหรับงานราชการ" style="flex:1 1 200px; max-width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px;" />
+</div>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">มีงานอาคารราชการหรืองานโครงการที่ต้องใช้แผ่นอะคูสติก?</p>
+  <p style="color:#fff; margin:0 0 12px;">ส่งขนาดพื้นที่มาทาง LINE ทีมงานไคสแตนดาร์ดช่วยแนะนำรุ่นและคำนวณจำนวนแผ่นให้ครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "อาคารเก่าที่จะรีโนเวท เปลี่ยนเป็นแผ่นอะคูสติกได้ไหม?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ได้ครับ ถ้าฝ้าเดิมเป็นโครงทีบาร์ ให้เช็คขนาดช่องโครงเดิมก่อนว่าตรงกับขนาดแผ่นที่จะสั่ง ส่งรูปและขนาดมาให้ทีมงานช่วยดูได้ครับ" }
+    },
+    {
+      "@type": "Question",
+      "name": "แผ่นอะคูสติกช่วยกันเสียงระหว่างห้องได้ไหม?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ไม่ได้ครับ แผ่นอะคูสติกช่วยลดเสียงก้องในห้อง ถ้าต้องการกันเสียงข้ามห้อง ต้องทำผนังกั้นถึงใต้พื้นชั้นบนและใส่ฉนวนร่วมด้วย" }
+    },
+    {
+      "@type": "Question",
+      "name": "ห้องน้ำในอาคารราชการ ใช้แผ่นอะคูสติกได้ไหม?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ไม่แนะนำครับ แผ่นอะคูสติกแบบใยแร่ไม่ถูกกับความชื้น ห้องน้ำควรใช้ฝ้ายิปซั่มทนชื้นแทนครับ" }
+    }
+  ]
+}
+<\/script>
+    `,
+  },
 ];
