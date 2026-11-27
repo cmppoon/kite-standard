@@ -7219,4 +7219,154 @@ export const articles = [
 <\/script>
     `,
   },
+  {
+    id: 63,
+    title: "เล่นเกมยังไงไม่ให้รบกวนเพื่อนบ้าน?",
+    slug: "เล่นเกมยังไงไม่ให้รบกวนเพื่อนบ้าน",
+    excerpt: "เล่นเกมแล้วเสียงทะลุไปบ้านข้าง ๆ หรือห้องอื่น? มาดู 2 วิธีแก้ที่ผนัง ทั้งกรุฉนวนกันเสียง SCG Zoundblock และติดแผ่นซับเสียง PET พร้อมข้อดีข้อเสีย",
+    image: "/articles/article63.webp",
+    date: "2026-11-27",
+    readTime: "4",
+    content: `
+<p style="font-size:28px; font-weight:700;">เล่นเกมยังไงไม่ให้รบกวนเพื่อนบ้าน?</p>
+
+<p>ช่วงนี้เกมเมอร์หลายท่าน น่าจะเจอเสียงเหล่าคุณแม่บ้านตำหนิกันบ้าง ทั้งเสียงลำโพง เสียงเกม บทความนี้จะเหล่าพ่อบ้านแก้ปัญหา ไม่ให้เสียงทะลุไปห้องอื่นหรือเพื่อนบ้านกันครับ</p>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ทำไมเสียงเล่นเกมทะลุผนัง</strong>
+<p>เวลาเล่นเกม เสียงที่ออกจากห้องมีหลายแบบ ทั้งเสียงลำโพง เสียงปืน และเสียงระเบิดในเกม เสียงพวกนี้กระทบผนังตลอดเวลา ถ้าผนังกันเสียงได้ไม่ดี เสียงก็ทะลุไปถึงอีกฝั่งได้ง่าย</p>
+<p>ผนังที่เสียงทะลุง่าย มักเป็นแบบนี้</p>
+<p><strong>ผนังเบาที่ข้างในกลวง</strong> — ผนังยิปซั่มหรือผนังเบาที่ไม่ได้ใส่ฉนวนข้างใน ตรงกลางเป็นช่องว่าง เสียงจึงผ่านไปอีกฝั่งได้ง่าย</p>
+<p><strong>ผนังที่ติดกับบ้านหรือห้องข้าง ๆ โดยตรง</strong> — เช่น ทาวน์เฮาส์ ห้องแถว คอนโด หรือห้องในบ้านที่ใช้ผนังร่วมกัน เสียงจากฝั่งเราไปถึงอีกฝั่งในระยะใกล้มาก</p>
+<p>วิธีเช็คง่าย ๆ คือลองเคาะผนัง ถ้าเคาะแล้วเสียงโปร่ง ๆ แปลว่าข้างในน่าจะกลวง ผนังแบบนี้คือจุดที่ควรแก้ก่อน</p>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">วิธีที่ 1: ทำผนังเบาแล้วกรุ SCG Zoundblock</strong>
+<p>วิธีนี้แก้ที่ตัวผนังโดยตรง คือสร้างผนังเบาขึ้นมา แล้วใส่ฉนวนกันเสียง <a href="/products/ฉนวนกันเสียง-scg-cylence-zoundblock-s050-600x1200x50มม" style="color:#1a73e8; text-decoration:underline;">SCG Cylence Zoundblock</a> กรุช่องว่างข้างในผนัง ฉนวนจะช่วยลดเสียงที่เข้าและออกจากห้อง เสียงเกมจึงไปถึงบ้านข้าง ๆ น้อยลง</p>
+<p>ขั้นตอนคร่าว ๆ มีแบบนี้</p>
+<p><strong>1. ทำโครงผนังเบา</strong> — ตั้งโครงผนังชิดกับผนังเดิมฝั่งที่ติดเพื่อนบ้าน</p>
+<p><strong>2. กรุ Zoundblock ให้เต็มช่อง</strong> — ใส่ฉนวนให้เต็มช่องว่างในโครง ไม่เว้นช่องโหว่ เพราะเสียงจะลอดผ่านช่องที่เหลือได้</p>
+<p><strong>3. ปิดผิวผนัง</strong> — ปิดแผ่นยิปซั่มทับ แล้วทำสีหรือตกแต่งได้ตามปกติ</p>
+<img src="/articles/article63-1.webp" alt="ฉนวนกันเสียง SCG Cylence Zoundblock สำหรับกรุในผนังเบา" style="width:100%; max-width:600px; height:auto; display:block; margin:16px auto; border-radius:6px;" />
+<p>ถ้าผนังเดิมเป็นผนังเบาอยู่แล้ว ก็เปิดแผ่นด้านหนึ่งออก กรุ Zoundblock เข้าไป แล้วปิดกลับได้เช่นกัน</p>
+<p>นอกจากเรื่องเสียง Zoundblock ยังทนไฟ ไม่ลามไฟ และทนความชื้น ไม่ขึ้นรา เหมาะกับผนังในบ้าน ห้องนอน และคอนโด อ่านเรื่องฉนวนเพิ่มได้ที่ <a href="/articles/ฉนวนใยหินคืออะไร" style="color:#1a73e8; text-decoration:underline;">ฉนวนใยหินคืออะไร</a></p>
+<div style="background:#fff4e5; border:1px solid #f5c26b; border-radius:6px; padding:12px 16px; margin:12px 0; color:#1a1a1a;"><strong>ข้อเสีย:</strong> ต้องทำผนังขึ้นมาใหม่อีกชั้น เสียพื้นที่และมีงานก่อสร้าง ซึ่งหลายคนไม่สะดวก</div>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">วิธีที่ 2: ไม่อยากสร้างผนังใหม่ ใช้แผ่นซับเสียง PET</strong>
+<p>ถ้าไม่อยากสร้างผนังใหม่เพราะกินเนื้อที่ห้อง หรืออยู่คอนโดที่ทำผนังใหม่ไม่สะดวก ติดแผ่นซับเสียง PET บนผนังเดิมได้เลย</p>
+<p>แผ่นซับเสียงช่วยลดเสียงก้องในห้อง ห้องจะเงียบลง ได้ยินเสียงเกมชัดขึ้นโดยไม่ต้องเปิดดังเท่าเดิม เมื่อเปิดเสียงเบาลง เสียงที่ออกไปหาเพื่อนบ้านก็น้อยลงตาม</p>
+<p>จุดที่ควรติดก่อน</p>
+<p><strong>ผนังฝั่งที่ติดเพื่อนบ้าน</strong> — เป็นฝั่งที่มีปัญหามากที่สุด</p>
+<p><strong>ผนังด้านหลังลำโพงและหลังโต๊ะเกม</strong> — เป็นจุดที่เสียงกระทบแรงที่สุด</p>
+<img src="/articles/article63-2.webp" alt="แผ่นซับเสียง PET หลายสีติดบนผนัง" style="width:100%; max-width:400px; height:auto; display:block; margin:16px auto; border-radius:6px;" />
+<p>ข้อดีอีกอย่างคือแผ่น PET มีหลายสีหลายแบบ ใช้ตกแต่งห้องเกมได้ด้วย และถ้าติดเป็นจุดเล็ก ๆ ก็ติดเองได้ รวมถึงใช้คัตเตอร์ตัดแต่งเองสะดวก</p>
+<p>แต่แผ่นซับเสียง <strong>ไม่ได้กันเสียงทะลุผนังโดยตรง</strong> เป็นการแก้ทางอ้อม ถ้าเสียงยังทะลุเยอะ ต้องใช้วิธีที่ 1</p>
+<p>ดูแผ่นซับเสียง PET ได้ที่ <a href="/products/category/แผ่นซับเสียง" style="color:#1a73e8; text-decoration:underline;">หมวดแผ่นซับเสียง</a></p>
+<div style="background:#fff4e5; border:1px solid #f5c26b; border-radius:6px; padding:12px 16px; margin:12px 0; color:#1a1a1a;"><strong>ข้อเสีย:</strong> ผลลัพธ์เสียงทะลุจะน้อยกว่า Zoundblock เพราะจุดเด่นหลักของแผ่นโพลีเอสเตอร์คือลดเสียงสะท้อนมากกว่าเสียงทะลุ</div>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ใช้ 2 วิธีคู่กัน ได้ผลดีที่สุด</strong>
+<p>ถ้ามีพื้นที่และงบพอ ทำผนังเบากรุ Zoundblock ก่อน แล้วติดแผ่นซับเสียง PET ทับด้านในห้อง Zoundblock ช่วยลดเสียงที่ทะลุผนัง ส่วนแผ่น PET ช่วยลดเสียงก้องในห้อง ได้ทั้งห้องที่เงียบ และไม่กวนเพื่อนบ้าน</p>
+<p>ใครที่แคสเกมหรือคุยไมค์บ่อย การลดก้องยังช่วยให้เสียงไมค์ชัดขึ้นด้วย อ่านต่อที่ <a href="/articles/ห้องเล่นเกมใช้อะไรทำผนังฝ้า" style="color:#1a73e8; text-decoration:underline;">ห้องเล่นเกม แคสเกม ใช้อะไรทำผนังและฝ้าดี?</a></p>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เลือกวิธีไหนดี ดูจากบ้านของคุณ</strong>
+<table style="width:100%; border-collapse:collapse; font-size:14px;">
+  <thead>
+    <tr>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">วิธี</th>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">ข้อดี</th>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">ข้อเสีย</th>
+      <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">เหมาะกับ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background:#eef2f7;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ผนังเบา + Zoundblock</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ลดเสียงทะลุผนังได้โดยตรง ทนไฟ ทนชื้น ไม่ขึ้นรา</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ต้องทำผนังใหม่อีกชั้น เสียพื้นที่ มีงานก่อสร้าง</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">บ้านเดี่ยว ทาวน์เฮาส์ ที่รีโนเวทห้องได้</td>
+    </tr>
+    <tr style="background:#f8f9fc;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">แผ่นซับเสียง PET</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ติดบนผนังเดิม ไม่เสียพื้นที่ ลดเสียงก้อง หลายสีหลายแบบ ติดเองได้ ใช้คัตเตอร์ตัดได้</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ลดเสียงทะลุได้น้อยกว่า Zoundblock</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">คอนโด ห้องเช่า ห้องเล็ก</td>
+    </tr>
+    <tr style="background:#eef2f7;">
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ใช้คู่กัน</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ได้ผลดีที่สุด ห้องเงียบ ไม่กวนเพื่อนบ้าน เสียงไมค์ชัด</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ต้องมีพื้นที่และงบพอ</td>
+      <td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ห้องเกม ห้องแคสเกมจริงจัง</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<p><strong>Q:</strong> ติดแผ่นซับเสียงอย่างเดียวพอไหม?<br /><strong>A:</strong> ช่วยได้ทางอ้อม เพราะลดก้องจนไม่ต้องเปิดเสียงดัง แต่ไม่ได้กันเสียงทะลุผนังโดยตรง ถ้าเสียงยังทะลุเยอะ ต้องใช้ฉนวนกันเสียงอย่าง <a href="/products/ฉนวนกันเสียง-scg-cylence-zoundblock-s050-600x1200x50มม" style="color:#1a73e8; text-decoration:underline;">SCG Cylence Zoundblock</a></p>
+<p> </p>
+<p><strong>Q:</strong> อยู่คอนโด สร้างผนังใหม่ไม่ได้ ทำยังไงดี?<br /><strong>A:</strong> ติดแผ่นซับเสียง PET บนผนังเดิม และย้ายลำโพงออกห่างจากผนังที่ติดห้องข้าง ๆ ส่วนการสร้างผนังใหม่ ควรถามนิติบุคคลก่อนทำ</p>
+<p> </p>
+<p><strong>Q:</strong> เสียงทะลุไปห้องอื่นในบ้านเดียวกัน แก้แบบเดียวกันไหม?<br /><strong>A:</strong> ใช่ ทำผนังเบากรุ Zoundblock ระหว่างห้อง หรือถ้าไม่อยากเสียพื้นที่ ใช้แผ่นซับเสียง PET ลดก้องแทน</p>
+<p> </p>
+<p><strong>Q:</strong> ติดแผ่นซับเสียง PET ต้องใช้ช่างไหม?<br /><strong>A:</strong> ถ้าติดเป็นจุดเล็ก ๆ เช่น หลังโต๊ะเกม ติดเองได้ ถ้าติดเต็มผนังหรือหลายห้อง ใช้ช่างจะได้งานเรียบร้อยกว่า</p>
+
+<p>&nbsp;</p>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">อยากให้ห้องเกมเงียบลง ไม่กวนห้องข้าง ๆ?</p>
+  <p style="color:#fff; margin:0 0 12px;">สอบถามเรื่องแผ่นซับเสียงและฉนวนกันเสียงที่เหมาะกับห้องของคุณได้ทาง LINE</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none;">ติดต่อสอบถามได้เลย →</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ติดแผ่นซับเสียงอย่างเดียวพอไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ช่วยได้ทางอ้อม เพราะลดก้องจนไม่ต้องเปิดเสียงดัง แต่ไม่ได้กันเสียงทะลุผนังโดยตรง ถ้าเสียงยังทะลุเยอะ ต้องใช้ฉนวนกันเสียงอย่าง SCG Cylence Zoundblock"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "อยู่คอนโด สร้างผนังใหม่ไม่ได้ ทำยังไงดี?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ติดแผ่นซับเสียง PET บนผนังเดิม และย้ายลำโพงออกห่างจากผนังที่ติดห้องข้าง ๆ ส่วนการสร้างผนังใหม่ ควรถามนิติบุคคลก่อนทำ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "เสียงทะลุไปห้องอื่นในบ้านเดียวกัน แก้แบบเดียวกันไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ใช่ ทำผนังเบากรุ Zoundblock ระหว่างห้อง หรือถ้าไม่อยากเสียพื้นที่ ใช้แผ่นซับเสียง PET ลดก้องแทน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ติดแผ่นซับเสียง PET ต้องใช้ช่างไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าติดเป็นจุดเล็ก ๆ เช่น หลังโต๊ะเกม ติดเองได้ ถ้าติดเต็มผนังหรือหลายห้อง ใช้ช่างจะได้งานเรียบร้อยกว่า"
+      }
+    }
+  ]
+}
+<\/script>
+    `,
+  },
 ];
