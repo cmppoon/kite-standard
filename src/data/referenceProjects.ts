@@ -196,4 +196,19 @@ export const referenceProjects: ReferenceProject[] = [
     image: "/reference/ref36.webp",
     caption: "จัดส่งแผ่นอะคูสติก ณ บ้านพักบางแค",
   },
+    {
+    id: 37,
+    image: "/reference/ref37.webp",
+    caption: "ส่งแผ่นอะคูสติกบังใบ ณ การไฟฟ้าสุพรรณบุรี",
+  },
+  {
+    id: 38,
+    image: "/reference/ref38.webp",
+    caption: "ส่งแผ่นอะคูสติก ณ สถานีตำรวจนครบาลทุ่งสองห้อง",
+  },
+  {
+    id: 39,
+    image: "/reference/ref39.webp",
+    caption: "ส่งแผ่นอะคูสติก ณ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง",
+  },
 ];
