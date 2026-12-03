@@ -2541,10 +2541,10 @@ export const articles = [
 
 <strong style="font-size:17px; display:block; margin:1rem 0 0.5rem;">3. การใช้งานและเรื่องเสียง</strong>
 <p>ห้องที่ฝ้าสูงและกว้าง เสียงจะก้องเป็นธรรมชาติ ถ้าเป็นห้องประชุม ห้องเรียน คาเฟ่ ร้านอาหาร ต้องคิดเรื่องเสียงก้องตั้งแต่ตอนออกแบบเลย ใครยังไม่แน่ใจว่าพื้นที่ไหนจำเป็นต้องใช้ฝ้าอะคูสติก ไคสบอยมีบทความเรื่องนี้แยกไว้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก ครับ</p>
-<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #ddd; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
   <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
   <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
-  <span style="background:#333; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
 </a>
 
 <strong style="font-size:17px; display:block; margin:1rem 0 0.5rem;">4. แสงสว่าง</strong>
@@ -2572,10 +2572,10 @@ export const articles = [
 <p>&nbsp;</p>
 
 <strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบฝ้าอะคูสติก ขนาดและสเปก</strong>
-<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #ddd; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
   <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
   <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
-  <span style="background:#333; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
 </a>
 
 <p>&nbsp;</p>
