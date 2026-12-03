@@ -1790,71 +1790,87 @@ export const articles = [
     date: "2026-04-30",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 1rem;">ฝ้าอะคูสติก ฉาบเรียบได้ไหม? คำถามที่ช่างถามบ่อยที่สุด</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 1rem;">ฝ้าอะคูสติก ฉาบเรียบได้ไหม? คำถามที่ช่างถามบ่อยที่สุด</p>
 
 <p>หนึ่งในคำถามยอดฮิตครับ สำหรับคำถามนี้ โดยเฉพาะช่วงที่เพิ่งเริ่มติดตั้งฝ้าอะคูสติกเป็นครั้งแรก ตอบได้เลยครับว่า "ได้" แต่มีกระบวนการติดตั้งและข้อควรระวังที่ต่างฝ้าอะคูสติกแบบทีบาร์ครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ทำไมถึงมีคนอยากฉาบเรียบ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมถึงมีคนอยากฉาบเรียบ</strong>
 
 <p>เป็นเหตุผลที่เข้าใจได้เลยครับว่าเจ้าของโครงการหลายๆ คนก็ไม่ชอบให้เห็นโครงฝ้า การติดตั้งแบบฉาบเรียบจึงเป็นอีกหนึ่งคำถามที่หลายๆ ท่านสอบถามมาครับ ซึ่งมาถึงตรงนี้ไคสบอยตอบให้เลยครับว่าได้ แต่การติดตั้งต่างกับฝ้าฉาบเรียบปกติทั่วไป เพราะตัววัสดุนั้นไม่ได้แข็งเท่าแผ่นยิปซั่มครับ ดังนั้นการติดตั้งจึงมีความต่างกับฝ้ายิปซั่มทั่วไปครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกทำงานยังไง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกทำงานยังไง</strong>
 
 <p>ฝ้าอะคูสติกไม่ได้ "ดูดซับเสียง" ด้วยความหนาหรือน้ำหนักเพียงอย่างเดียว แต่ทำงานด้วย <strong>โครงสร้างผิวและรูพรุน</strong> ครับ เสียงที่วิ่งเข้ามากระทบผิวฝ้า จะถูกดักจับเข้าไปในรูหรือเนื้อวัสดุที่มีความพรุน พลังงานเสียงถูกแปลงเป็นความร้อนเล็กน้อยและสลายไปภายในวัสดุ ผลที่ได้คือเสียงสะท้อนในห้องลดลง ค่า NRC (Noise Reduction Coefficient) ก็คือค่าที่แสดงถึงค่าลดเสียงสะท้อนในห้องนั่นเองครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">วิธีการติดตั้ง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">วิธีการติดตั้ง</strong>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">1. ทำความสะอาดและทากาว</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">1. ทำความสะอาดและทากาว</strong>
 <p>เริ่มจากการเช็ดทำความสะอาดฝ้าเดิมไม่ให้มีฝุ่น จากนั้นให้ "ทากาวที่หลังแผ่นอะคูสติก" ให้ทั่ว และต้องมีฝ้ายิปซั่มเดิมอยู่ ไม่แนะนำให้ติดกับโครงเหมือนกับฝ้าปกติครับ เพราะอาจทำให้แผ่นแอ่นหรือยึดไม่อยู่</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">2. วางแผ่นให้ชิดกัน</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2. วางแผ่นให้ชิดกัน</strong>
 <p>เพื่อความสวยงาม ให้เกิดรอยต่อระหว่างแผ่นน้อยที่สุดเท่าที่จะทำได้ ต้องวางแผ่นให้ชิดกันมากที่สุด ยิ่งฝ้ามีความสูงมากรอยต่อก็ยิ่งมองได้ยากขึ้นครับ</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">3. ยิงแม็กเสริมมุม</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">3. ยิงแม็กเสริมมุม</strong>
 <p>เมื่อแปะแผ่นเข้าที่แล้ว ให้ใช้ "แม็กยิงเก็บมุมทั้ง 4 ด้าน" เพื่อเป็นการเสริมแรงยึด แข็งแรง ไม่แนะนำให้ใช้สกรูยึดเพราะอาจทำให้ไม่เรียบเนียนได้ครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังในการติดตั้งฝ้าอะคูสติก</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังในการติดตั้งฝ้าอะคูสติก</strong>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">1. อย่าทาสีทับหนาเกินไป</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">1. อย่าทาสีทับหนาเกินไป</strong>
 <p>หากจำเป็นต้องทาสีทับหน้า สีบางชนิดก็อุดรูพรุนได้เหมือนกันถ้าทาหลายชั้นหรือใช้สีเนื้อข้น ควรระมัดระวังและทาให้บางที่สุดเท่าที่จะทำได้ครับ</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">2. ระวังความชื้นสะสม</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2. ระวังความชื้นสะสม</strong>
 <p>ฝ้าอะคูสติกที่มีรูพรุนดูดซับความชื้นได้ง่าย ถ้าติดตั้งในพื้นที่ชื้นโดยไม่มีการระบายอากาศที่ดีพอ อาจเกิดเชื้อราในระยะยาวครับ</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">3. ห้ามใช้น้ำฉีดทำความสะอาดโดยตรง</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">3. ห้ามใช้น้ำฉีดทำความสะอาดโดยตรง</strong>
 <p>การทำความสะอาดควรใช้แปรงนุ่มปัดเบาๆ หรือเครื่องดูดฝุ่น ไม่ควรใช้น้ำหรือน้ำยาเคมีฉีดโดยตรงครับ</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">4. ตรวจสอบโครงรับให้แน่นก่อนติดตั้ง</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">4. ตรวจสอบโครงรับให้แน่นก่อนติดตั้ง</strong>
 <p>โครงเคร่าฝ้าต้องรับน้ำหนักได้เพียงพอและระยะห่างถูกต้องตามสเปกครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
-<p><strong>Q: ติดตั้งกับโครงซีลายโดยตรงได้เลยมั้ย?</strong><br />ไม่แนะนำอย่างยิ่งครับ เพราะมีโอกาสสูงที่แผ่นจะเสียหายจากการเจาะสกรูเข้าเนื้อแผ่น และคุณสมบัติการลดเสียงสะท้อนจากแผ่นฝ้าอะคูสติกอาจลดลงได้</p>
-
-<p>&nbsp;</p>
-
-<p><strong>Q: ควรใช้แผ่นอะคูสติกความหนาเท่าไหร่ในการติดตั้งฉาบเรียบ?</strong><br />ขนาดยอดนิยมเป็น 12 มม. ครับ แต่หากต้องการเพิ่มการลดเสียงสะท้อนสามารถใช้ 14 หรือ 16 มิลได้ครับ เพียงแต่ต้องใช้ขนาดความหนาเดียวกันทั่วทั้งผืน ไม่ฉะนั้นฝ้าจะไม่เรียบเนียนไปด้วยกันครับ</p>
+<p><strong>Q:</strong> ติดตั้งกับโครงซีลายโดยตรงได้เลยมั้ย?<br /><strong>A:</strong> ไม่แนะนำอย่างยิ่งครับ เพราะมีโอกาสสูงที่แผ่นจะเสียหายจากการเจาะสกรูเข้าเนื้อแผ่น และคุณสมบัติการลดเสียงสะท้อนจากแผ่นฝ้าอะคูสติกอาจลดลงได้</p>
 
 <p>&nbsp;</p>
 
-<p><strong>Q: ห้องแบบไหนควรใช้แผ่นอะคูสติกฉาบเรียบ?</strong><br />สามารถใช้ได้กับทุกพื้นที่ครับ แต่แนะนำให้ใช้กับห้องที่มีความสูงมากกว่า 3 เมตร เพราะทำให้เห็นรอยต่อของแผ่นฝ้าได้ยาก และดูเนียนกว่ามากครับ ดูเพิ่มเติมได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#333; text-decoration:underline;">พื้นที่แบบไหนที่เหมาะกับฝ้าอะคูสติก</a></p>
+<p><strong>Q:</strong> ควรใช้แผ่นอะคูสติกความหนาเท่าไหร่ในการติดตั้งฉาบเรียบ?<br /><strong>A:</strong> ขนาดยอดนิยมเป็น 12 มม. ครับ แต่หากต้องการเพิ่มการลดเสียงสะท้อนสามารถใช้ 14 หรือ 16 มิลได้ครับ เพียงแต่ต้องใช้ขนาดความหนาเดียวกันทั่วทั้งผืน ไม่ฉะนั้นฝ้าจะไม่เรียบเนียนไปด้วยกันครับ</p>
 
 <p>&nbsp;</p>
 
-<div style="background:#f9f9f9; border-left:4px solid #333; padding:16px 20px; margin-top:24px;">
-  <p style="font-weight:600; margin:0 0 8px;">ปรึกษาก่อนติดตั้ง ประหยัดกว่าแก้ทีหลัง</p>
-  <p style="margin:0 0 12px;">ไม่แน่ใจว่าแผ่นไหนเหมาะกับงาน หรืออยากได้คำแนะนำก่อนสั่ง ทักมาหาไคสบอยได้เลยครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#333; color:#fff; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+<p><strong>Q:</strong> ห้องแบบไหนควรใช้แผ่นอะคูสติกฉาบเรียบ?<br /><strong>A:</strong> สามารถใช้ได้กับทุกพื้นที่ครับ แต่แนะนำให้ใช้กับห้องที่มีความสูงมากกว่า 3 เมตร เพราะทำให้เห็นรอยต่อของแผ่นฝ้าได้ยาก และดูเนียนกว่ามากครับ ดูเพิ่มเติมได้ที่ พื้นที่แบบไหนที่เหมาะกับฝ้าอะคูสติก</p>
+
+<p>&nbsp;</p>
+
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<p>&nbsp;</p>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">ปรึกษาก่อนติดตั้ง ประหยัดกว่าแก้ทีหลัง</p>
+  <p style="color:#fff; margin:0 0 12px;">ไม่แน่ใจว่าแผ่นไหนเหมาะกับงาน หรืออยากได้คำแนะนำก่อนสั่ง ทักมาหาไคสบอยได้เลยครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -1900,97 +1916,114 @@ export const articles = [
     date: "2026-05-02",
     readTime: "6",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 1rem;">ช่องเซอร์วิสคืออะไร? เรื่องควรรู้ก่อนติดตั้งฝ้าเพดาน</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 1rem;">ช่องเซอร์วิสคืออะไร? เรื่องควรรู้ก่อนติดตั้งฝ้าเพดาน</p>
 
 <p>หลายคนที่กำลังจะติดตั้งฝ้าเพดาน ไม่ว่าจะเป็นบ้าน ออฟฟิศ หรือสำนักงาน มักจะเจอคำว่า "ช่องเซอร์วิส" แต่หลายคนยังไม่รู้ว่ามันคืออะไร ทำไมต้องมี (แต่บางที่ลืมใส่เลยก็มีนะครับ) วันนี้ไคสบอยจะมาเคลียร์ให้ฟังครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ช่องเซอร์วิสคืออะไร?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ช่องเซอร์วิสคืออะไร?</strong>
 
 <p>ช่องเซอร์วิสหรือภาษาอังกฤษเรียกว่า Access Panel ครับ คือช่องเปิดบนฝ้าเพดานที่ออกแบบมาให้สามารถเปิด-ปิดได้ เพื่อใช้เข้าถึงระบบงานต่างๆ ที่ซ่อนอยู่เหนือฝ้า เช่น ระบบไฟฟ้า ระบบปรับอากาศ ระบบประปา หรือสายทั่วไป จะติดตั้งในตำแหน่งที่ต้องเข้าไปบำรุงรักษาบ่อยๆ พูดง่ายๆ คือ "ประตูเล็กๆ บนฝ้าเพดาน" ที่ช่างซ่อมบำรุงสามารถเปิดเข้าไปทำงานได้โดยไม่ต้องรื้อฝ้าทั้งห้อง</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าเพดานต้องมีช่องเซอร์วิส?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าเพดานต้องมีช่องเซอร์วิส?</strong>
 
 <p>หลายคนคิดว่าฝ้าเพดานเรียบๆ ถ้ามีช่องที่เห็นรอยต่อมันอาจจะไม่สวย แต่ความจริงคือ ถ้าไม่มีช่องเซอร์วิส เวลาเกิดปัญหาขึ้นมา ค่าซ่อมจะแพงกว่าและเผลอๆ การเก็บงานอาจจะทำให้ฝ้าเละอีกครับ</p>
 
 <p>จุดที่จำเป็นต้องมีช่องเซอร์วิส:</p>
 
-<ul>
-  <li><strong>เหนือเครื่องปรับอากาศ (AHU/FCU)</strong> — ต้องล้างคอยล์ เช็ค Drain น้ำทิ้ง หรือตรวจสอบท่อแอร์</li>
-  <li><strong>ใกล้งานระบบไฟฟ้า</strong> — เผื่อต้องเช็ควงจรหรือเดินสายเพิ่ม</li>
-  <li><strong>เหนือท่อน้ำหรือท่อหลัก</strong> — กรณีท่อแตกหรือต้องปิดน้ำฉุกเฉิน สามารถเข้าไปดูแลได้ทันที</li>
-  <li><strong>จุดติดตั้งระบบดับเพลิง</strong> — เพื่อสามารถเข้าไปซ่อม</li>
-  <li><strong>เหนือฝ้าที่มีระบบ Network/CCTV</strong> — เผื่อเดินสายเพิ่มในอนาคต</li>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>เหนือเครื่องปรับอากาศ (AHU/FCU)</strong> — ต้องล้างคอยล์ เช็ค Drain น้ำทิ้ง หรือตรวจสอบท่อแอร์</li>
+  <li style="margin:0.4rem 0;"><strong>ใกล้งานระบบไฟฟ้า</strong> — เผื่อต้องเช็ควงจรหรือเดินสายเพิ่ม</li>
+  <li style="margin:0.4rem 0;"><strong>เหนือท่อน้ำหรือท่อหลัก</strong> — กรณีท่อแตกหรือต้องปิดน้ำฉุกเฉิน สามารถเข้าไปดูแลได้ทันที</li>
+  <li style="margin:0.4rem 0;"><strong>จุดติดตั้งระบบดับเพลิง</strong> — เพื่อสามารถเข้าไปซ่อม</li>
+  <li style="margin:0.4rem 0;"><strong>เหนือฝ้าที่มีระบบ Network/CCTV</strong> — เผื่อเดินสายเพิ่มในอนาคต</li>
 </ul>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ขนาดมาตรฐานที่ใช้กันบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ขนาดมาตรฐานที่ใช้กันบ่อย</strong>
 
 <p>ขนาดช่องเซอร์วิสที่นิยมในงานก่อสร้างไทย:</p>
 
-<ul>
-  <li><strong>30 x 30 ซม.</strong> — ขนาดเล็ก เหมาะสำหรับเช็คหรือจุดเล็กๆ</li>
-  <li><strong>45 x 45 ซม.</strong> — ขนาดมาตรฐาน ใช้กันมากที่สุด คนเอื้อมมือเข้าทำงานได้สะดวก มักใช้ในคอนโด</li>
-  <li><strong>60 x 60 ซม.</strong> — ตรงกับขนาดฝ้า T-bar พอดี ใช้บ่อยในงานห้างสรรพสินค้าเนื่องจากมีขนาดใหญ่</li>
-  <li><strong>60 x 120 ซม. ขึ้นไป</strong> — สำหรับช่างต้องเข้าไปทำงานทั้งตัว เช่น เหนือ AHU หรือในโรงพยาบาล</li>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>30 x 30 ซม.</strong> — ขนาดเล็ก เหมาะสำหรับเช็คหรือจุดเล็กๆ</li>
+  <li style="margin:0.4rem 0;"><strong>45 x 45 ซม.</strong> — ขนาดมาตรฐาน ใช้กันมากที่สุด คนเอื้อมมือเข้าทำงานได้สะดวก มักใช้ในคอนโด</li>
+  <li style="margin:0.4rem 0;"><strong>60 x 60 ซม.</strong> — ตรงกับขนาดฝ้า T-bar พอดี ใช้บ่อยในงานห้างสรรพสินค้าเนื่องจากมีขนาดใหญ่</li>
+  <li style="margin:0.4rem 0;"><strong>60 x 120 ซม. ขึ้นไป</strong> — สำหรับช่างต้องเข้าไปทำงานทั้งตัว เช่น เหนือ AHU หรือในโรงพยาบาล</li>
 </ul>
 
 <p><em>Tip จากไคสบอย:</em> ถ้าไม่แน่ใจขนาด แนะนำ 45x45 ซม. เป็นค่ามาตรฐานและเป็นค่าที่นิยมมากที่สุด</p>
 
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบช่องเซอร์วิส ขนาดและสเปก</strong>
+<a href="/products/category/ช่องเซอร์วิส" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ช่องเซอร์วิส/ช่องเซอร์วิส%2045x45.webp" alt="ช่องเซอร์วิสชนิดธรรมดา 45x45" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ช่องเซอร์วิส</strong><span style="font-size:14.5px; color:#666;">ชนิดธรรมดาและทนชื้น 30x30 / 45x45 / 60x60 ซม. หนา 9 มม. และขนาด 60x120 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกใช้ช่องเซอร์วิสแบบไหน?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกใช้ช่องเซอร์วิสแบบไหน?</strong>
 
 <p>มาถึงคำถามที่หลายคนสงสัย — ถ้าฝ้าเป็นแผ่นอะคูสติก จะใส่ช่องเซอร์วิสยังไงให้ไม่เสียทั้งความสวยงามและประสิทธิภาพการกันเสียง?</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">กรณีที่ 1: ฝ้า T-bar อะคูสติก (ฝ้าทีบาร์)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">กรณีที่ 1: ฝ้า T-bar อะคูสติก (ฝ้าทีบาร์)</strong>
 
-<p>ข่าวดีคือ ฝ้า T-bar ไม่ต้องใช้ช่องเซอร์วิสแยกเลย! เพราะ<a href="/products/category/แผ่นอะคูสติก">แผ่นอะคูสติก</a>ทุกแผ่นถอดวางบนโครง T-bar ได้อยู่แล้ว ช่างแค่ดันแผ่นขึ้น ยกออกมา ก็เข้าไปทำงานได้ทันที ไคสบอยแนะนำให้มาร์กตำแหน่งบริการไว้ เช่น สติกเกอร์เล็กๆ ที่มุมแผ่น เพื่อให้ช่างรู้ว่าแผ่นไหนคือจุดเข้าถึงระบบ จะไม่ต้องเปลี่ยนแผ่นทุกครั้งที่เซอร์วิส</p>
+<p>ข่าวดีคือ ฝ้า T-bar ไม่ต้องใช้ช่องเซอร์วิสแยกเลย! เพราะแผ่นอะคูสติกทุกแผ่นถอดวางบนโครง T-bar ได้อยู่แล้ว ช่างแค่ดันแผ่นขึ้น ยกออกมา ก็เข้าไปทำงานได้ทันที ไคสบอยแนะนำให้มาร์กตำแหน่งบริการไว้ เช่น สติกเกอร์เล็กๆ ที่มุมแผ่น เพื่อให้ช่างรู้ว่าแผ่นไหนคือจุดเข้าถึงระบบ จะไม่ต้องเปลี่ยนแผ่นทุกครั้งที่เซอร์วิส</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">กรณีที่ 2: ฝ้าฉาบเรียบที่บุแผ่นอะคูสติก</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">กรณีที่ 2: ฝ้าฉาบเรียบที่บุแผ่นอะคูสติก</strong>
 
 <p>แบบนี้ต้องใช้ช่องเซอร์วิสเหมือนกับฝ้าฉาบเรียบทั่วไป สิ่งที่ไคสบอยแนะนำที่สุดคือสั่งทำพิเศษครับ เนื่องจากถ้าหน้างานทำประยุกต์เองอาจเสียหายได้ เนื่องจากแผ่นมีความเปราะครับ</p>
 
-<p>ถ้ายังไม่แน่ใจว่าพื้นที่ของคุณเหมาะกับฝ้าอะคูสติกหรือไม่ อ่านเพิ่มเติมที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<p>ถ้ายังไม่แน่ใจว่าพื้นที่ของคุณเหมาะกับฝ้าอะคูสติกหรือไม่ อ่านเพิ่มเติมที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ข้อผิดพลาดที่พบบ่อย (อย่าทำพลาด!)</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อผิดพลาดที่พบบ่อย (อย่าทำพลาด!)</strong>
 
-<ol>
-  <li><strong>ขนาดเล็กเกินไป</strong> — ใส่ 30x30 ทั้งที่ต้องเข้าไปทำงานล้างคอยล์ ช่างเอามือเข้าไม่ได้</li>
-  <li><strong>ตำแหน่งไม่ตรงกับจุดที่ทำงาน</strong> — ตอนแบบดีแต่ตอนติดตั้งเลื่อนตำแหน่ง สุดท้ายเปิดช่องไปก็ไม่เจออะไรให้ซ่อม</li>
-  <li><strong>ลืมเผื่อโครงรับน้ำหนัก</strong> — โดยเฉพาะช่องใหญ่ ต้องเสริมโครงพิเศษไม่งั้นฝ้าอาจตกได้</li>
-  <li><strong>ใช้ช่องเซอร์วิสคุณภาพต่ำ</strong> — ใช้มือดันแล้วแตกหัก</li>
+<ol style="list-style:decimal; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>ขนาดเล็กเกินไป</strong> — ใส่ 30x30 ทั้งที่ต้องเข้าไปทำงานล้างคอยล์ ช่างเอามือเข้าไม่ได้</li>
+  <li style="margin:0.4rem 0;"><strong>ตำแหน่งไม่ตรงกับจุดที่ทำงาน</strong> — ตอนแบบดีแต่ตอนติดตั้งเลื่อนตำแหน่ง สุดท้ายเปิดช่องไปก็ไม่เจออะไรให้ซ่อม</li>
+  <li style="margin:0.4rem 0;"><strong>ลืมเผื่อโครงรับน้ำหนัก</strong> — โดยเฉพาะช่องใหญ่ ต้องเสริมโครงพิเศษไม่งั้นฝ้าอาจตกได้</li>
+  <li style="margin:0.4rem 0;"><strong>ใช้ช่องเซอร์วิสคุณภาพต่ำ</strong> — ใช้มือดันแล้วแตกหัก</li>
 </ol>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
-<h3>Q: ช่องเซอร์วิสขนาดเท่าไหร่ที่นิยมใช้?</h3>
-<p>A: ขนาด 45x45 ซม. คือมาตรฐานที่ใช้บ่อยสุดในงานทั่วไป ส่วนอาคารเช่นห้าง โรงพยาบาล นิยมใช้ฝ้า T-bar ขนาด 60x60 ซม.</p>
-
-<p>&nbsp;</p>
-
-<h3>Q: ใช้ช่องเซอร์วิสแบบฝ้าฉาบเรียบในระบบทีบาร์ได้ไหม?</h3>
-<p>A: ไม่ได้ครับ ช่องเซอร์วิสแต่ละแบบออกแบบมาเฉพาะระบบฝ้านั้นๆ ช่องเซอร์วิสทั่วไปนั้นไม่ได้ออกแบบมาใช้กับระบบทีบาร์</p>
+<p><strong>Q:</strong> ช่องเซอร์วิสขนาดเท่าไหร่ที่นิยมใช้?<br /><strong>A:</strong> ขนาด 45x45 ซม. คือมาตรฐานที่ใช้บ่อยสุดในงานทั่วไป ส่วนอาคารเช่นห้าง โรงพยาบาล นิยมใช้ฝ้า T-bar ขนาด 60x60 ซม.</p>
 
 <p>&nbsp;</p>
 
-<h3>Q: ฝ้าอะคูสติกใช้ช่องเซอร์วิสรุ่นไหนดี?</h3>
-<p>A: ถ้าเป็นฝ้า T-bar อะคูสติก ไม่ต้องใช้ช่องเซอร์วิสแยกเลย ถอดแผ่นได้ทุกจุด แต่ถ้าเป็นฝ้าฉาบเรียบที่บุแผ่นอะคูสติก แนะนำให้สั่งทำเฉพาะ เพื่อลวดลายของแผ่นอะคูสติกจะได้ต่อกันเป็นผืนและแข็งแรงกว่า</p>
+<p><strong>Q:</strong> ใช้ช่องเซอร์วิสแบบฝ้าฉาบเรียบในระบบทีบาร์ได้ไหม?<br /><strong>A:</strong> ไม่ได้ครับ ช่องเซอร์วิสแต่ละแบบออกแบบมาเฉพาะระบบฝ้านั้นๆ ช่องเซอร์วิสทั่วไปนั้นไม่ได้ออกแบบมาใช้กับระบบทีบาร์</p>
 
 <p>&nbsp;</p>
 
-<div style="background:#f9f9f9; border-left:4px solid #333; padding:16px 20px; margin-top:24px;">
-  <p style="font-weight:600; margin:0 0 8px;">โครงการใช้ช่องเซอร์วิสอยู่? ปรึกษาไคสบอยได้เลย!</p>
-  <p style="margin:0 0 12px;">ช่วยแนะนำขนาด ตำแหน่ง และวิธีใช้กับฝ้าอะคูสติก — ฟรี ไม่มีค่าใช้จ่าย</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#333; color:#fff; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+<p><strong>Q:</strong> ฝ้าอะคูสติกใช้ช่องเซอร์วิสรุ่นไหนดี?<br /><strong>A:</strong> ถ้าเป็นฝ้า T-bar อะคูสติก ไม่ต้องใช้ช่องเซอร์วิสแยกเลย ถอดแผ่นได้ทุกจุด แต่ถ้าเป็นฝ้าฉาบเรียบที่บุแผ่นอะคูสติก แนะนำให้สั่งทำเฉพาะ เพื่อลวดลายของแผ่นอะคูสติกจะได้ต่อกันเป็นผืนและแข็งแรงกว่า</p>
+
+<p>&nbsp;</p>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">โครงการใช้ช่องเซอร์วิสอยู่? ปรึกษาไคสบอยได้เลย!</p>
+  <p style="color:#fff; margin:0 0 12px;">ช่วยแนะนำขนาด ตำแหน่ง และวิธีใช้กับฝ้าอะคูสติก — ฟรี ไม่มีค่าใช้จ่าย</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -2036,37 +2069,49 @@ export const articles = [
     date: "2026-05-06",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 1rem;">ทำไมออฟฟิศชอบใช้ฝ้าทีบาร์?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 1rem;">ทำไมออฟฟิศชอบใช้ฝ้าทีบาร์?</p>
 
 <p>ลองสังเกตดูครับ ไม่ว่าจะเป็นออฟฟิศในตึกสูง Co-working หรือสำนักงาน ส่วนใหญ่ใช้ฝ้าทีบาร์แทบทั้งนั้น ทำไมถึงเป็นแบบนั้น? เหตุผลที่เจ้าของอาคารและผู้รับเหมาเลือกใช้ฝ้าทีบาร์กับงานออฟฟิศมากกว่าฝ้าแบบอื่น ไคสบอยจะมาเล่าให้ฟังครับ!</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าทีบาร์คืออะไร?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าทีบาร์คืออะไร?</strong>
 <p>ฝ้าทีบาร์คือระบบฝ้าเพดานที่ใช้โครงเคร่าโลหะรูปตัว T วางเป็นกริดสี่เหลี่ยม แล้ววางแผ่นฝ้าลงในช่องโครง สามารถยกแผ่นออกมาได้โดยไม่ต้องรื้อทั้งระบบ ทำให้เข้าถึงพื้นที่เหนือฝ้าได้ง่าย เหมาะมากกับอาคารที่มีงานระบบเดินอยู่ด้านบน ซึ่งอาคารทั่วไปมักมีงานระบบเหนือฝ้าเป็นประจำอยู่แล้วครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">5 เหตุผลที่ออฟฟิศเลือกใช้ฝ้าทีบาร์</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">5 เหตุผลที่ออฟฟิศเลือกใช้ฝ้าทีบาร์</strong>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">1. เข้างานระบบง่าย ซ่อมไว ไม่ต้องรื้อฝ้า</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">1. เข้างานระบบง่าย ซ่อมไว ไม่ต้องรื้อฝ้า</strong>
 <p>ออฟฟิศมีงานระบบเยอะมาก ทั้งสายไฟ สายแลน ท่อแอร์ สปริงเกลอร์ ท่อน้ำดี-น้ำทิ้ง ถ้าใช้ฝ้าฉาบเรียบเวลาระบบมีปัญหาต้องเจาะหรือตัดฝ้า เสียเงินซ่อมและเสียเวลาทำความสะอาด แต่ฝ้าทีบาร์ยกแผ่นเดียวก็เข้าถึงได้แล้ว</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">2. ราคาคุ้มค่า ติดตั้งเร็ว เปิดใช้งานได้ไว</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2. ราคาคุ้มค่า ติดตั้งเร็ว เปิดใช้งานได้ไว</strong>
 <p>เทียบกับฝ้าฉาบเรียบที่ต้องฉาบ ขัด ทาสี ใช้เวลาหลายวัน ฝ้าทีบาร์ติดตั้งเร็วกว่ามากครับ พื้นที่ออฟฟิศ 100 ตร.ม. ทีมช่างที่ชำนาญติดตั้งเสร็จในวันเดียว</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">3. ติดตั้งโคมไฟ</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">3. ติดตั้งโคมไฟ</strong>
 <p>โคมไฟ LED panel ขนาด 60x60 หรือ 60x120 ออกแบบมาให้วางลงบนโครงทีบาร์ได้พอดีเลย ไม่ต้องเจาะฝ้าฝังหลอดไฟ และที่สำคัญดูเป็นเนื้อเดียวกับฝ้าทีบาร์ด้วย</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">4. เปลี่ยนแผ่นเฉพาะจุดได้ ไม่ต้องรื้อทั้งฝ้า</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">4. เปลี่ยนแผ่นเฉพาะจุดได้ ไม่ต้องรื้อทั้งฝ้า</strong>
 <p>เกิดน้ำรั่วจากชั้นบนทำให้แผ่นฝ้าเปื้อนหรือเสียหาย? ถอดแผ่นที่เสียออก ใส่แผ่นใหม่เข้าไปแทน จบ ไม่ต้องทาสีใหม่ทั้งห้อง</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">5. ปรับเป็นแผ่นอะคูสติกได้ทันที</strong>
-<p>ถ้าออฟฟิศมีปัญหาเสียงก้อง สามารถเปลี่ยนแผ่นฝ้าธรรมดาเป็น<a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">แผ่นอะคูสติก</a>ได้ง่าย ต่างกับฝ้าฉาบเรียบที่ต้องมีกรรมวิธีติดตั้งพิเศษ (อ่านเพิ่มเติม: <a href="/articles/ฝ้าอะคูสติก-ฉาบเรียบ" style="color:#1a73e8; text-decoration:underline;">ฝ้าอะคูสติก ฉาบเรียบได้ไหม?</a>)</p>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">5. ปรับเป็นแผ่นอะคูสติกได้ทันที</strong>
+<p>ถ้าออฟฟิศมีปัญหาเสียงก้อง สามารถเปลี่ยนแผ่นฝ้าธรรมดาเป็นแผ่นอะคูสติกได้ง่าย ต่างกับฝ้าฉาบเรียบที่ต้องมีกรรมวิธีติดตั้งพิเศษ (อ่านเพิ่มเติม: ฝ้าอะคูสติก ฉาบเรียบได้ไหม?)</p>
+<a href="/articles/ฝ้าอะคูสติก-ฉาบเรียบ" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article21.webp" alt="ฝ้าอะคูสติก ฉาบเรียบ" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฝ้าอะคูสติก ฉาบเรียบได้ไหม? คำถามที่ช่างถามบ่อยที่สุด</strong><span style="font-size:14.5px; color:#666;">ช่างถามบ่อยมากว่าฝ้าอะคูสติกฉาบเรียบได้ไหม คำตอบคือได้ แต่มีวิธีติดตั้งและข้อควรระวังที่ต่างจากฝ้าทั่วไป</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าทีบาร์ vs ฝ้าฉาบเรียบ — เลือกแบบไหนดีสำหรับออฟฟิศ?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าทีบาร์ vs ฝ้าฉาบเรียบ — เลือกแบบไหนดีสำหรับออฟฟิศ?</strong>
 
 <table style="width:100%; border-collapse:collapse; margin:1rem 0;">
   <thead>
@@ -2112,25 +2157,33 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังก่อนเลือกฝ้าทีบาร์ในออฟฟิศ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังก่อนเลือกฝ้าทีบาร์ในออฟฟิศ</strong>
 <p>หนึ่งคือเรื่องการออกแบบ ถ้าฝ้าต่ำเกินไปจะเห็นเส้นโครงชัดเจนและทำให้ห้องดูเตี้ย แนะนำให้สูงไม่ต่ำกว่า 2.7 เมตร สองคือเรื่องคุณภาพโครง ถ้าใช้โครงราคาถูกเกินไป โครงจะเป็นสนิม โก่งงอ ทำให้ฝ้าตกท้องช้างได้</p>
 
-<p>&nbsp;</p>
-
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
-
-<p><strong>Q: ฝ้าทีบาร์อายุการใช้งานนานแค่ไหน?</strong><br />A: ถ้าติดตั้งในห้องที่ไม่มีความชื้นสูงและใช้โครงคุณภาพดี อายุการใช้งานยาวนานครับ</p>
-<p>&nbsp;</p>
-<p><strong>Q: ฝ้าทีบาร์เปลี่ยนเป็นแผ่นอะคูสติกได้ไหม?</strong><br />A: ได้ครับ แค่เปลี่ยนแผ่นฝ้าเป็นแผ่นอะคูสติกขนาด 60x60 หรือ 60x120 ที่ใส่ลงในโครงทีบาร์ได้พอดี ไม่ต้องเปลี่ยนโครงเลย</p>
-<p>&nbsp;</p>
-<p><strong>Q: ออฟฟิศเพดานสูงใช้ทีบาร์ได้ไหม?</strong><br />A: ได้ครับ แต่ต้องคำนวณระบบแขวนให้ดี และในห้องเพดานสูงควรใช้แผ่นอะคูสติกเพื่อลดเสียงก้อง เนื่องจากห้องมีความสูงที่มากขึ้น</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบโครงทีบาร์ ขนาดและสเปก</strong>
+<a href="/products/category/โครงทีบาร์" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อุปกรณ์ช่างฝ้า/ทีเมน.webp" alt="โครงทีบาร์ ทีเมน" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">โครงทีบาร์</strong><span style="font-size:14.5px; color:#666;">ทีเมน / ทีซอย 1 นิ้ว และโครงคร่าวหลักตราช้าง สันโครง 32 / 38 มม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<div style="background:#1a73e8; padding:20px; margin-top:24px; border-radius:4px;">
-  <p style="font-weight:600; margin:0 0 8px; color:#fff;">วางแผนทำฝ้าทีบาร์ให้ออฟฟิศอยู่ใช่ไหม?</p>
-  <p style="margin:0 0 12px; color:#fff;">ไคสบอยมีโครงทีบาร์ แผ่นฝ้า และแผ่นอะคูสติกครบจบที่เดียว แนะนำสเปกให้เหมาะกับงานพี่ๆ ได้เลย</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+
+<p><strong>Q:</strong> ฝ้าทีบาร์อายุการใช้งานนานแค่ไหน?<br /><strong>A:</strong> ถ้าติดตั้งในห้องที่ไม่มีความชื้นสูงและใช้โครงคุณภาพดี อายุการใช้งานยาวนานครับ</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> ฝ้าทีบาร์เปลี่ยนเป็นแผ่นอะคูสติกได้ไหม?<br /><strong>A:</strong> ได้ครับ แค่เปลี่ยนแผ่นฝ้าเป็นแผ่นอะคูสติกขนาด 60x60 หรือ 60x120 ที่ใส่ลงในโครงทีบาร์ได้พอดี ไม่ต้องเปลี่ยนโครงเลย</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> ออฟฟิศเพดานสูงใช้ทีบาร์ได้ไหม?<br /><strong>A:</strong> ได้ครับ แต่ต้องคำนวณระบบแขวนให้ดี และในห้องเพดานสูงควรใช้แผ่นอะคูสติกเพื่อลดเสียงก้อง เนื่องจากห้องมีความสูงที่มากขึ้น</p>
+
+<p>&nbsp;</p>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">วางแผนทำฝ้าทีบาร์ให้ออฟฟิศอยู่ใช่ไหม?</p>
+  <p style="color:#fff; margin:0 0 12px;">ไคสบอยมีโครงทีบาร์ แผ่นฝ้า และแผ่นอะคูสติกครบจบที่เดียว แนะนำสเปกให้เหมาะกับงานพี่ๆ ได้เลย</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -2979,31 +3032,32 @@ export const articles = [
     date: "2026-06-02",
     readTime: "5",
     content: `
-<p style="font-size:28px; font-weight:700;">ฝ้าอะคูสติกคืออะไร? "ลดเสียงก้อง" กับ "ลดเสียงทะลุ" ต่างกันยังไง</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ฝ้าอะคูสติกคืออะไร? "ลดเสียงก้อง" กับ "ลดเสียงทะลุ" ต่างกันยังไง</p>
 
 <p>สวัสดีครับ วันนี้มาพูดถึงเรื่องที่พี่ๆ หลายคนเข้าใจสลับกันบ่อยมาก นั่นคือเรื่อง "ฝ้าอะคูสติก" กับคำว่า "ลดเสียงก้อง" และ "ลดเสียงทะลุ" ครับ บางทีลูกค้าโทรมาบอกว่าอยากติดฝ้าอะคูสติกเพื่อกันเสียงจากห้องข้างๆ ซึ่งจริงๆ แล้วมันคนละเรื่องกันเลยนะครับ วันนี้ไคสจะอธิบายให้เข้าใจง่ายๆ ในรอบเดียว</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกคืออะไร</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าอะคูสติกคืออะไร</strong>
 <p>ฝ้าอะคูสติก (Acoustic Ceiling) คือฝ้าเพดานที่ออกแบบมาให้มีคุณสมบัติ "ดูดซับเสียง" โดยเฉพาะครับ เนื้อวัสดุจะมีรูพรุนหรือโครงสร้างที่ช่วยจับคลื่นเสียง ไม่ให้สะท้อนกลับเข้ามาในห้อง ผลคือเสียงในห้องจะไม่ก้อง ฟังชัดขึ้น พูดคุยก็ง่ายขึ้นครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ความเข้าใจผิดที่เจอบ่อย: ดูดซับเสียง ≠ กันเสียง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความเข้าใจผิดที่เจอบ่อย: ดูดซับเสียง ≠ กันเสียง</strong>
 <p>หลายคนคิดว่าติดฝ้าอะคูสติกแล้วเสียงจากห้องข้างๆ จะหายไป จริงๆ แล้วไม่ใช่ครับ ฝ้าอะคูสติกทำหน้าที่ "ลดเสียงก้องภายในห้องเดียวกัน" ไม่ได้ทำหน้าที่ "กันเสียงทะลุระหว่างห้อง" ทั้งสองอย่างนี้ใช้หลักการคนละแบบ และวัดด้วยค่าคนละตัวกันเลยครับ แม้ว่าฝ้าอะคูสติกจะสามารถช่วยลดได้ก็จริงแต่ไม่ถึงกับถูกจุดครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">1. ลดเสียงก้อง (Sound Absorption)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">1. ลดเสียงก้อง (Sound Absorption)</strong>
 <p>คือการลดการสะท้อนของเสียงภายในห้องเดียวกัน วัดด้วยค่า NRC (Noise Reduction Coefficient) มีค่าระหว่าง 0–1 ยิ่งสูงยิ่งดูดซับเสียงได้ดี เช่น NRC 0.50 หมายถึงดูดซับเสียงได้ครึ่งหนึ่ง นี่คือสิ่งที่ฝ้าอะคูสติกทำได้ดีครับ</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">2. ลดเสียงผ่าน (Sound Insulation)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2. ลดเสียงผ่าน (Sound Insulation)</strong>
 <p>คือการกันไม่ให้เสียงทะลุผ่านผนังหรือฝ้าไปอีกห้องหนึ่ง พูดง่ายๆคือวลาเราเสียงดังแล้วข้างห้องจะไม่ได้ยินนั่นเองครับ ซึ่งมีกรรมวิธีกันเสียงทะลุมีมากมายหลายแบบครับ การใช้ฉนวนเองก็เป็นหนึ่งในวิธีที่นิยมครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">เปรียบเทียบให้เห็นภาพชัดๆ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เปรียบเทียบให้เห็นภาพชัดๆ</strong>
 <table style="width:100%; border-collapse:collapse; margin:0.5rem 0;">
   <thead>
     <tr>
@@ -3038,22 +3092,37 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">แล้วฝ้าอะคูสติกเหมาะกับงานแบบไหน</strong>
-<p>ฝ้าอะคูสติกเหมาะกับพื้นที่ที่ต้องการเสียงคมชัด ไม่ก้อง เช่น ห้องประชุม ห้องเรียน คาเฟ่ ร้านอาหาร ออฟฟิศแบบเปิด หรือโถงต้อนรับ ถ้าพี่ๆ อยากดูว่าพื้นที่แบบไหนบ้างที่ขาดฝ้าอะคูสติกไม่ได้ อ่านเพิ่มเติมได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">บทความนี้</a> ครับ และดูสินค้าแผ่นอะคูสติกทั้งหมดได้ที่ <a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">หมวดแผ่นอะคูสติก</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แล้วฝ้าอะคูสติกเหมาะกับงานแบบไหน</strong>
+<p>ฝ้าอะคูสติกเหมาะกับพื้นที่ที่ต้องการเสียงคมชัด ไม่ก้อง เช่น ห้องประชุม ห้องเรียน คาเฟ่ ร้านอาหาร ออฟฟิศแบบเปิด หรือโถงต้อนรับ ถ้าพี่ๆ อยากดูว่าพื้นที่แบบไหนบ้างที่ขาดฝ้าอะคูสติกไม่ได้ อ่านเพิ่มเติมได้ที่บทความด้านล่างครับ</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 <p><strong>Q:</strong> ติดฝ้าอะคูสติกแล้วเสียงจากห้องข้างๆ จะเงียบลงไหม?<br /><strong>A:</strong> ไม่ได้ผลโดยตรงครับ ฝ้าอะคูสติกออกแบบมาเพื่อลดเสียงก้องภายในห้องเดียวกัน ไม่ได้ทำหน้าที่กันเสียงทะลุระหว่างห้อง ถ้าอยากกันเสียงจากห้องข้างๆ ต้องใช้ระบบกันเสียงเทียบแทนครับ</p>
 <p>&nbsp;</p>
 <p><strong>Q:</strong> ถ้าอยากได้ทั้งลดเสียงก้องและกันเสียงผ่าน ต้องทำยังไง?<br /><strong>A:</strong> ต้องใช้สองระบบร่วมกันครับ — ใช้ฝ้าอะคูสติกสำหรับดูดซับเสียงลดเสียงก้อง ควบคู่กับระบบกันเสียง เช่น ผนัง2ชั้น ฉนวนกันเสียงเสียงไม่ให้ทะลุระหว่างห้อง</p>
 <p>&nbsp;</p>
 <p><strong>Q:</strong> ถ้าก่อสร้างเสร็จแล้วสามารถกันเสียงทะลุวิธีไหนได้บ้าง?<br /><strong>A:</strong> อาจจะไม่ได้ผลทั้งหมดแต่หลายครั้งที่ปัญหามักตามมาหลังก่อสร้างเสร็จ เบื้องต้นใช้เฟอนิเจอร์ที่ซับเสียงได้ดีเช่น โซฟา พรหม เป็นต้นครับ หรือ ติดตั้งฉนวนซับเสียงที่สามารถใช้กาวตะปูติดที่ผนังก็สามารถช่วยลดได้ครับ</p>
 
+
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 6px;">อยากได้คำแนะนำเรื่องฝ้าอะคูสติกสำหรับโปรเจกต์ของคุณ?</p>
-  <p style="color:#fff; margin:0 0 14px;">ทีมงาน KAI Standard พร้อมช่วยเลือกวัสดุที่เหมาะกับงานของพี่ๆ ครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">อยากได้คำแนะนำเรื่องฝ้าอะคูสติกสำหรับโปรเจกต์ของคุณ?</p>
+  <p style="color:#fff; margin:0 0 12px;">ทีมงาน KAI Standard พร้อมช่วยเลือกวัสดุที่เหมาะกับงานของพี่ๆ ครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -3417,17 +3486,18 @@ export const articles = [
     date: "2026-06-19",
     readTime: "4 นาที",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 16px; color:#1a1a1a;">STC คืออะไร? ค่ากันเสียงที่ต้องรู้ก่อนเลือกผนังและฝ้า</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 16px; color:#1a1a1a;">STC คืออะไร? ค่ากันเสียงที่ต้องรู้ก่อนเลือกผนังและฝ้า</p>
 
 <p>วันนี้ไคสบอยมาพูดถึงคำว่า "STC" ที่พี่ๆ สถาปนิกและผู้รับเหมาน่าจะเคยเห็นในสเปกวัสดุกันบ่อยๆ แต่อาจยังไม่แน่ใจว่ามันคืออะไร แล้วต่างจาก NRC ยังไง วันนี้เรามาทำความเข้าใจกันแบบง่ายๆ กันครับ</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">STC คืออะไร?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">STC คืออะไร?</strong>
 <p>STC ย่อมาจาก <strong>Sound Transmission Class</strong> เป็นค่ามาตรฐานที่ใช้บอกความสามารถของวัสดุหรือโครงสร้าง เช่น ผนัง ฝ้า ประตู หน้าต่าง ในการ "กันเสียง" ไม่ให้ทะลุผ่านจากห้องหนึ่งไปอีกห้องหนึ่ง หรือถ้าให้พูดง่ายๆ คือ ค่ายิ่งสูง = กันเสียงข้ามห้องได้ดียิ่งขึ้นครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ค่า STC แต่ละระดับบอกอะไรเราบ้าง</strong>
-<table style="width:100%; border-collapse:collapse; margin-top:8px; font-size:14px;">
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ค่า STC แต่ละระดับบอกอะไรเราบ้าง</strong>
+<table style="width:100%; border-collapse:collapse; margin-top:8px;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left; border-bottom:1px solid #d0d7e3;">ค่า STC</th>
@@ -3447,9 +3517,9 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามยอดฮิต STC ต่างจาก NRC ยังไง?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามยอดฮิต STC ต่างจาก NRC ยังไง?</strong>
 <p>นี่คือจุดที่หลายคนเข้าใจผิดบ่อยที่สุดครับ ทั้งสองค่าเกี่ยวกับเสียงก็จริง แต่คนละหน้าที่กันเลย</p>
-<table style="width:100%; border-collapse:collapse; margin-top:8px; font-size:14px;">
+<table style="width:100%; border-collapse:collapse; margin-top:8px;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left; border-bottom:1px solid #d0d7e3;">หัวข้อ</th>
@@ -3466,17 +3536,28 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ค่า STC ของผนัง/ฝ้าทั่วไปอยู่ที่เท่าไหร่?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ค่า STC ของผนัง/ฝ้าทั่วไปอยู่ที่เท่าไหร่?</strong>
 <p>ผนังยิปซัมโครงคร่าวชั้นเดียวทั่วไปจะอยู่ราวๆ STC 33–35 ส่วนผนังที่บุยิปซัมสองชั้นและเติมฉนวนใยแก้วตรงกลาง สามารถดันขึ้นไปได้ถึง STC 45–50+ ครับ ดังนั้นถ้าโปรเจกต์ต้องการความเป็นส่วนตัวสูง เช่น ห้องประชุม ห้องนอนโรงแรม หรือห้องพักผู้ป่วย การออกแบบผนังและการเลือกวัสดุจึงสำคัญมากครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เลือกวัสดุยังไงให้ได้ค่า STC ตามต้องการ</strong>
-<p>หัวใจของการกันเสียงคือ "มวล + การแยกชั้น + การปิดรอยรั่ว" ครับ ยิ่งผนังหนาแน่นและมีหลายชั้น เสียงก็ยิ่งผ่านยาก แต่แน่นอนครับ ยิ่งหนามากยิ่งหลายชั้นมาก พื้นที่ก็จะลดลงไปอีก เลยเป็นเหตุผลว่าทำไมต้องมีวัสดุกันเสียงครับ หากต้องการตัวช่วยจัดการเรื่องเสียงในงานโครงการ ดูสินค้ากลุ่ม <a href="/products/category/แผ่นซับเสียง" style="color:#1a73e8; text-decoration:underline;">แผ่นซับเสียง</a> ของไคสได้เลย และถ้าอยากรู้ว่าพื้นที่แบบไหนจำเป็นต้องจัดการเสียงเป็นพิเศษ อ่านต่อได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a> ครับ</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เลือกวัสดุยังไงให้ได้ค่า STC ตามต้องการ</strong>
+<p>หัวใจของการกันเสียงคือ "มวล + การแยกชั้น + การปิดรอยรั่ว" ครับ ยิ่งผนังหนาแน่นและมีหลายชั้น เสียงก็ยิ่งผ่านยาก แต่แน่นอนครับ ยิ่งหนามากยิ่งหลายชั้นมาก พื้นที่ก็จะลดลงไปอีก เลยเป็นเหตุผลว่าทำไมต้องมีวัสดุกันเสียงครับ หากต้องการตัวช่วยจัดการเรื่องเสียงในงานโครงการ ดูสินค้ากลุ่ม แผ่นซับเสียง ของไคสได้เลย และถ้าอยากรู้ว่าพื้นที่แบบไหนจำเป็นต้องจัดการเสียงเป็นพิเศษ อ่านต่อได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก ครับ</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นซับเสียง ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นซับเสียง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/acousticpolyester.webp" alt="แผ่นซับเสียงติดผนัง KS-501 โพลีเอสเตอร์" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นซับเสียงติดผนัง</strong><span style="font-size:14.5px; color:#666;">KS-501 / KS-502 / SCG Cylence Zandera ขนาด 30x30 ถึง 60x240 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> STC กับ NRC ต่างกันยังไง?<br /><strong>A:</strong> STC วัดความสามารถในการกันเสียงไม่ให้ผ่านข้ามห้อง ส่วน NRC วัดความสามารถในการดูดซับเสียงภายในห้อง คนละหน้าที่กันครับ</p>
 <p>&nbsp;</p>
@@ -3489,10 +3570,13 @@ export const articles = [
 
 <p><strong>Q:</strong> ถามแบบชาวบ้านเลย ข้างห้องบ่นเสียงดังแสดงว่าต้องทำให้ STC สูงใช่มั้ย<br /><strong>A:</strong> ใช่ครับ</p>
 
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px;">มีโปรเจกต์ที่ต้องจัดการเรื่องเสียงอยู่ใช่ไหม?</p>
-  <p style="color:#fff;">ทีมงานไคสยินดีช่วยแนะนำวัสดุและค่า STC/NRC ที่เหมาะกับงานของพี่ๆ ครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" style="background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none;">ติดต่อสอบถามได้เลย →</a>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">มีโปรเจกต์ที่ต้องจัดการเรื่องเสียงอยู่ใช่ไหม?</p>
+  <p style="color:#fff; margin:0 0 12px;">ทีมงานไคสยินดีช่วยแนะนำวัสดุและค่า STC/NRC ที่เหมาะกับงานของพี่ๆ ครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -4126,43 +4210,56 @@ export const articles = [
     date: "2026-08-05",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 16px;">แผ่นอะคูสติกหุ้มผ้า คืออะไร</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 16px;">แผ่นอะคูสติกหุ้มผ้า คืออะไร</p>
 
 <p style="margin:0 0 12px;">สวัสดีครับ ถ้าคุณกำลังมองหาวัสดุที่ช่วยลดเสียงก้อง เสียงสะท้อนภายในห้อง แต่ก็อยากได้ความสวยงามในการตกแต่งไปพร้อมกัน "แผ่นอะคูสติกหุ้มผ้า" คือคำตอบที่ตอบโจทย์ทั้งเรื่องเสียงและหน้าตาในแผ่นเดียว บทความนี้จะพาไปรู้จักว่าแผ่นชนิดนี้คืออะไร มีข้อดีอย่างไร เหมาะกับพื้นที่แบบไหน และรุ่นที่เราแนะนำอย่าง SCG Cylence Zandera</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แผ่นอะคูสติกหุ้มผ้าคืออะไร</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แผ่นอะคูสติกหุ้มผ้าคืออะไร</strong>
 <p style="margin:0 0 12px;">แผ่นอะคูสติกหุ้มผ้า (Fabric-wrapped Acoustic Panel) คือแผ่นดูดซับเสียงที่มีแกนกลางเป็นฉนวนใยแก้ว (Glasswool) ความหนาแน่นสูง แล้วหุ้มผิวด้านนอกด้วยผ้าที่มีสีสันให้เลือก จุดเด่นคือทำหน้าที่ได้สองอย่างในแผ่นเดียว ทั้ง "ดูดซับเสียง" เพื่อลดเสียงก้อง และ "ตกแต่งผนัง" ให้ดูเรียบร้อยสวยงามไปในตัว ต่างจากแผ่นซับเสียงทั่วไปที่เน้นฟังก์ชันเรื่องเสียงเป็นหลัก แต่หน้าตาอาจไม่เหมาะกับงานตกแต่ง</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ข้อดีของแผ่นอะคูสติกหุ้มผ้า</strong>
-<ul style="margin:0.5rem 0 0.5rem 1.2rem; padding:0;">
-<li style="margin-bottom:6px;">ดูดซับเสียงได้ดี ช่วยลดเสียงก้องและเสียงสะท้อนภายในห้อง ทำให้ได้ยินเสียงชัดขึ้น</li>
-<li style="margin-bottom:6px;">สวยงาม เลือกสีผ้าให้เข้ากับงานตกแต่งได้ เหมาะกับพื้นที่ที่ต้องการทั้งฟังก์ชันและความสวย</li>
-<li style="margin-bottom:6px;">น้ำหนักเบา ติดตั้งง่าย ใช้กาวตะปูติดด้านหลังแผ่นได้เลย ไม่ต้องรื้อโครงสร้างเดิม</li>
-<li style="margin-bottom:6px;">ยืดหยุ่นในการใช้งาน ติดผนังได้หลายรูปแบบ ทั้งเต็มผนังหรือจัดเป็นแพตเทิร์นตกแต่ง</li>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อดีของแผ่นอะคูสติกหุ้มผ้า</strong>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;">ดูดซับเสียงได้ดี ช่วยลดเสียงก้องและเสียงสะท้อนภายในห้อง ทำให้ได้ยินเสียงชัดขึ้น</li>
+<li style="margin:0.4rem 0;">สวยงาม เลือกสีผ้าให้เข้ากับงานตกแต่งได้ เหมาะกับพื้นที่ที่ต้องการทั้งฟังก์ชันและความสวย</li>
+<li style="margin:0.4rem 0;">น้ำหนักเบา ติดตั้งง่าย ใช้กาวตะปูติดด้านหลังแผ่นได้เลย ไม่ต้องรื้อโครงสร้างเดิม</li>
+<li style="margin:0.4rem 0;">ยืดหยุ่นในการใช้งาน ติดผนังได้หลายรูปแบบ ทั้งเต็มผนังหรือจัดเป็นแพตเทิร์นตกแต่ง</li>
 </ul>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เหมาะกับพื้นที่แบบไหน</strong>
-<p style="margin:0 0 12px;">แผ่นอะคูสติกหุ้มผ้าเหมาะกับพื้นที่ที่ต้องการควบคุมคุณภาพเสียงและใส่ใจเรื่องความสวยงามควบคู่กัน เช่น ห้องโฮมเธียเตอร์ ห้องฟังเพลง ห้องประชุม ห้องอัดเสียง ห้องซ้อมดนตรี คาเฟ่ ร้านอาหาร ไปจนถึงออฟฟิศและพื้นที่ทำงานร่วม ถ้าอยากรู้ว่าพื้นที่แบบไหนที่ควรมีวัสดุอะคูสติกเป็นพิเศษ อ่านเพิ่มเติมได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เหมาะกับพื้นที่แบบไหน</strong>
+<p style="margin:0 0 12px;">แผ่นอะคูสติกหุ้มผ้าเหมาะกับพื้นที่ที่ต้องการควบคุมคุณภาพเสียงและใส่ใจเรื่องความสวยงามควบคู่กัน เช่น ห้องโฮมเธียเตอร์ ห้องฟังเพลง ห้องประชุม ห้องอัดเสียง ห้องซ้อมดนตรี คาเฟ่ ร้านอาหาร ไปจนถึงออฟฟิศและพื้นที่ทำงานร่วม ถ้าอยากรู้ว่าพื้นที่แบบไหนที่ควรมีวัสดุอะคูสติกเป็นพิเศษ อ่านเพิ่มเติมได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แนะนำ SCG Cylence Zandera</strong>
-<p style="margin:0 0 12px;">สำหรับใครที่มองหาแผ่นอะคูสติกหุ้มผ้าคุณภาพ เราขอแนะนำ <a href="/products/แผ่นซับเสียง-scg-cylence-zandera-ขนาด-300x300x25มม" style="color:#1a73e8;">SCG Cylence Zandera</a> แผ่นซับเสียงหุ้มผ้าจาก SCG ที่ออกแบบมาเพื่อลดเสียงก้องพร้อมตกแต่งผนังในแผ่นเดียว แบ่งเป็นสองคอลเลกชันให้เลือกตามงบและสไตล์งาน</p>
-<ul style="margin:0.5rem 0 0.5rem 1.2rem; padding:0;">
-<li style="margin-bottom:6px;"><strong>Zandera Standard</strong> — รุ่นมาตรฐาน คุ้มค่า มีสีให้เลือกหลากหลาย เหมาะกับงานทั่วไป</li>
-<li style="margin-bottom:6px;"><strong>Zandera Scenera</strong> — รุ่นพรีเมียม มีสีให้เลือกมากกว่า เหมาะกับงานตกแต่งที่ต้องการความหลากหลายของโทนสี</li>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แนะนำ SCG Cylence Zandera</strong>
+<p style="margin:0 0 12px;">สำหรับใครที่มองหาแผ่นอะคูสติกหุ้มผ้าคุณภาพ เราขอแนะนำ SCG Cylence Zandera แผ่นซับเสียงหุ้มผ้าจาก SCG ที่ออกแบบมาเพื่อลดเสียงก้องพร้อมตกแต่งผนังในแผ่นเดียว แบ่งเป็นสองคอลเลกชันให้เลือกตามงบและสไตล์งาน</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>Zandera Standard</strong> — รุ่นมาตรฐาน คุ้มค่า มีสีให้เลือกหลากหลาย เหมาะกับงานทั่วไป</li>
+<li style="margin:0.4rem 0;"><strong>Zandera Scenera</strong> — รุ่นพรีเมียม มีสีให้เลือกมากกว่า เหมาะกับงานตกแต่งที่ต้องการความหลากหลายของโทนสี</li>
 </ul>
 <p style="margin:0 0 12px;">ทั้งสองรุ่นดูดซับเสียงได้ดี น้ำหนักเบา ติดตั้งง่าย และมีหลายขนาดหลายรูปทรงให้เลือก ทั้งสี่เหลี่ยมผืนผ้า สี่เหลี่ยมจัตุรัส และสามเหลี่ยม สนใจสเปกและราคาแบบละเอียด ทักไลน์เข้ามาสอบถามได้เลย</p>
 
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบ SCG Cylence Zandera ขนาดและสเปก</strong>
+<a href="/products/แผ่นซับเสียง-scg-cylence-zandera-ขนาด-300x300x25มม" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/acousticboard.webp" alt="แผ่นซับเสียง SCG Cylence Zandera" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นซับเสียง SCG Cylence Zandera 30x30 ซม.</strong><span style="font-size:14.5px; color:#666;">หุ้มผ้า หนา 25 มม. ราคา 209 บาท</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p style="margin:0 0 4px;"><strong>Q:</strong> แผ่นอะคูสติกหุ้มผ้ากับแผ่นซับเสียงทั่วไป ต่างกันอย่างไร<br /><strong>A:</strong> แผ่นอะคูสติกหุ้มผ้าเน้นทั้งการดูดซับเสียงและความสวยงามในการตกแต่ง เพราะหุ้มด้วยผ้าที่มีสีให้เลือก ในขณะที่แผ่นซับเสียงทั่วไปมักเน้นฟังก์ชันดูดซับเสียงเป็นหลัก จึงเหมาะกับงานที่ต้องการทั้งคุณภาพเสียงและหน้าตาที่ดูดี</p>
 <p>&nbsp;</p>
@@ -4173,9 +4270,10 @@ export const articles = [
 <p>&nbsp;</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-<p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">สนใจแผ่นอะคูสติกหุ้มผ้า SCG Cylence Zandera?</p>
-<p style="color:#fff; margin:0 0 14px;">ทักมาสอบถามสเปก ราคา และสั่งซื้อได้เลย ทีมงานพร้อมช่วยเลือกรุ่นและสีให้เหมาะกับงานของคุณ</p>
-<a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">สนใจแผ่นอะคูสติกหุ้มผ้า SCG Cylence Zandera?</p>
+  <p style="color:#fff; margin:0 0 12px;">ทักมาสอบถามสเปก ราคา และสั่งซื้อได้เลย ทีมงานพร้อมช่วยเลือกรุ่นและสีให้เหมาะกับงานของคุณ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -4769,19 +4867,20 @@ export const articles = [
     date: "2026-09-02",
     readTime: "5",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 1rem;">ฝ้าเตี้ยออกแบบยังไงให้สวย ไม่ให้ห้องดูตันและอึดอัด</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 1rem;">ฝ้าเตี้ยออกแบบยังไงให้สวย ไม่ให้ห้องดูตันและอึดอัด</p>
 
 <p>สวัสดีครับ วันนี้มาพูดถึงปัญหาที่เจอบ่อยมากในงานตกแต่งภายใน นั่นคือ "ฝ้าเตี้ย" ห้องที่มีระยะฝ้าจำกัด พอตกแต่งเสร็จแล้วกลับรู้สึกอึดอัด ตัน และดูแคบกว่าที่ควรจะเป็น</p>
 
 <p>แต่ความจริงคือ ฝ้าเตี้ยไม่ได้แปลว่าห้องต้องดูไม่สวยเสมอไป หลายครั้งปัญหาไม่ได้อยู่ที่ความสูง แต่อยู่ที่ "การออกแบบ" ต่างหาก ซึ่งวันนี้เราจะมาดูสิ่งที่คนมักจะพลาดและวิธีแก้กันครับ</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าเตี้ยถึงดูตัน</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าเตี้ยถึงดูตัน</strong>
 
 <p>สายตาคนเราไม่ได้วัดความสูงเป็นตัวเลข แต่อ่านฝ้าเป็น "น้ำหนัก" ครับ ฝ้าที่สีเข้ม มีเส้นแบ่งถี่ มีของห้อยลงมา หรือมีหลายระดับซ้อนกัน จะให้ความรู้สึกหนักและกดลงมา ทำให้ระดับฝ้าดูต่ำกว่าความเป็นจริง</p>
 
 <p>ในทางกลับกัน ฝ้าที่เรียบ ต่อเนื่อง สีอ่อน และไม่มีอะไรมาตัดสายตา จะดูเบาและดูสูงขึ้น ทั้งที่ระยะจริงเท่ากันเป๊ะ</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">5 อย่างที่ควรเลี่ยงเมื่อฝ้าเตี้ย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">5 อย่างที่ควรเลี่ยงเมื่อฝ้าเตี้ย</strong>
 
 <p><strong>1. โคมไฟห้อยและโคมระย้า</strong><br />
 อันนี้ชัดที่สุด โคมห้อยกินความสูงจริงลงมาอีก แถมยังตัดสายตาในแนวนอน ทำให้ห้องถูกแบ่งเป็นสองส่วน ห้องที่ฝ้าเตี้ยอยู่แล้วจะยิ่งรู้สึกกดทับทันที และยิ่งเป็นโคมที่หรูหราเท่าไหร่ห้องยิ่งเตี้ยเพราะเหมือนโดนกดทับอยู่</p>
@@ -4798,7 +4897,7 @@ export const articles = [
 <p><strong>5. วางแนวเส้นแบ่งฝ้าตัดขวางด้านสั้นของห้อง</strong><br />
 เส้นแบ่งบนฝ้าจะลากสายตาไปตามแนวของมัน ถ้าวางตัดขวางด้านสั้น ห้องจะยิ่งดูสั้นและแคบลง</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">สิ่งที่ควรเลือกแทน</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สิ่งที่ควรเลือกแทน</strong>
 
 <p><strong>1. ใช้ไฟฝังหรือไฟซ่อนแทนโคมห้อย</strong> — ดาวน์ไลท์ฝังฝ้า ไฟรางแนบฝ้า หรือไฟซ่อนหลืบ ให้แสงได้เท่ากันแต่ไม่กินความสูง และไม่มีอะไรมาตัดสายตา</p>
 
@@ -4812,9 +4911,9 @@ export const articles = [
 
 <p><strong>6. ใช้ฝ้าหลุม ฝ้าสเตปอย่างถูกวิธี</strong> — ใช้ฝ้าสเตปวิ่งด้านยาวของห้อง และใช้ไฟเส้นซ่อนจะช่วยให้ห้องดูสูงขึ้น แต่ต้องเช็คระยะความสูงฝ้าให้ดี หากมีระยะเหลือแค่ 2.10 เมตร ไม่ควรทำเด็ดขาด</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ตารางสรุป เลี่ยงอะไร เลือกอะไรแทน</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตารางสรุป เลี่ยงอะไร เลือกอะไรแทน</strong>
 
-<table style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:14px;">
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
   <thead>
     <tr style="background:#1a73e8; color:#fff;">
       <th style="padding:10px 12px; text-align:left; border-bottom:1px solid #d0d7e3; color:#fff;">สิ่งที่ควรเลี่ยง</th>
@@ -4856,17 +4955,28 @@ export const articles = [
   </tbody>
 </table>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าเตี้ยกับเรื่องเสียงที่หลายคนมองข้าม</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าเตี้ยกับเรื่องเสียงที่หลายคนมองข้าม</strong>
 
 <p>อีกเรื่องที่คนมักไม่ได้คิดถึงคือ พอฝ้าเตี้ยลง ระยะจากฝ้าถึงหูของคนในห้องก็สั้นลงตามไปด้วย เสียงที่สะท้อนจากฝ้ากลับลงมาจึงได้ยินชัดกว่าห้องที่ฝ้าสูง ห้องเลยรู้สึกก้องและเสียงคมกว่าที่ควร โดยเฉพาะห้องที่ผิวฝ้าและผนังแข็งเรียบทั้งหมด</p>
 
-<p>ทางแก้ในจุดนี้คือเลือกวัสดุฝ้าที่ช่วยดูดซับเสียงได้ เช่น <a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">แผ่นอะคูสติก</a> ซึ่งจะช่วยลดเสียงสะท้อนภายในห้องให้ฟังสบายขึ้น</p>
+<p>ทางแก้ในจุดนี้คือเลือกวัสดุฝ้าที่ช่วยดูดซับเสียงได้ เช่น แผ่นอะคูสติก ซึ่งจะช่วยลดเสียงสะท้อนภายในห้องให้ฟังสบายขึ้น</p>
 
 <p>แต่ต้องเข้าใจให้ตรงกันก่อนครับว่า แผ่นอะคูสติกทำหน้าที่ <strong>ซับเสียงภายในห้อง</strong> ไม่ใช่ <strong>กันเสียงข้ามห้อง</strong> ถ้าปัญหาคือเสียงจากห้องข้างๆ ทะลุเข้ามา หรือเสียงจากห้องเราดังออกไป นั่นเป็นเรื่องของโครงสร้างผนังและการปิดรอยรั่วของเสียง ซึ่งเป็นคนละงานกันครับ</p>
 
-<p>ถ้าอยากรู้ว่าพื้นที่แบบไหนบ้างที่ควรใช้ฝ้าอะคูสติกเป็นพิเศษ อ่านต่อได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<p>ถ้าอยากรู้ว่าพื้นที่แบบไหนบ้างที่ควรใช้ฝ้าอะคูสติกเป็นพิเศษ อ่านต่อได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
 
 <p>ฝ้าเตี้ยไม่ได้ทำให้ห้องดูแย่เสมอไป สิ่งที่ทำให้ห้องดูตันจริงๆ คือการออกแบบที่ไม่ได้คิดเผื่อระยะฝ้าที่มีอยู่</p>
 
@@ -4874,7 +4984,7 @@ export const articles = [
 
 <p>ถ้าห้องเริ่มรู้สึกก้องด้วย ค่อยเพิ่มวัสดุที่ช่วยซับเสียงเข้าไป ก็จะได้ทั้งความสวยและความสบายหูในคราวเดียว</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> ฝ้าเตี้ยติดโคมไฟห้อยได้ไหม<br /><strong>A:</strong> ติดได้ครับ แต่ไม่แนะนำถ้าเป็นบริเวณทางเดินหรือจุดที่คนต้องเดินผ่านบ่อย เพราะจะกินความสูงและตัดสายตา ถ้าอยากได้จริงๆ ควรใช้เฉพาะจุดที่ไม่มีคนเดินผ่าน เช่น เหนือโต๊ะอาหาร และเลือกโคมที่ห้อยสั้น</p>
 <p>&nbsp;</p>
@@ -4890,10 +5000,13 @@ export const articles = [
 
 <p><strong>Q:</strong> ฝ้าเตี้ยติดแผ่นอะคูสติกได้ไหม<br /><strong>A:</strong> ได้ครับ และมักได้ผลดีด้วย เพราะฝ้าที่อยู่ใกล้หูจะสะท้อนเสียงกลับลงมาชัดกว่า การใช้วัสดุที่ซับเสียงจึงช่วยลดความก้องได้ชัดเจน แต่ต้องเลือกระบบติดตั้งให้เหมาะกับระยะฝ้าที่มีอยู่ ปรึกษาทีมงานก่อนได้เลยครับ</p>
 
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">กำลังออกแบบฝ้าในห้องที่มีระยะจำกัด?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">กำลังออกแบบฝ้าในห้องที่มีระยะจำกัด?</p>
   <p style="color:#fff; margin:0 0 12px;">ทีมไคสแตนดาร์ดช่วยแนะนำระบบฝ้าและวัสดุที่เหมาะกับความสูงห้องของพี่ๆ พร้อมรายละเอียดสเปกและราคาโครงการ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -4955,13 +5068,14 @@ export const articles = [
     date: "2026-09-08",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">แปหลังคาคืออะไร? รู้จักโครงสร้างสำคัญใต้กระเบื้อง พร้อมวิธีเลือกแปสำเร็จรูป</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">แปหลังคาคืออะไร? รู้จักโครงสร้างสำคัญใต้กระเบื้อง พร้อมวิธีเลือกแปสำเร็จรูป</p>
 
 <p>สวัสดีครับ วันนี้มาพูดถึงชิ้นส่วนที่อยู่ใต้กระเบื้องหลังคาแต่คนมักมองข้าม นั่นคือ "แปหลังคา" ครับ หลายคนเจอคำนี้ตอนคุยกับช่างหรือตอนขอราคา แต่ยังไม่แน่ใจว่ามันคืออะไร ทำหน้าที่อะไร และควรเลือกแบบไหน บทความนี้สรุปให้เข้าใจง่าย ๆ ในที่เดียวครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แปหลังคาคืออะไร</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แปหลังคาคืออะไร</strong>
 
 <p>แปหลังคา (Purlin) คือเหล็กที่วางพาดขวางบนจันทัน เรียงเป็นแถวขนานกันไล่จากเชิงชายขึ้นไปหาสันหลังคา หน้าที่หลักคือเป็นตัวรับกระเบื้องหรือแผ่นเมทัลชีทที่วางทับอยู่ด้านบน</p>
 
@@ -4969,16 +5083,17 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">หน้าที่ของแปหลังคา</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">หน้าที่ของแปหลังคา</strong>
 
-<p>• <strong>รับน้ำหนักวัสดุมุง</strong> — กระเบื้องหรือแผ่นหลังคาทุกชนิดต้องมีแปรองรับ</p>
-<p>• <strong>ถ่ายน้ำหนักลงจันทัน</strong> — แปกระจายน้ำหนักจากผืนหลังคาลงสู่โครงสร้างหลัก</p>
-<p>• <strong>เป็นจุดยึดวัสดุมุง</strong> — สกรูหรือตะปูขอที่ยึดกระเบื้องจะยิงลงบนแป</p>
-<p>• <strong>คุมความเรียบของผืนหลังคา</strong> — ถ้าแปคดหรือไม่ได้ระดับ วัสดุมุงที่วางทับจะเห็นเป็นคลื่นทันที</p>
-
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>รับน้ำหนักวัสดุมุง</strong> — กระเบื้องหรือแผ่นหลังคาทุกชนิดต้องมีแปรองรับ</li>
+<li style="margin:0.4rem 0;"><strong>ถ่ายน้ำหนักลงจันทัน</strong> — แปกระจายน้ำหนักจากผืนหลังคาลงสู่โครงสร้างหลัก</li>
+<li style="margin:0.4rem 0;"><strong>เป็นจุดยึดวัสดุมุง</strong> — สกรูหรือตะปูขอที่ยึดกระเบื้องจะยิงลงบนแป</li>
+<li style="margin:0.4rem 0;"><strong>คุมความเรียบของผืนหลังคา</strong> — ถ้าแปคดหรือไม่ได้ระดับ วัสดุมุงที่วางทับจะเห็นเป็นคลื่นทันที</li>
+</ul>
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แปสำเร็จรูป ต่างจากแปที่ตัดหน้างานยังไง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แปสำเร็จรูป ต่างจากแปที่ตัดหน้างานยังไง</strong>
 
 <p>สมัยก่อนช่างมักนำเหล็กท่อนยาวมาตัดและขึ้นรูปเองที่หน้างาน ปัจจุบันมีแปสำเร็จรูปที่ขึ้นรูปมาจากโรงงานเป็นความยาวมาตรฐาน พร้อมเคลือบผิวกันสนิมมาแล้วทั้งเส้น</p>
 
@@ -4986,11 +5101,11 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">วัสดุแปหลังคา เลือกแบบไหนดี</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">วัสดุแปหลังคา เลือกแบบไหนดี</strong>
 
 <p>แปสำเร็จรูปแบ่งตามผิวเคลือบ สองแบบที่ถูกถามบ่อยที่สุดคืออลูซิงค์กับกัลวาไนซ์ครับ</p>
 
-<table style="width:100%; border-collapse:collapse; margin:16px 0; font-size:15px;">
+<table style="width:100%; border-collapse:collapse; margin:16px 0;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left; border-bottom:1px solid #d0d7e3;">หัวข้อ</th>
@@ -5022,25 +5137,38 @@ export const articles = [
 </tbody>
 </table>
 
-<p>นอกจากสองแบบนี้ ยังมีแปสังกะสีจำหน่ายในความหนา 0.55 / 0.70 / 0.85 มม. ยาว 6 เมตรเช่นกันครับ ดูรายการทั้งหมดพร้อมสเปกแต่ละเส้นได้ที่หน้า <a href="/products/category/แปหลังคา แปสำเร็จรูป" style="color:#1a73e8; text-decoration:underline;">แปหลังคา แปสำเร็จรูป</a></p>
+<p>นอกจากสองแบบนี้ ยังมีแปสังกะสีจำหน่ายในความหนา 0.55 / 0.70 / 0.85 มม. ยาว 6 เมตรเช่นกันครับ ดูรายการทั้งหมดพร้อมสเปกแต่ละเส้นได้ที่หน้า แปหลังคา แปสำเร็จรูป</p>
 
-<p>ถ้าอยากเจาะลึกเฉพาะแปอลูซิงค์ อ่านต่อได้ที่บทความ <a href="/articles/แปอลูซิงค์คืออะไร" style="color:#1a73e8; text-decoration:underline;">แปอลูซิงค์คืออะไร</a> ครับ</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแปหลังคา แปสำเร็จรูป ขนาดและสเปก</strong>
+<a href="/products/category/แปหลังคา แปสำเร็จรูป" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/แปหลังคา/แปอลูซิงค์%200.50.webp" alt="แปสำเร็จรูป อลูซิงค์ 0.50 มม." style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แปหลังคา แปสำเร็จรูป</strong><span style="font-size:14.5px; color:#666;">อลูซิงค์ / กัลวาไนซ์ / สังกะสี หนา 0.50–1.00 มม. ยาว 3 และ 6 เมตร</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+
+<p>ถ้าอยากเจาะลึกเฉพาะแปอลูซิงค์ อ่านต่อได้ที่บทความ แปอลูซิงค์คืออะไร ครับ</p>
+<a href="/articles/แปอลูซิงค์คืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article41.webp" alt="แปอลูซิงค์คืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แปอลูซิงค์คืออะไร? รู้จักแปหลังคากันสนิม พร้อมวิธีเลือกใช้</strong><span style="font-size:14.5px; color:#666;">แปอลูซิงค์คืออะไร ต่างจากแปเหล็กทั่วไปอย่างไร รวมข้อดีและวิธีเลือกแปหลังคากันสนิมให้เหมาะกับงานของคุณ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ความหนาแป เลือกยังไงให้เหมาะกับงาน</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความหนาแป เลือกยังไงให้เหมาะกับงาน</strong>
 
 <p>ความหนาแปที่ใช้กันอยู่ในช่วง 0.50–1.00 มม. หลักการเลือกไม่ซับซ้อนครับ ยิ่งวัสดุมุงหนักและระยะพาดยาว ยิ่งควรใช้แปที่หนาขึ้น</p>
 
-<p>• <strong>0.50–0.55 มม.</strong> — งานหลังคาทั่วไปที่วัสดุมุงไม่หนักมาก เช่น งานต่อเติม โรงจอดรถ</p>
-<p>• <strong>0.70 มม.</strong> — งานบ้านพักอาศัยที่ต้องการความมั่นใจเพิ่มขึ้น เป็นความหนาที่ถูกเลือกบ่อย</p>
-<p>• <strong>0.85–1.00 มม.</strong> — งานที่วัสดุมุงมีน้ำหนักมาก หรืองานโครงการที่กำหนดสเปกไว้ชัดเจน</p>
-
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>0.50–0.55 มม.</strong> — งานหลังคาทั่วไปที่วัสดุมุงไม่หนักมาก เช่น งานต่อเติม โรงจอดรถ</li>
+<li style="margin:0.4rem 0;"><strong>0.70 มม.</strong> — งานบ้านพักอาศัยที่ต้องการความมั่นใจเพิ่มขึ้น เป็นความหนาที่ถูกเลือกบ่อย</li>
+<li style="margin:0.4rem 0;"><strong>0.85–1.00 มม.</strong> — งานที่วัสดุมุงมีน้ำหนักมาก หรืองานโครงการที่กำหนดสเปกไว้ชัดเจน</li>
+</ul>
 <p>ถ้าไม่แน่ใจ แนะนำให้ยึดตามสเปกที่ผู้ออกแบบหรือผู้ผลิตวัสดุมุงกำหนดไว้เป็นหลักครับ เพราะแต่ละงานมีระยะและน้ำหนักไม่เท่ากัน</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> แปหลังคากับจันทัน ต่างกันอย่างไร<br /><strong>A:</strong> จันทันคือเหล็กที่วางพาดตามความลาดเอียงของหลังคา ส่วนแปคือเหล็กที่วางขวางบนจันทันอีกชั้นหนึ่งเพื่อรับวัสดุมุง ทั้งสองอย่างทำงานคนละหน้าที่และใช้แทนกันไม่ได้ครับ</p>
 
@@ -5059,9 +5187,10 @@ export const articles = [
 <p>&nbsp;</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">อยากได้ราคาแปหลังคา หรือไม่แน่ใจว่าควรใช้ความหนาไหน</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">อยากได้ราคาแปหลังคา หรือไม่แน่ใจว่าควรใช้ความหนาไหน</p>
   <p style="color:#fff; margin:0 0 12px;">ทักมาคุยกับทีมงานไคสแตนดาร์ดได้เลยครับ มีทั้งอลูซิงค์ กัลวาไนซ์ และสังกะสี พร้อมส่ง</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -5115,20 +5244,26 @@ export const articles = [
     date: "2026-09-10",
     readTime: "3",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 4px;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700; margin:0 0 4px;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง?</p>
 
-<p style="margin:12px 0 0;">"ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง" วันนี้จะอธิบายให้เข้าใจง่าย ๆ พร้อมวิธีเช็กก่อนสั่งของ ไม่ให้ได้ของไม่ตรงสเปกครับ (ถ้ายังไม่รู้จักซีลาย อ่าน <a href="/articles/ซีลายคืออะไร" style="color:#1a73e8; text-decoration:underline;">ซีลายคืออะไร</a> ก่อนได้เลย)</p>
+<p style="margin:12px 0 0;">"ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง" วันนี้จะอธิบายให้เข้าใจง่าย ๆ พร้อมวิธีเช็กก่อนสั่งของ ไม่ให้ได้ของไม่ตรงสเปกครับ (ถ้ายังไม่รู้จักซีลาย อ่าน ซีลายคืออะไร ก่อนได้เลย)</p>
+<a href="/articles/ซีลายคืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article36.webp" alt="ซีลายคืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ซีลายคืออะไร? รู้จักโครงคร่าวฝ้าฉาบเรียบที่ช่างนิยมใช้</strong><span style="font-size:14.5px; color:#666;">ซีลาย (C-Line) คือโครงคร่าวเหล็กชุบสังกะสีสำหรับฝ้าฉาบเรียบ รู้จักข้อดีข้อเสีย ความต่างจากโครงที-บาร์ และข้อควรระวังตอนติดตั้ง</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">"เบอร์" ในซีลาย หมายถึงอะไร</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">"เบอร์" ในซีลาย หมายถึงอะไร</strong>
 <p>"เบอร์" คือตัวเลขที่ใช้เรียกความหนา-บางของเนื้อเหล็กที่ใช้ทำโครง หลักง่าย ๆ คือ <strong>ตัวเลขยิ่งน้อย เหล็กยิ่งหนา</strong> ดังนั้นเบอร์ 24 จะหนากว่าและแข็งแรงกว่าเบอร์ 26</p>
 <p>แต่ "เบอร์" แต่ละโรงงานอาจจะใช้น้ำหนักที่ต่างกันเล็กน้อย ตัวเลขเบอร์จึงไม่ได้บอกว่าเหมือนกันเสมอไป ตัวเลขที่บอกได้แม่นยำคือ <strong>น้ำหนักต่อเส้น</strong>ครับ</p>
 
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง</strong>
 <p>ซีลายทั้งสองเบอร์หน้าตาเหมือนกัน เป็นเหล็กชุบกัลวาไนซ์หน้าตัดรูปตัว C ความยาวเส้นละ 4 เมตร ขนาดหน้าตัดใกล้เคียงกัน ต่างกันที่เนื้อเหล็กหนาไม่เท่ากัน ซึ่งเห็นได้ชัดจากน้ำหนักต่อเส้น</p>
 
-<table style="width:100%; border-collapse:collapse; margin:12px 0; font-size:15px;">
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; text-align:left; padding:10px 12px;">หัวข้อ</th>
@@ -5166,17 +5301,33 @@ export const articles = [
 </table>
 
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เลือกเบอร์ไหนดี</strong>
-<p><strong>เลือกเบอร์ 24 เมื่อ</strong><br />
-- ฝ้าผืนใหญ่ ระยะแขวนห่าง หรือมีการซ้อนแผ่นยิปซัมสองชั้น<br />
-- มีของหนักฝากไว้บนฝ้า เช่น ดวงโคม ช่องเซอร์วิส งานระบบ<br />
-- เป็นงานโครงการที่ต้องส่งมอบและรับประกันงาน ไม่อยากเสี่ยงฝ้าแอ่นทีหลัง</p>
-<p><strong>เลือกเบอร์ 26 เมื่อ</strong><br />
-- ฝ้าห้องขนาดปกติ ยิปซัมชั้นเดียว ไม่มีของหนักแขวน<br />
-- ต้องคุมงบ และช่างคุมระยะโครงตามมาตรฐานได้แน่นอน</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เลือกเบอร์ไหนดี</strong>
+<p><strong>เลือกเบอร์ 24 เมื่อ</strong></p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;">ฝ้าผืนใหญ่ ระยะแขวนห่าง หรือมีการซ้อนแผ่นยิปซัมสองชั้น</li>
+<li style="margin:0.4rem 0;">มีของหนักฝากไว้บนฝ้า เช่น ดวงโคม ช่องเซอร์วิส งานระบบ</li>
+<li style="margin:0.4rem 0;">เป็นงานโครงการที่ต้องส่งมอบและรับประกันงาน ไม่อยากเสี่ยงฝ้าแอ่นทีหลัง</li>
+</ul>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบซีลาย เบอร์ 24 ขนาดและสเปก</strong>
+<a href="/products/ซีลาย-080-085-กก-ขนาด-4-เมตร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อุปกรณ์ช่างฝ้า/ซีลาย.webp" alt="โครงซีลาย เบอร์ 24 ยาว 4 เมตร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ซีลาย เบอร์ 24</strong><span style="font-size:14.5px; color:#666;">0.80–0.85 กก. ยาว 4 เมตร ราคา 36 บาท (ยังไม่รวม VAT 7%)</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+<p><strong>เลือกเบอร์ 26 เมื่อ</strong></p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;">ฝ้าห้องขนาดปกติ ยิปซัมชั้นเดียว ไม่มีของหนักแขวน</li>
+<li style="margin:0.4rem 0;">ต้องคุมงบ และช่างคุมระยะโครงตามมาตรฐานได้แน่นอน</li>
+</ul>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบซีลาย เบอร์ 26 ขนาดและสเปก</strong>
+<a href="/products/ซีลาย-0.60-0.65-กก-ขนาด-4-เมตร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อุปกรณ์ช่างฝ้า/ซีลาย.webp" alt="โครงซีลาย เบอร์ 26 ยาว 4 เมตร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ซีลาย เบอร์ 26</strong><span style="font-size:14.5px; color:#666;">0.60–0.65 กก. ยาว 4 เมตร ราคา 32 บาท (ยังไม่รวม VAT 7%)</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 <p><strong>Q:</strong> เบอร์ยิ่งน้อย ยิ่งหนาจริงไหม?<br /><strong>A:</strong> จริงครับ เบอร์ 24 หนากว่าเบอร์ 26 เสมอ</p>
 <p>&nbsp;</p>
 <p><strong>Q:</strong> ฝ้าบ้านทั่วไปใช้เบอร์ 26 ได้ไหม?<br /><strong>A:</strong> ได้ครับ ถ้าเป็นฝ้ายิปซัมชั้นเดียว ห้องขนาดปกติ ไม่มีของหนักแขวน และช่างคุมระยะโครงตามมาตรฐาน แต่ถ้าเป็นฝ้าผืนใหญ่หรือซ้อนแผ่นสองชั้น แนะนำเบอร์ 24 จะปลอดภัยกว่า</p>
@@ -5184,9 +5335,10 @@ export const articles = [
 <p><strong>Q:</strong> ซีลายเบอร์ 24 กับ 26 ราคาต่างกันเท่าไหร่?<br /><strong>A:</strong> โดยทั่วไปเบอร์ 24 ราคาจะสูงกว่าเบอร์ 26 ครับ โดยราคาขึ้นอยู่กับน้ำหนักต่อเส้น ปริมาณที่สั่ง และช่วงเวลา แนะนำทักมาทาง LINE เพื่อขอราคาล่าสุดพร้อมใบเสนอราคาได้เลยครับ</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-<p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 6px;">ต้องการซีลายสำหรับงานฝ้าฉาบเรียบ?</p>
-<p style="color:#fff; margin:0 0 14px;">ทีมงาน KAI Standard ช่วยเลือกเบอร์และน้ำหนักให้เหมาะกับหน้างานของคุณ มีสต็อกพร้อมส่ง พร้อมใบเสนอราคา</p>
-<a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">ต้องการซีลายสำหรับงานฝ้าฉาบเรียบ?</p>
+  <p style="color:#fff; margin:0 0 12px;">ทีมงาน KAI Standard ช่วยเลือกเบอร์และน้ำหนักให้เหมาะกับหน้างานของคุณ มีสต็อกพร้อมส่ง พร้อมใบเสนอราคา</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -5972,65 +6124,95 @@ export const articles = [
     date: "2026-10-05",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">ห้องเล่นเกม แคสเกม ใช้อะไรทำผนังและฝ้าดี? ให้เสียงไมค์ชัด ไม่ก้อง</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ห้องเล่นเกม แคสเกม ใช้อะไรทำผนังและฝ้าดี? ให้เสียงไมค์ชัด ไม่ก้อง</p>
 
 <p>ใครกำลังจัดห้องเล่นเกมหรือห้องแคสเกม น่าจะเคยเจอปัญหานี้ เปิดไมค์แล้วเสียงก้อง ฟังไม่รู้เรื่อง หลายครั้งปัญหาไม่ได้อยู่ที่ไมค์แต่อยู่ที่ผนังและฝ้าของห้องครับ บทความนี้จะสรุปให้ว่าควรใช้วัสดุอะไร และติดตรงไหนถึงได้ผล</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ทำไมห้องเล่นเกมถึงเสียงก้อง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมห้องเล่นเกมถึงเสียงก้อง</strong>
 
 <p>ห้องเล่นเกมส่วนใหญ่เป็นห้องขนาดเล็ก ผนังปูนเรียบ ฝ้ายิปซัมเรียบ พื้นกระเบื้องหรือลามิเนต ทุกผิวเป็นผิวแข็งที่สะท้อนเสียงได้ดี เวลาพูด เสียงจะวิ่งชนผนังและเพดานแล้วเด้งกลับเข้าไมค์ซ้ำ ๆ ไมค์เลยเก็บทั้งเสียงพูดจริงและเสียงสะท้อนไปพร้อมกัน</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เสียงก้อง กับ เสียงเล็ดลอดออกนอกห้อง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เสียงก้อง กับ เสียงเล็ดลอดออกนอกห้อง</strong>
 
 <p>ปัญหาเสียงในห้องเกมมี 2 เรื่องที่คนมักเข้าใจว่าเป็นเรื่องเดียวกัน</p>
 
-<p>• <strong>เสียงก้องในห้อง</strong> — เสียงสะท้อนไปมาภายในห้อง ทำให้เสียงไม่ชัด เรื่องนี้แก้ด้วยแผ่นซับเสียงและฝ้าอะคูสติก<br />
-- <strong>เสียงเล็ดลอดออกนอกห้อง</strong> — เสียงตะโกนตอนเล่นเกมดังไปรบกวนคนในบ้านหรือห้องข้าง ๆ เรื่องนี้ต้องใช้ฉนวนกันเสียงในผนังและเหนือฝ้า ร่วมกับการอุดรอยรั่วรอบประตูหน้าต่าง</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>เสียงก้องในห้อง</strong> — เสียงสะท้อนไปมาภายในห้อง ทำให้เสียงไม่ชัด เรื่องนี้แก้ด้วยแผ่นซับเสียงและฝ้าอะคูสติก</li>
+<li style="margin:0.4rem 0;"><strong>เสียงเล็ดลอดออกนอกห้อง</strong> — เสียงตะโกนตอนเล่นเกมดังไปรบกวนคนในบ้านหรือห้องข้าง ๆ เรื่องนี้ต้องใช้ฉนวนกันเสียงในผนังและเหนือฝ้า ร่วมกับการอุดรอยรั่วรอบประตูหน้าต่าง</li>
+</ul>
 
 <p>สองเรื่องนี้ใช้วัสดุคนละแบบ ถ้าอยากได้ทั้งเสียงไมค์ชัดและไม่รบกวนคนอื่น ต้องวางแผนทั้งสองส่วนไปพร้อมกันครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ผนัง: ติดตรงไหนให้ได้ผลที่สุด</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ผนัง: ติดตรงไหนให้ได้ผลที่สุด</strong>
 
 <p>ไม่จำเป็นต้องติดเต็มทุกผนัง ให้เริ่มจากจุดที่เสียงสะท้อนเข้าไมค์มากที่สุดก่อน</p>
 
-<p>• <strong>ผนังด้านหลังตัวคุณ</strong> — ไมค์หันมาทางคุณ ผนังด้านหลังจึงอยู่ตรงหน้าไมค์พอดี จุดนี้สำคัญที่สุด และยังเป็นฉากหลังในกล้องด้วย<br />
-- <strong>ผนังด้านหน้า (ฝั่งโต๊ะและจอ)</strong> — เสียงพูดกระทบผนังนี้ก่อนแล้วเด้งกลับ</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>ผนังด้านหลังตัวคุณ</strong> — ไมค์หันมาทางคุณ ผนังด้านหลังจึงอยู่ตรงหน้าไมค์พอดี จุดนี้สำคัญที่สุด และยังเป็นฉากหลังในกล้องด้วย</li>
+<li style="margin:0.4rem 0;"><strong>ผนังด้านหน้า (ฝั่งโต๊ะและจอ)</strong> — เสียงพูดกระทบผนังนี้ก่อนแล้วเด้งกลับ</li>
+</ul>
 
 <img src="/articles/article51-1.webp" alt="ตำแหน่งติดแผ่นซับเสียงในห้องเล่นเกม ผนังด้านหลังผู้เล่นและผนังด้านหน้าโต๊ะคอม" style="width:100%; height:auto; border-radius:6px; margin:1rem 0;" />
 
-<p>วัสดุที่เหมาะกับผนังที่สุดคือ <a href="/products/category/แผ่นซับเสียง" style="color:#1a73e8; text-decoration:underline;">แผ่นซับเสียงโพลีเอสเตอร์</a> น้ำหนักเบา ผิวหน้าเรียบ ดูเรียบร้อยเวลาอยู่ในเฟรมกล้อง ถ้าต้องการคุมงบ ใช้แผ่นฝ้าอะคูสติกติดผนังแทนได้ ราคาประหยัดกว่ามาก แต่จะเห็นรอยต่อระหว่างแผ่นชัดกว่า</p>
+<p>วัสดุที่เหมาะกับผนังที่สุดคือ แผ่นซับเสียงโพลีเอสเตอร์ น้ำหนักเบา ผิวหน้าเรียบ ดูเรียบร้อยเวลาอยู่ในเฟรมกล้อง ถ้าต้องการคุมงบ ใช้แผ่นฝ้าอะคูสติกติดผนังแทนได้ ราคาประหยัดกว่ามาก แต่จะเห็นรอยต่อระหว่างแผ่นชัดกว่า</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นซับเสียง ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นซับเสียง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/acousticpolyester.webp" alt="แผ่นซับเสียงติดผนัง KS-501 โพลีเอสเตอร์" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นซับเสียงติดผนัง</strong><span style="font-size:14.5px; color:#666;">KS-501 / KS-502 / SCG Cylence Zandera ขนาด 30x30 ถึง 60x240 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ฝ้า: อย่าลืมเพดาน</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้า: อย่าลืมเพดาน</strong>
 
-<p>หลายคนติดแผ่นซับเสียงที่ผนังจนครบ แต่เสียงยังก้องอยู่ เพราะเสียงยังสะท้อนระหว่างพื้นกับเพดาน ถ้าห้องยังไม่ได้ทำฝ้า หรือกำลังรีโนเวท ให้เลือกใช้ <a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">แผ่นฝ้าอะคูสติก</a> บนโครง T-bar แทนแผ่นยิปซัมเรียบ จะช่วยลดเสียงก้องได้ทั้งห้อง และยังเปิดฝ้าเข้าไปเดินสายไฟ สายแลน หรือดูงานระบบได้ง่าย</p>
+<p>หลายคนติดแผ่นซับเสียงที่ผนังจนครบ แต่เสียงยังก้องอยู่ เพราะเสียงยังสะท้อนระหว่างพื้นกับเพดาน ถ้าห้องยังไม่ได้ทำฝ้า หรือกำลังรีโนเวท ให้เลือกใช้ แผ่นฝ้าอะคูสติก บนโครง T-bar แทนแผ่นยิปซัมเรียบ จะช่วยลดเสียงก้องได้ทั้งห้อง และยังเปิดฝ้าเข้าไปเดินสายไฟ สายแลน หรือดูงานระบบได้ง่าย</p>
 
-<p>อยากรู้ว่ามีพื้นที่แบบไหนอีกที่ควรใช้ฝ้าอะคูสติก อ่านต่อได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<p>อยากรู้ว่ามีพื้นที่แบบไหนอีกที่ควรใช้ฝ้าอะคูสติก อ่านต่อได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ฉนวนกันเสียง: ตัวช่วยเรื่องเสียงเล็ดลอด</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฉนวนกันเสียง: ตัวช่วยเรื่องเสียงเล็ดลอด</strong>
 
 <p>ถ้าห้องเล่นเกมอยู่ติดห้องนอนหรือห้องของคนอื่นในบ้าน แผ่นซับเสียงอย่างเดียวไม่พอ ต้องเพิ่มฉนวนกันเสียงเข้าไปในจุดที่เสียงเดินทางผ่าน</p>
 
-<p>• <strong>ในผนังเบา</strong> — ถ้ากั้นห้องด้วยผนังโครงเหล็กและแผ่นยิปซัม ให้ใส่ฉนวน เช่น ฉนวนใยหิน ไว้ในช่องว่างระหว่างแผ่นผนังทั้งสองฝั่ง ผนังกลวงจะส่งเสียงทะลุได้ง่ายกว่าผนังที่มีฉนวนอยู่ข้างในมาก<br />
-- <strong>เหนือฝ้า</strong> — วางฉนวนบนแผ่นฝ้า ช่วยลดเสียงที่ลอดขึ้นไปในช่องใต้หลังคา แล้วไปออกห้องข้าง ๆ ที่ใช้ช่องเหนือฝ้าเดียวกัน</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>ในผนังเบา</strong> — ถ้ากั้นห้องด้วยผนังโครงเหล็กและแผ่นยิปซัม ให้ใส่ฉนวน เช่น ฉนวนใยหิน ไว้ในช่องว่างระหว่างแผ่นผนังทั้งสองฝั่ง ผนังกลวงจะส่งเสียงทะลุได้ง่ายกว่าผนังที่มีฉนวนอยู่ข้างในมาก</li>
+<li style="margin:0.4rem 0;"><strong>เหนือฝ้า</strong> — วางฉนวนบนแผ่นฝ้า ช่วยลดเสียงที่ลอดขึ้นไปในช่องใต้หลังคา แล้วไปออกห้องข้าง ๆ ที่ใช้ช่องเหนือฝ้าเดียวกัน</li>
+</ul>
 
-<p>สิ่งที่ต้องจำคือ ฉนวนจะได้ผลดีก็ต่อเมื่อไม่มีรอยรั่ว ช่องใต้ประตู รอยต่อรอบวงกบ หรือช่องปลั๊กไฟที่เจาะทะลุผนัง เป็นทางที่เสียงลอดออกไปได้ง่ายที่สุด อ่านเรื่องฉนวนเพิ่มเติมได้ที่ <a href="/articles/ฉนวนใยหินคืออะไร" style="color:#1a73e8; text-decoration:underline;">ฉนวนใยหินคืออะไร</a></p>
+<p>สิ่งที่ต้องจำคือ ฉนวนจะได้ผลดีก็ต่อเมื่อไม่มีรอยรั่ว ช่องใต้ประตู รอยต่อรอบวงกบ หรือช่องปลั๊กไฟที่เจาะทะลุผนัง เป็นทางที่เสียงลอดออกไปได้ง่ายที่สุด อ่านเรื่องฉนวนเพิ่มเติมได้ที่ ฉนวนใยหินคืออะไร</p>
+<a href="/articles/ฉนวนใยหินคืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article42.webp" alt="ฉนวนใยหินคืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฉนวนใยหินคืออะไร ต่างจากแร่ใยหิน (แอสเบสตอส) ยังไง</strong><span style="font-size:14.5px; color:#666;">ฉนวนใยหินคือฉนวนที่ผลิตจากการหลอมหินบะซอลต์ ไม่ใช่แอสเบสตอสอย่างที่หลายคนเข้าใจผิด มาดูคุณสมบัติ สเปกจริง และการใช้งานที่เหมาะสมกัน</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เปรียบเทียบวัสดุสำหรับห้องเล่นเกม</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เปรียบเทียบวัสดุสำหรับห้องเล่นเกม</strong>
 
 <div style="overflow-x:auto;">
-<table style="width:100%; border-collapse:collapse; font-size:14px;">
+<table style="width:100%; border-collapse:collapse;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">วัสดุ</th>
@@ -6064,38 +6246,44 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ความผิดพลาดที่เจอบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความผิดพลาดที่เจอบ่อย</strong>
 
-<p>• <strong>ติดแผ่นซับเสียงแน่นเต็มทุกผนัง</strong> — ห้องจะทึบเกินไป เสียงดูอับ ๆ ไม่เป็นธรรมชาติ ติดเฉพาะจุดสำคัญก็พอ อีกทั้งงบประมาณไม่บานปลาย<br />
-- <strong>คิดว่าติดแผ่นซับเสียงแล้วเสียงจะไม่ออกนอกห้อง</strong> — แผ่นซับเสียงลดเสียงก้องในห้อง ถ้าจะกันเสียงออกต้องใช้ฉนวนในผนังและเหนือฝ้า<br />
-- <strong>ลืมเพดาน</strong> — ผนังครบแล้วแต่ฝ้ายังเป็นยิปซัมเรียบ เสียงก็ยังก้องอยู่</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>ติดแผ่นซับเสียงแน่นเต็มทุกผนัง</strong> — ห้องจะทึบเกินไป เสียงดูอับ ๆ ไม่เป็นธรรมชาติ ติดเฉพาะจุดสำคัญก็พอ อีกทั้งงบประมาณไม่บานปลาย</li>
+<li style="margin:0.4rem 0;"><strong>คิดว่าติดแผ่นซับเสียงแล้วเสียงจะไม่ออกนอกห้อง</strong> — แผ่นซับเสียงลดเสียงก้องในห้อง ถ้าจะกันเสียงออกต้องใช้ฉนวนในผนังและเหนือฝ้า</li>
+<li style="margin:0.4rem 0;"><strong>ลืมเพดาน</strong> — ผนังครบแล้วแต่ฝ้ายังเป็นยิปซัมเรียบ เสียงก็ยังก้องอยู่</li>
+</ul>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> ติดแผ่นซับเสียงแล้ว เสียงเล่นเกมจะไม่ดังไปห้องข้าง ๆ ใช่ไหม?<br />
 <strong>A:</strong> ไม่ใช่ครับ แผ่นซับเสียงช่วยลดเสียงก้องภายในห้อง ทำให้เสียงไมค์ชัดขึ้น แต่ไม่ได้กันเสียงทะลุผนังออกไป ถ้าต้องการกันเสียงออกนอกห้อง ต้องใส่ฉนวนกันเสียงในผนังและเหนือฝ้า และอุดรอยรั่วรอบประตูหน้าต่างด้วย</p>
 
-<p> </p>
+<p>&nbsp;</p>
 
 <p><strong>Q:</strong> ต้องติดแผ่นซับเสียงเต็มผนังทุกด้านไหม?<br />
 <strong>A:</strong> ไม่จำเป็นครับ เริ่มจากผนังด้านหลังตัวเองและผนังด้านหน้าก่อน แล้วลองอัดเสียงไมค์ฟัง ถ้ายังก้องค่อยเพิ่มที่ฝ้า</p>
 
-<p> </p>
+<p>&nbsp;</p>
 
 <p><strong>Q:</strong> ใช้แผ่นฝ้าอะคูสติกติดผนังแทนแผ่นซับเสียงได้ไหม?<br />
 <strong>A:</strong> ได้ครับ เป็นทางเลือกที่ประหยัดงบกว่ามาก แต่จะเห็นรอยต่อระหว่างแผ่นชัดกว่า ถ้าผนังนั้นอยู่ในเฟรมกล้อง แนะนำแผ่นซับเสียงโพลีเอสเตอร์จะดูเรียบร้อยกว่า</p>
 
-<p> </p>
+<p>&nbsp;</p>
 
 <p><strong>Q:</strong> ห้องเล่นเกมขนาดนี้ต้องใช้กี่แผ่น?<br />
 <strong>A:</strong> ขึ้นอยู่กับขนาดห้องและจุดที่จะติดครับ ส่งขนาดห้องมาทาง LINE ทีมงานช่วยคำนวณจำนวนแผ่นให้ได้</p>
 
+
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">กำลังจัดห้องเล่นเกม ห้องแคสเกมอยู่ใช่ไหม?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">กำลังจัดห้องเล่นเกม ห้องแคสเกมอยู่ใช่ไหม?</p>
   <p style="color:#fff; margin:0 0 12px;">ส่งขนาดห้องมาทาง LINE ทีมงานช่วยแนะนำวัสดุผนัง ฝ้า และฉนวน พร้อมคำนวณจำนวนแผ่นให้ครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -6724,52 +6912,85 @@ export const articles = [
     date: "2026-10-28",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">เข้าบ้านใหม่ ทำไมเสียงก้อง?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">เข้าบ้านใหม่ ทำไมเสียงก้อง?</p>
 
 <p>หลายคนมักเจอเรื่องเดียวกัน เวลาซื้อบ้านใหม่แล้วรู้สึกเสียงมันก้อง พูดแล้วเสียงสะท้อนไปมา โดยเฉพาะตอนคุยกันฟังยากสุดๆ</p>
 <p>แต่ไม่ต้องตกใจครับ บ้านไม่ได้มีปัญหาอะไร แต่เป็นเรื่องของ "เสียงสะท้อน" ที่มักเกิดกับบ้านเปล่า มาดูกันครับว่าเกิดจากอะไร และจะแก้ยังไง</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ทำไมบ้านใหม่ถึงเสียงก้อง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมบ้านใหม่ถึงเสียงก้อง</strong>
 <p>เสียงก้องเกิดจากเสียงที่วิ่งไปชนพื้น ผนัง และเพดาน แล้วสะท้อนกลับมาซ้ำๆทำให้เสียงก้อง ถ้าในห้องไม่มีอะไรช่วยดูดซับ เสียงก็จะค้างอยู่ในห้องนานขึ้น หรือถ้าให้พูดง่ายๆ "ของยังน้อย" เสียงเลยก้องครับ</p>
-<ul>
-  <li><strong>ยังไม่มีของนุ่มๆ ในบ้าน</strong> — โซฟา พรม ผ้าม่าน ที่นอน คือตัวช่วยดูดซับเสียง พอบ้านยังว่าง เสียงก็สะท้อนได้เต็มที่ เพราะฉะนั้นเวลายังไม่มีเฟอร์นิเจอร์ บ้านเลยก้อง</li>
-  <li><strong>ผิววัสดุแข็งและเรียบ</strong> — กระเบื้อง พื้นลามิเนต กระจกบานใหญ่ ผนังฉาบปูนทาสี วัสดุพวกนี้สะท้อนเสียงได้ดี</li>
-  <li><strong>เพดานสูงหรือโถงดับเบิ้ลวอลุ่ม</strong> — ห้องยิ่งสูง ระยะของเสียงยิ่งค้าง อ่านเพิ่มได้ที่ <a href="/articles/ทำไมห้องเพดานสูงเสียงก้อง" style="color:#1a73e8; text-decoration:underline;">ทำไมห้องฝ้าเพดานสูงถึงเสียงก้อง</a></li>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>ยังไม่มีของนุ่มๆ ในบ้าน</strong> — โซฟา พรม ผ้าม่าน ที่นอน คือตัวช่วยดูดซับเสียง พอบ้านยังว่าง เสียงก็สะท้อนได้เต็มที่ เพราะฉะนั้นเวลายังไม่มีเฟอร์นิเจอร์ บ้านเลยก้อง</li>
+  <li style="margin:0.4rem 0;"><strong>ผิววัสดุแข็งและเรียบ</strong> — กระเบื้อง พื้นลามิเนต กระจกบานใหญ่ ผนังฉาบปูนทาสี วัสดุพวกนี้สะท้อนเสียงได้ดี</li>
+  <li style="margin:0.4rem 0;"><strong>เพดานสูงหรือโถงดับเบิ้ลวอลุ่ม</strong> — ห้องยิ่งสูง ระยะของเสียงยิ่งค้าง อ่านเพิ่มได้ที่ ทำไมห้องฝ้าเพดานสูงถึงเสียงก้อง</li>
 </ul>
+<a href="/articles/ทำไมห้องเพดานสูงเสียงก้อง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article18.webp" alt="ทำไมห้องเพดานสูงเสียงก้อง" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ทำไมห้องฝ้าเพดานสูงถึงเสียงก้อง อู้อี้ ฟังยาก (แถมวิธีแก้!)</strong><span style="font-size:14.5px; color:#666;">ห้องเพดานสูงดูโปร่งโล่งอลังการ แต่ทำไมพูดคุยกันแล้วต้องตะโกน หรือประชุมกันแล้วฟังไม่รู้เรื่อง? ไคสบอยอธิบายสาเหตุและวิธีแก้ที่ตรงจุด</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ของเข้าบ้านแล้ว เสียงก้องจะหายไปเองไหม?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ของเข้าบ้านแล้ว เสียงก้องจะหายไปเองไหม?</strong>
 <p>ช่วยได้เยอะครับ พอมีโซฟา เตียง ผ้าม่าน พรม และของใช้ต่างๆ เสียงจะมีที่ให้ดูดซับมากขึ้น ห้องจะฟังง่ายขึ้นเอง</p>
 <p>แต่บ้านบางแบบยังก้องอยู่แม้ของเข้าครบแล้ว เช่น บ้านสไตล์มินิมอลที่ตั้งใจให้ของน้อย ห้องแบบเปิดโล่งที่รวมนั่งเล่น ครัว และโต๊ะทานข้าวไว้ด้วยกัน หรือบ้านที่มีดับเบิ้ลวอลุ่มมักเจอปัญหานี้มาก (ถ้าไม่มีกระจกบานใหญ่)</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แก้เสียงก้องยังไงดี</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แก้เสียงก้องยังไงดี</strong>
 <p><strong>1. เริ่มจากของเฟอร์นิเจอร์นุ่มๆ ก่อน</strong><br />พรมผืนใหญ่ ผ้าม่านหนา โซฟาผ้า ชั้นหนังสือ ช่วยลดเสียงสะท้อนได้จริง และทำได้ทันทีตั้งแต่วันแรก แต่หากมีครบแล้วยังก้องต้องดูข้อถัดไปครับ</p>
-<p><strong>2. ถ้ายังก้องอยู่ ใช้แผ่นอะคูสติก แผ่นซับเสียง</strong><br /><a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">แผ่นอะคูสติก</a>ติดได้ทั้งบนฝ้าและผนัง ทำหน้าที่ดูดซับเสียงที่สะท้อนอยู่ในห้อง ไม่จำเป็นต้องติดเต็มทุกผนัง เลือกติดเฉพาะจุดที่เสียงสะท้อนมากก็ช่วยได้ ดูว่าพื้นที่แบบไหนควรใช้ได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<p><strong>2. ถ้ายังก้องอยู่ ใช้แผ่นอะคูสติก แผ่นซับเสียง</strong><br />แผ่นอะคูสติกติดได้ทั้งบนฝ้าและผนัง ทำหน้าที่ดูดซับเสียงที่สะท้อนอยู่ในห้อง ไม่จำเป็นต้องติดเต็มทุกผนัง เลือกติดเฉพาะจุดที่เสียงสะท้อนมากก็ช่วยได้ ดูว่าพื้นที่แบบไหนควรใช้ได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เสียงก้อง ไม่ใช่เสียงดังจากข้างห้อง</strong>
-<p>แผ่นอะคูสติกช่วยลดเสียงสะท้อนภายในห้อง แต่ไม่ได้กันเสียงที่ดังมาจากห้องข้างๆ หรือจากถนน ถ้าปัญหาคือเสียงทะลุเข้ามา ต้องแก้คนละแบบ อ่านต่อได้ที่ <a href="/articles/ห้องนอนเสียงดังทำยังไงดี" style="color:#1a73e8; text-decoration:underline;">เสียงดังทะลุเข้าห้องนอน ทำยังไงดี?</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เสียงก้อง ไม่ใช่เสียงดังจากข้างห้อง</strong>
+<p>แผ่นอะคูสติกช่วยลดเสียงสะท้อนภายในห้อง แต่ไม่ได้กันเสียงที่ดังมาจากห้องข้างๆ หรือจากถนน ถ้าปัญหาคือเสียงทะลุเข้ามา ต้องแก้คนละแบบ อ่านต่อได้ที่ เสียงดังทะลุเข้าห้องนอน ทำยังไงดี?</p>
+<a href="/articles/ห้องนอนเสียงดังทำยังไงดี" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article55.webp" alt="ห้องนอนเสียงดังทำยังไงดี" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">เสียงดังทะลุเข้าห้องนอน ทำยังไงดี?</strong><span style="font-size:14.5px; color:#666;">นอนไม่หลับเพราะเสียงดัง? เช็คให้เจอว่าเสียงเข้ามาทางหน้าต่าง ผนัง หรือฝ้า แล้วแก้ให้ตรงจุด</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> เสียงก้องในบ้านใหม่ หายไปเองได้ไหม?<br /><strong>A:</strong> หายไปได้ส่วนหนึ่งครับ เมื่อมีเฟอร์นิเจอร์ ผ้าม่าน และพรมเข้ามา แต่ถ้าเป็นบ้านมินิมอล ห้องเปิดโล่ง หรือเพดานสูง มักยังก้องอยู่และต้องใช้แผ่นอะคูสติกช่วย</p>
-<p> </p>
-<p><strong>Q:</strong> อยู่คอนโด ติดแผ่นซับเสียงที่ผนังเองได้ไหม?<br /><strong>A:</strong> ได้ครับ แต่ควรเช็คกฎของนิติบุคคลก่อนว่าอนุญาตให้ติดหรือเจาะผนังได้แค่ไหน สำหรับคนที่อยากติดเอง <a href="/products/category/แผ่นซับเสียง" style="color:#1a73e8; text-decoration:underline;">แผ่นซับเสียงโพลีเอสเตอร์ (PET)</a> เป็นตัวเลือกที่ติดตั้งเองได้ ถ้าไม่แน่ใจเรื่องวิธีติด ทักมาถามทาง LINE ได้เลยครับ</p>
-<p> </p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> อยู่คอนโด ติดแผ่นซับเสียงที่ผนังเองได้ไหม?<br /><strong>A:</strong> ได้ครับ แต่ควรเช็คกฎของนิติบุคคลก่อนว่าอนุญาตให้ติดหรือเจาะผนังได้แค่ไหน สำหรับคนที่อยากติดเอง แผ่นซับเสียงโพลีเอสเตอร์ (PET) เป็นตัวเลือกที่ติดตั้งเองได้ ถ้าไม่แน่ใจเรื่องวิธีติด ทักมาถามทาง LINE ได้เลยครับ</p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> ปล่อยเสียงไว้แบบนั้นได้มั้ย? ไม่อยากแก้เปลืองงบประมาณ<br /><strong>A:</strong> ขึ้นกับการใช้งานครับ แต่หากปล่อยทิ้งไว้โดยเฉพาะบ้าน อาจทำให้ต้องตะเบ็งกันคุยมากขึ้น และรู้สึกเหมือนตะโกนกันทุกครั้ง รวมถึงบางคนรู้สึกเวียนหัวเวลาได้ยินเสียงก้องมากๆ เพื่อความสัมพันธ์ที่ดีในครอบครัวแนะนำให้แก้ปัญหานี้ครับ</p>
 
+<p>&nbsp;</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นซับเสียง ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นซับเสียง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/acousticpolyester.webp" alt="แผ่นซับเสียงติดผนัง KS-501 โพลีเอสเตอร์" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นซับเสียงติดผนัง</strong><span style="font-size:14.5px; color:#666;">KS-501 / KS-502 / SCG Cylence Zandera ขนาด 30x30 ถึง 60x240 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">บ้านใหม่เสียงก้อง ไม่รู้จะเริ่มตรงไหน?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">บ้านใหม่เสียงก้อง ไม่รู้จะเริ่มตรงไหน?</p>
   <p style="color:#fff; margin:0 0 12px;">ส่งรูปห้องมาให้ทีมงานดูทาง LINE ได้เลยครับ ช่วยแนะนำแผ่นที่เหมาะกับพื้นที่ให้</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -6815,41 +7036,123 @@ export const articles = [
     date: "2026-10-31",
     readTime: "3",
     content: `
-<p style="font-size:28px; font-weight:700;">ฝ้าคอนโด แต่งยังไงได้บ้าง?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ฝ้าคอนโด แต่งยังไงได้บ้าง?</p>
 
 <p>ฝ้าคอนโดส่วนใหญ่เป็นฝ้ายิปซั่มฉาบเรียบสีขาวที่โครงการทำมาให้ แต่บางครั้งมันก็ดูจืดเหลือเกิน อยากแต่งห้องแต่ก็ไม่อยากทุบ อยากรื้อ!</p>
 <p>วันนี้ไคสแตนดาร์ดจะมาแนะนำวัสดุปิดผิวฝ้าโดยที่สามารถติดตั้งได้เร็ว ง่ายและก่อสร้างไม่ยากกันครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">1. ไม้ฝ้าระแนง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">1. ไม้ฝ้าระแนง</strong>
 <p>วัสดุยอดฮิต ติดตั้งได้ง่ายและรวดเร็ว มีหลายสีให้เลือก ให้ความรู้สึกหรูหราครับ แต่ข้อเสียอาจจะมีบ้างโดยเฉพาะห้องที่มีขนาดแคบ หากเลือกประเภทที่เห็นเส้นชัดเกินไป อาจทำให้ห้องดูเล็กกว่าความเป็นจริง และข้อเสียอีกข้อคือ หากเลือกใช้ระบบที่มีร่อง อาจจะทำให้เก็บฝุ่นครับ</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">2. ทาสี</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">2. ทาสี</strong>
 <p>ต้นทุนต่ำและเปลี่ยนบรรยากาศห้องได้ง่ายๆแม้ขนาดห้องจำกัด แต่ข้อเสียคือมีระยะทำการที่มากกว่าและต้องคลุมเฟอร์นิเจอร์ให้ดี รวมถึงต้องระบายอากาศให้ถูกต้องขณะทาสี ไม่งั้นกลิ่นจะติดครับ</p>
 
-<strong style="font-size:15px; display:block; margin:1.25rem 0 0.5rem;">2.1 ทาสีเข้ม</strong>
-<p>การเลือกใช้สีที่โทนเข้มขึ้นก็ช่วยปรับให้ห้องมีมิติขึ้น แต่ต้องระวังเรื่องความสว่างที่เพียงพอ รวมถึงสัดส่วนของห้อง การใช้สีแบ่งห้องจะทำให้สัดส่วนของฟังก์ชันชัดเจนขึ้น โดยไม่แนะนำให้สัดส่วนเท่ากันพอดี (50:50) แต่แนะนำที่ 70:30 หรือ 80:20 เพื่อสัดส่วนที่สีเข้มเด่นขึ้นแม้พื้นที่จะน้อยกว่าครับ อ่านต่อ: <a href="/articles/ฝ้าสีเข้มดียังไง" style="color:#1a73e8; text-decoration:underline;">ฝ้าสีเข้มดียังไง</a></p>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2.1 ทาสีเข้ม</strong>
+<p>การเลือกใช้สีที่โทนเข้มขึ้นก็ช่วยปรับให้ห้องมีมิติขึ้น แต่ต้องระวังเรื่องความสว่างที่เพียงพอ รวมถึงสัดส่วนของห้อง การใช้สีแบ่งห้องจะทำให้สัดส่วนของฟังก์ชันชัดเจนขึ้น โดยไม่แนะนำให้สัดส่วนเท่ากันพอดี (50:50) แต่แนะนำที่ 70:30 หรือ 80:20 เพื่อสัดส่วนที่สีเข้มเด่นขึ้นแม้พื้นที่จะน้อยกว่าครับ อ่านต่อ: ฝ้าสีเข้มดียังไง</p>
+<a href="/articles/ฝ้าสีเข้มดียังไง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article17.webp" alt="ฝ้าสีเข้มดียังไง" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฝ้าสีเข้มดียังไง? ข้อดีมักถูกมองข้าม!</strong><span style="font-size:14.5px; color:#666;">ฝ้าสีเข้มไม่ใช่แค่เทรนด์ แต่มีข้อดีด้านการออกแบบและการซ่อนบำรุงที่ทำให้หลายโปรเจกต์เลือกใช้มากขึ้น ไคสบอยมาสรุปให้ฟังกันครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
-<strong style="font-size:15px; display:block; margin:1.25rem 0 0.5rem;">2.2 ทาสีสดขึ้นเช่น ฟ้า ชมพู</strong>
-<p>การเลือกใช้สีที่สดขึ้น ทำให้ห้องกว้างขึ้นอย่างเห็นได้ชัดแม้จะคนละสีกับผนัง อาจจะใช้คู่กับเทคนิคทาสีเข้มเพื่อให้ทั้ง2เฉดเด่นขึ้นมาชัดเจน แต่ต้องระวังเรื่องอายุการใช้งาน นานไปสีอาจคล้ำและไม่ให้ความรู้สึกเหมือนตอนทาเสร็จใหม่ๆครับ อ่านต่อ: <a href="/articles/สีฝ้าเพดานเลือกโทนไหนดี" style="color:#1a73e8; text-decoration:underline;">สีฝ้าเพดานเลือกโทนไหนดี</a></p>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">2.2 ทาสีสดขึ้นเช่น ฟ้า ชมพู</strong>
+<p>การเลือกใช้สีที่สดขึ้น ทำให้ห้องกว้างขึ้นอย่างเห็นได้ชัดแม้จะคนละสีกับผนัง อาจจะใช้คู่กับเทคนิคทาสีเข้มเพื่อให้ทั้ง2เฉดเด่นขึ้นมาชัดเจน แต่ต้องระวังเรื่องอายุการใช้งาน นานไปสีอาจคล้ำและไม่ให้ความรู้สึกเหมือนตอนทาเสร็จใหม่ๆครับ อ่านต่อ: สีฝ้าเพดานเลือกโทนไหนดี</p>
+<a href="/articles/สีฝ้าเพดานเลือกโทนไหนดี" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article12.webp" alt="สีฝ้าเพดานเลือกโทนไหนดี" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">สีฝ้าเพดานเลือกโทนไหนดี?</strong><span style="font-size:14.5px; color:#666;">เทคนิคการเลือกโทนห้องง่ายๆ เพียงแค่เปลี่ยนสีฝ้าเพดาน!</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">3. แผ่น PET หรือโพลีเอสเตอร์</strong>
-<p>ติดตั้งได้ง่ายเช่นกัน และช่วยซับเสียงอีกด้วยครับ การที่เสียงก้องน้อยลง ให้ความรู้สึกห้องสงบและหรูหราขึ้น แม้ภายในห้องจะไม่เปลี่ยนมาก แต่ข้อเสียคือมีความหนาที่เพิ่มเติมขึ้นเช่น 9มม เป็นต้น อาจทำให้รู้สึกเตี้ยลงเล็กน้อย แต่แก้ไขได้โดยติดเป็นบางจุด ให้เกิดความรู้สึกเป็นสเตปเบาๆครับ ดูสินค้า: <a href="/products/category/แผ่นซับเสียง" style="color:#1a73e8; text-decoration:underline;">แผ่นซับเสียงติดผนัง</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">3. แผ่น PET หรือโพลีเอสเตอร์</strong>
+<p>ติดตั้งได้ง่ายเช่นกัน และช่วยซับเสียงอีกด้วยครับ การที่เสียงก้องน้อยลง ให้ความรู้สึกห้องสงบและหรูหราขึ้น แม้ภายในห้องจะไม่เปลี่ยนมาก แต่ข้อเสียคือมีความหนาที่เพิ่มเติมขึ้นเช่น 9มม เป็นต้น อาจทำให้รู้สึกเตี้ยลงเล็กน้อย แต่แก้ไขได้โดยติดเป็นบางจุด ให้เกิดความรู้สึกเป็นสเตปเบาๆครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นซับเสียง PET ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นซับเสียง" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/acousticpolyester.webp" alt="แผ่นซับเสียงติดผนัง KS-501 โพลีเอสเตอร์" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นซับเสียงติดผนัง</strong><span style="font-size:14.5px; color:#666;">KS-501 / KS-502 / SCG Cylence Zandera ขนาด 30x30 ถึง 60x240 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ก่อนเริ่มงาน เช็คกับนิติ</strong>
-<p>ก่อนแต่งฝ้าคอนโด ควรแจ้งนิติล่วงหน้าและถามเวลาที่อนุญาตให้ทำงาน รวมถึงเงินมัดจำความเสียหายส่วนกลาง ระหว่างทำงานห้ามบังหัวสปริงเกอร์และตัวจับควัน และงานรื้อหรือเจาะทุกอย่างต้องขออนุญาตก่อนครับ อ่านต่อ: <a href="/articles/เพดานคอนโดควรสูงเท่าไหร่" style="color:#1a73e8; text-decoration:underline;">เพดานคอนโดควรสูงเท่าไหร่</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ก่อนเริ่มงาน เช็คกับนิติ</strong>
+<p>ก่อนแต่งฝ้าคอนโด ควรแจ้งนิติล่วงหน้าและถามเวลาที่อนุญาตให้ทำงาน รวมถึงเงินมัดจำความเสียหายส่วนกลาง ระหว่างทำงานห้ามบังหัวสปริงเกอร์และตัวจับควัน และงานรื้อหรือเจาะทุกอย่างต้องขออนุญาตก่อนครับ อ่านต่อ: เพดานคอนโดควรสูงเท่าไหร่</p>
+<a href="/articles/เพดานคอนโดควรสูงเท่าไหร่" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article28.webp" alt="เพดานคอนโดควรสูงเท่าไหร่" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">เพดานคอนโดควรสูงเท่าไหร่? มาตรฐานไทยและเทคนิคทำให้ห้องดูโปร่ง</strong><span style="font-size:14.5px; color:#666;">สรุปความสูงเพดานคอนโดมาตรฐานไทย ตั้งแต่คอนโดทั่วไปจนถึง Luxury พร้อมเทคนิคทำให้ห้องดูโปร่งและเพดานสูงขึ้น</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
 <p>แต่งฝ้าคอนโดไม่ต้องทุบหรือรื้อ เลือกได้ทั้งไม้ระแนงเพื่อความหรูหรา ทาสีเพื่อเปลี่ยนบรรยากาศแบบประหยัด หรือแผ่น PET ที่ได้ทั้งความสวยและลดเสียงก้อง และอย่าลืมเช็คกฎนิติก่อนเริ่มงานทุกครั้งครับ</p>
 
+<p>&nbsp;</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+
+<p><strong>Q:</strong> แต่งฝ้าคอนโดต้องทุบหรือรื้อฝ้าเดิมไหม?<br /><strong>A:</strong> ไม่ต้องครับ ทั้ง 3 วิธีในบทความนี้ คือ ไม้ฝ้าระแนง ทาสี และแผ่น PET ทำได้โดยไม่ต้องทุบหรือรื้อ แต่ต้องแจ้งนิติก่อนเริ่มงานทุกครั้ง</p>
+<p>&nbsp;</p>
+
+<p><strong>Q:</strong> ทาฝ้าสีเข้ม ควรแบ่งสัดส่วนยังไง?<br /><strong>A:</strong> ไม่แนะนำให้แบ่งเท่ากันพอดี (50:50) ครับ แนะนำ 70:30 หรือ 80:20 เพื่อให้สีเข้มเด่นขึ้นแม้พื้นที่จะน้อยกว่า และต้องเช็คว่าห้องยังสว่างพอ</p>
+<p>&nbsp;</p>
+
+<p><strong>Q:</strong> ติดแผ่น PET ที่ฝ้าแล้วห้องจะเตี้ยลงไหม?<br /><strong>A:</strong> แผ่นมีความหนาเพิ่มขึ้น เช่น 9 มม. อาจรู้สึกเตี้ยลงเล็กน้อยครับ แก้ได้โดยติดเป็นบางจุด ให้เกิดความรู้สึกเป็นสเตปเบาๆ</p>
+<p>&nbsp;</p>
+
+<p><strong>Q:</strong> ก่อนแต่งฝ้าคอนโดต้องเช็คอะไรกับนิติบ้าง?<br /><strong>A:</strong> แจ้งนิติล่วงหน้า ถามเวลาที่อนุญาตให้ทำงานและเงินมัดจำความเสียหายส่วนกลาง ระหว่างทำงานห้ามบังหัวสปริงเกอร์และตัวจับควัน และงานรื้อหรือเจาะทุกอย่างต้องขออนุญาตก่อนครับ</p>
+
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">อยากรู้ว่าฝ้าห้องคุณต้องใช้วัสดุอะไร?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">อยากรู้ว่าฝ้าห้องคุณต้องใช้วัสดุอะไร?</p>
   <p style="color:#fff; margin:0 0 12px;">ส่งรูปห้องมาให้ทีมงานดูทาง LINE ได้เลยครับ ช่วยแนะนำวัสดุและราคาให้</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px; font-weight:600;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
 </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "แต่งฝ้าคอนโดต้องทุบหรือรื้อฝ้าเดิมไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ต้องครับ ทั้ง 3 วิธีในบทความนี้ คือ ไม้ฝ้าระแนง ทาสี และแผ่น PET ทำได้โดยไม่ต้องทุบหรือรื้อ แต่ต้องแจ้งนิติก่อนเริ่มงานทุกครั้ง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ทาฝ้าสีเข้ม ควรแบ่งสัดส่วนยังไง?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่แนะนำให้แบ่งเท่ากันพอดี (50:50) ครับ แนะนำ 70:30 หรือ 80:20 เพื่อให้สีเข้มเด่นขึ้นแม้พื้นที่จะน้อยกว่า และต้องเช็คว่าห้องยังสว่างพอ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ติดแผ่น PET ที่ฝ้าแล้วห้องจะเตี้ยลงไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "แผ่นมีความหนาเพิ่มขึ้น เช่น 9 มม. อาจรู้สึกเตี้ยลงเล็กน้อยครับ แก้ได้โดยติดเป็นบางจุด ให้เกิดความรู้สึกเป็นสเตปเบาๆ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ก่อนแต่งฝ้าคอนโดต้องเช็คอะไรกับนิติบ้าง?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "แจ้งนิติล่วงหน้า ถามเวลาที่อนุญาตให้ทำงานและเงินมัดจำความเสียหายส่วนกลาง ระหว่างทำงานห้ามบังหัวสปริงเกอร์และตัวจับควัน และงานรื้อหรือเจาะทุกอย่างต้องขออนุญาตก่อนครับ"
+      }
+    }
+  ]
+}
+</script>
     `,
   },
   {
@@ -6861,13 +7164,14 @@ export const articles = [
     date: "2026-11-06",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">ฝ้าถล่มเกิดจากอะไร?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ฝ้าถล่มเกิดจากอะไร?</p>
 
 <p>ฝ้าร่วง เพดานพัง นับเป็นฝันร้ายที่สุดสำหรับงานฝ้าเพดาน! วันนี้ไคสแตนดาร์ดมีบทความรวบรวมสาเหตุหลักที่ควรรู้ไว้ก่อน เพราะหลายๆ สาเหตุถ้ามาแก้ทีหลังอาจจะไม่ทันแล้วก็ได้</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">1. น้ำรั่วซึม สาเหตุอันดับต้นๆ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">1. น้ำรั่วซึม สาเหตุอันดับต้นๆ</strong>
 
 <p>น้ำรั่วจากหลังคา ท่อน้ำทิ้งแอร์ หรือท่อประปาที่เดินอยู่เหนือฝ้า เมื่อแผ่นยิปซั่มโดนน้ำนานๆ จะอมน้ำ หนักขึ้น และเสียความแข็งแรง จนแอ่นตัวและหลุดออกจากโครงในที่สุด</p>
 
@@ -6879,7 +7183,7 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">2. ตัวแขวนหรือพุกยึดไม่พอ ไม่แข็งแรง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">2. ตัวแขวนหรือพุกยึดไม่พอ ไม่แข็งแรง</strong>
 
 <p>โครงฝ้าทั้งหมดห้อยอยู่กับตัวแขวนที่ยึดกับพื้นหรือโครงสร้างด้านบน ถ้าจำนวนตัวแขวนน้อยเกินไป วางห่างเกินไป ใช้พุกที่ไม่เหมาะกับงาน หรือลวดแขวนเป็นสนิมจนขาด น้ำหนักจะไปลงที่จุดอื่นจนรับไม่ไหว</p>
 
@@ -6887,13 +7191,24 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">3. โครงบางเกินไป หรือเป็นสนิม</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">3. โครงบางเกินไป หรือเป็นสนิม</strong>
 
-<p>โครงฝ้าที่บางกว่างานต้องการ หรือไม่มีการเคลือบกันสนิม จะบิด งอ หรือผุได้ง่ายเมื่อเจอความชื้น การเลือกโครงให้เหมาะกับน้ำหนักฝ้าจึงสำคัญตั้งแต่แรก อ่านเพิ่มเติมเรื่องการเลือกโครงได้ที่ <a href="/articles/ซีลายเบอร์24-ต่างกับ26" style="color:#1a73e8; text-decoration:underline;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง?</a></p>
+<p>โครงฝ้าที่บางกว่างานต้องการ หรือไม่มีการเคลือบกันสนิม จะบิด งอ หรือผุได้ง่ายเมื่อเจอความชื้น การเลือกโครงให้เหมาะกับน้ำหนักฝ้าจึงสำคัญตั้งแต่แรก อ่านเพิ่มเติมเรื่องการเลือกโครงได้ที่ ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง?</p>
+<a href="/articles/ซีลายเบอร์24-ต่างกับ26" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article45.webp" alt="ซีลายเบอร์24 ต่างกับ26" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ซีลายเบอร์ 24 กับ เบอร์ 26 ต่างกันยังไง?</strong><span style="font-size:14.5px; color:#666;">ซีลายเบอร์ 24 หนากว่าเบอร์ 26 แต่ตัวเลขที่บอกได้แม่นยำคือน้ำหนักต่อเส้น มาดูความต่างและวิธีเลือกเบอร์ให้เหมาะกับงานฝ้าฉาบเรียบ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบโครงซีลายและอะไหล่ ขนาดและสเปก</strong>
+<a href="/products/category/ซีลาย" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อุปกรณ์ช่างฝ้า/proline-scg.webp" alt="ซีลาย โปรลายน์ ตราช้าง" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">โครงซีลายและอะไหล่</strong><span style="font-size:14.5px; color:#666;">ซีลายเบอร์ 24 / 26 ยาว 4 เมตร ฉากริม โครงริม ตราช้าง และปูนฉาบรอยต่อ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">4. แขวนของหนักไว้บนโครงฝ้า</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">4. แขวนของหนักไว้บนโครงฝ้า</strong>
 
 <p>โคมไฟใหญ่ พัดลมเพดาน โปรเจกเตอร์ หรือเครื่องแอร์ ถ้าแขวนไว้กับโครงฝ้าโดยตรงแทนที่จะยึดกับโครงสร้างด้านบน จะเพิ่มน้ำหนักที่โครงไม่ได้ออกแบบมาให้รับ</p>
 
@@ -6901,30 +7216,39 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">5. แรงสั่นสะเทือน และแผ่นดินไหว</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">5. แรงสั่นสะเทือน และแผ่นดินไหว</strong>
 
 <p>แรงสั่นจากแผ่นดินไหว งานก่อสร้างข้างเคียง หรือเครื่องจักร ทำให้จุดยึดที่หลวมอยู่แล้วหลุดง่ายขึ้น ฝ้าที่ยึดไว้ไม่แน่นมักเป็นจุดแรกที่ร่วงเมื่อมีแรงสั่น ในพื้นที่ดังกล่าวควรใช้โครงที่มีความหนากว่าปกติ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> ฝ้ามีคราบน้ำนิดเดียว ปล่อยไว้ได้ไหม?<br /><strong>A:</strong> ไม่ควรปล่อยครับ คราบเล็กอาจหมายถึงน้ำรั่วมาสักพักแล้ว ควรหาต้นเหตุก่อน แล้วค่อยเปลี่ยนแผ่นที่อมน้ำ</p>
 
-<p> </p>
+<p>&nbsp;</p>
 
 <p><strong>Q:</strong> ฝ้าทีบาร์กับฝ้าฉาบเรียบ แบบไหนร่วงง่ายกว่า?<br /><strong>A:</strong> ขึ้นอยู่กับการยึดและน้ำรั่วมากกว่าชนิดฝ้า ฝ้าทีบาร์อาจหลุดเป็นแผ่นๆ ส่วนฝ้าฉาบเรียบถ้าร่วงมักร่วงเป็นผืนใหญ่</p>
 
-<p> </p>
+<p>&nbsp;</p>
 
-<p><strong>Q:</strong> ป้องกันฝ้าถล่มได้ยังไง?<br /><strong>A:</strong> เริ่มจากเช็คหลังคาและท่อน้ำทิ้งแอร์ไม่ให้รั่ว ไม่แขวนของหนักกับโครงฝ้า และควรมี <a href="/products/category/ช่องเซอร์วิส" style="color:#1a73e8; text-decoration:underline;">ช่องเซอร์วิส</a> ไว้ขึ้นไปดูเหนือฝ้าเป็นระยะ จะได้เห็นปัญหาก่อนที่ฝ้าจะร่วงลงมา</p>
+<p><strong>Q:</strong> ป้องกันฝ้าถล่มได้ยังไง?<br /><strong>A:</strong> เริ่มจากเช็คหลังคาและท่อน้ำทิ้งแอร์ไม่ให้รั่ว ไม่แขวนของหนักกับโครงฝ้า และควรมี ช่องเซอร์วิส ไว้ขึ้นไปดูเหนือฝ้าเป็นระยะ จะได้เห็นปัญหาก่อนที่ฝ้าจะร่วงลงมา</p>
 
 <p>&nbsp;</p>
 
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบช่องเซอร์วิส ขนาดและสเปก</strong>
+<a href="/products/category/ช่องเซอร์วิส" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ช่องเซอร์วิส/ช่องเซอร์วิส%2045x45.webp" alt="ช่องเซอร์วิสชนิดธรรมดา 45x45" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ช่องเซอร์วิส</strong><span style="font-size:14.5px; color:#666;">ชนิดธรรมดาและทนชื้น 30x30 / 45x45 / 60x60 ซม. หนา 9 มม. และขนาด 60x120 ซม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">กำลังหาโครงฝ้าหรือแผ่นฝ้าทดแทน?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">กำลังหาโครงฝ้าหรือแผ่นฝ้าทดแทน?</p>
   <p style="color:#fff; margin:0 0 12px;">ทักมาสอบถามสินค้าและรุ่นที่เหมาะกับงานได้เลยครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -7104,34 +7428,45 @@ export const articles = [
     date: "2026-11-13",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">ข้อดี ข้อเสีย แผ่นอะคูสติก</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ข้อดี ข้อเสีย แผ่นอะคูสติก</p>
 <p>สำหรับใครกำลังเลือกฝ้าสำหรับห้องประชุม ออฟฟิศ หรือห้องเรียน คงเคยได้ยินชื่อ "แผ่นอะคูสติก" มาบ้าง ซึ่งวันนี้ ไคสแตนดาร์ดจะมาสรุปข้อดีและข้อเสียของแผ่นอะคูสติกแบบมิเนอรัลไฟเบอร์ (หรือที่หลายคนเรียกว่า ฝ้าเพดานอะคูสติก) ให้ ก่อนตัดสินใจเลือกใช้ครับ</p>
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แผ่นอะคูสติกคืออะไร?</strong>
-<p>แผ่นอะคูสติก คือแผ่นฝ้าเพดานที่ผลิตจากใยแร่มิเนอรัลไฟเบอร์ ผิวหน้ามีรูพรุนช่วยดูดซับเสียงสะท้อน ทำให้เสียงก้องในห้องลดลง นิยมใช้วางบนโครงฝ้าทีบาร์ อ่านรายละเอียดเพิ่มเติมได้ที่ <a href="/articles/แผ่นอะคูสติกคืออะไร" style="color:#1a73e8; text-decoration:underline;">แผ่นอะคูสติกคืออะไร</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แผ่นอะคูสติกคืออะไร?</strong>
+<p>แผ่นอะคูสติก คือแผ่นฝ้าเพดานที่ผลิตจากใยแร่มิเนอรัลไฟเบอร์ ผิวหน้ามีรูพรุนช่วยดูดซับเสียงสะท้อน ทำให้เสียงก้องในห้องลดลง นิยมใช้วางบนโครงฝ้าทีบาร์ อ่านรายละเอียดเพิ่มเติมได้ที่ แผ่นอะคูสติกคืออะไร</p>
+<a href="/articles/แผ่นอะคูสติกคืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article8.png" alt="แผ่นอะคูสติกคืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติกคืออะไร?</strong><span style="font-size:14.5px; color:#666;">แผ่นอะคูสติกทำไมถึงต้องใช้ในห้องที่เสียงก้องและมีเสียงสะท้อน</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ข้อดีของแผ่นอะคูสติก</strong>
-<p><strong>1. ลดเสียงก้องในห้อง</strong><br />ผิวแผ่นมีรูพรุนช่วยดูดซับเสียงสะท้อน ห้องที่มีคนพูดพร้อมกันหลายคนจะฟังสบายขึ้น เช่น ห้องประชุม ห้องเรียน ดูตัวอย่างห้องที่ควรใช้ได้ที่ <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="color:#1a73e8; text-decoration:underline;">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อดีของแผ่นอะคูสติก</strong>
+<p><strong>1. ลดเสียงก้องในห้อง</strong><br />ผิวแผ่นมีรูพรุนช่วยดูดซับเสียงสะท้อน ห้องที่มีคนพูดพร้อมกันหลายคนจะฟังสบายขึ้น เช่น ห้องประชุม ห้องเรียน ดูตัวอย่างห้องที่ควรใช้ได้ที่ พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 <p><strong>2. น้ำหนักเบา วางบนโครงทีบาร์</strong><br />ยกแผ่นออกได้ทีละแผ่น เปิดเช็คงานไฟ แอร์ ท่อ เหนือฝ้าได้ง่าย ไม่ต้องรื้อทั้งฝ้า</p>
 <p><strong>3. ราคาประหยัด</strong><br />เมื่อเทียบกับแผ่นซับเสียงแบบอื่น แผ่นอะคูสติกเป็นตัวเลือกที่คุมงบได้ดี ราคาต่อตรม.ต่ำเมื่อเทียบกับวัสดุอื่น</p>
-<p><strong>4. มีหลายลาย หลายแบบขอบ</strong><br />มีทั้งขอบเรียบและขอบบังใบ มีลายให้เลือกโดยลายที่นิยมมากที่สุดคือลายหนอน สามารถเลือกให้เข้ากับงานออกแบบได้ ดูรุ่นทั้งหมดได้ที่ <a href="/products/category/แผ่นอะคูสติก" style="color:#1a73e8; text-decoration:underline;">หมวดแผ่นอะคูสติก</a></p>
+<p><strong>4. มีหลายลาย หลายแบบขอบ</strong><br />มีทั้งขอบเรียบและขอบบังใบ มีลายให้เลือกโดยลายที่นิยมมากที่สุดคือลายหนอน สามารถเลือกให้เข้ากับงานออกแบบได้ ดูรุ่นทั้งหมดได้ที่ หมวดแผ่นอะคูสติก</p>
 <img src="/articles/article60-1.webp" alt="ฝ้าเพดานอะคูสติก ลายหนอนและลายจุด บนโครงทีบาร์" style="width:100%; height:auto; margin:1rem 0;" />
 <p><strong>5. ติดผนังได้</strong><br />นอกจากฝ้า ยังใช้ติดผนังได้ เป็นทางเลือกสำหรับคนที่อยากลดเสียงก้องแบบงบไม่สูง</p>
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ข้อเสียของแผ่นอะคูสติก</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อเสียของแผ่นอะคูสติก</strong>
 <p><strong>1. ซับเสียงได้ แต่กันเสียงข้ามห้องไม่ได้</strong><br />แผ่นช่วยลดเสียงก้องภายในห้อง แต่ไม่ได้กั้นเสียงไม่ให้ทะลุไปห้องข้าง ๆ โดยเฉพาะฝ้าระบบทีบาร์ ช่องเหนือฝ้าต่อถึงกัน เสียงจึงลอดข้ามห้องได้</p>
 <p><strong>2. ไม่ถูกกับความชื้นและน้ำ</strong><br />ถ้าโดนน้ำรั่วหรืออยู่ในที่ชื้นนาน ๆ แผ่นอาจแอ่นตัวหรือเป็นคราบ โดยดั้งเดิมตัวแผ่นจะไม่ถูกกับน้ำ ทำให้มีโอกาสแอ่นตัวได้สูงรวมถึงคุณสมบัติการลดเสียงก้องอาจลดลง</p>
 <p><strong>3. สีมีให้เลือกจำกัด</strong><br />ทาสีทับได้ แต่สีอาจเข้าไปอุดลายรูพรุนบนผิวแผ่น ทำให้ลายไม่ชัดเหมือนเดิม นอกจากนี้ยังต้องใช้ฝีมือช่างค่อนข้างสูงในการทาสีเพื่อไม่ให้สีไปอุดตันลวดลาย</p>
 <p><strong>4. ขอบค่อนข้างเปราะ</strong><br />ต้องหยิบจับและขนย้ายอย่างระวัง ถ้ากระแทกขอบอาจบิ่นได้ รวมถึงการยกขึ้น-ลง จากฝ้าเพดาน เนื่องด้วยแผ่นนั้นซับเสียงทำให้มีรูพรุน การติดตั้ง ขนส่ง จึงควรต้องระวังเป็นพิเศษ</p>
 <img src="/articles/article60-2.webp" alt="ขอบแผ่นอะคูสติกที่วางซ้อนกัน" style="width:100%; height:auto; margin:1rem 0;" />
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังก่อนและระหว่างติดตั้งแผ่นอะคูสติก</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรระวังก่อนและระหว่างติดตั้งแผ่นอะคูสติก</strong>
 <p><strong>1. ก่อนติดตั้ง: อย่าวางแผ่นกับพื้นโดยตรง</strong><br />หากยังไม่ได้ติดตั้ง ควรมีตัวรองไว้ด้านล่าง เพื่อกันความชื้นจากพื้นขึ้นมาถึงแผ่น และหากไว้ภายนอกควรมีผ้า พลาสติกคลุมกรณีกันลมหรือฝน</p>
 <p><strong>2. ระหว่างติดตั้ง: ใส่ถุงมือทุกครั้ง</strong><br />และจับแผ่นอย่างระมัดระวัง โดยเฉพาะบริเวณขอบแผ่น เพื่อกันขอบแผ่นเสียหาย และลดแรงจับที่อาจจะทำให้แผ่นเป็นรอยได้</p>
 <p><strong>3. หลังติดตั้ง: ทำความสะอาดผิวหน้าแผ่น</strong><br />ทำความสะอาดผิวหน้าให้เรียบร้อย เนื่องจากอาจมีเศษหรือผงขณะยกหยิบตอนติดตั้งได้ ควรทำความสะอาดหลังติดตั้งเสร็จ โดยใช้ผ้าเช็ดหรือแปรงปัดเบาๆ</p>
 <p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">สรุปข้อดี ข้อเสีย แผ่นอะคูสติก</strong>
-<table style="width:100%; border-collapse:collapse; font-size:14px;">
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สรุปข้อดี ข้อเสีย แผ่นอะคูสติก</strong>
+<table style="width:100%; border-collapse:collapse;">
   <thead>
     <tr>
       <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">ข้อดี</th>
@@ -7146,18 +7481,29 @@ export const articles = [
     <tr style="background:#eef2f7;"><td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">ติดผนังได้</td><td style="color:#1a1a1a; padding:10px; border-bottom:1px solid #d0d7e3;">–</td></tr>
   </tbody>
 </table>
-<p>&nbsp;</p>
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a><p>&nbsp;</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 <p><strong>Q:</strong> แผ่นอะคูสติกกันเสียงได้ไหม?<br /><strong>A:</strong> ไม่ได้ครับ แผ่นช่วยลดเสียงก้องภายในห้อง แต่ไม่ได้กั้นเสียงจากห้องข้าง ๆ หรือจากภายนอก</p>
-<p> </p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> ใช้แผ่นอะคูสติกในห้องน้ำได้ไหม?<br /><strong>A:</strong> ไม่แนะนำครับ เพราะแผ่นไม่ถูกกับความชื้นและน้ำ อยู่ในที่ชื้นนาน ๆ แผ่นอาจแอ่นตัวหรือเป็นคราบ หากเป็นห้องน้ำแนะนำให้ติดตั้งโดยยิปซั่มทนชื้นครับ</p>
-<p> </p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> แผ่นมีรอยใช้อะไรเช็ด?<br /><strong>A:</strong> หน้างานมีโอกาสที่คราบฝุ่นจากผู้ติดตั้งทำแผ่นเป็นรอยได้ แนะนำให้ใช้ผ้าแห้งเช็ดโดยไม่ต้องลงน้ำหนักเยอะ แผ่นสามารถทำความสะอาดได้แต่อย่าลงแรงเยอะเท่านั้นเองครับ</p>
+
+<p>&nbsp;</p>
+
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">ไม่แน่ใจว่าแผ่นอะคูสติกเหมาะกับห้องของคุณไหม?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">ไม่แน่ใจว่าแผ่นอะคูสติกเหมาะกับห้องของคุณไหม?</p>
   <p style="color:#fff; margin:0 0 12px;">ส่งขนาดห้องและรูปหน้างานมาทาง LINE ทีมงานช่วยดูให้ได้เลย</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
 </div>
+</div>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
