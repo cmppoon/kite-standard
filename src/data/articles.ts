@@ -2821,13 +2821,14 @@ export const articles = [
     date: "2026-05-27",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700; margin:0 0 1rem;">เพดานคอนโดควรสูงเท่าไหร่?</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; font-weight:700; line-height:1.3; margin:0 0 1rem;">เพดานคอนโดควรสูงเท่าไหร่?</p>
 
 <p>ใครที่กำลังจะซื้อคอนโด ทำโปรเจ็คคอนโด หรือรีโนเวทห้อง คงเคยสงสัยว่า ความสูงเพดานคอนโดที่ดีควรเป็นเท่าไหร่ เพราะเรื่องนี้มีผลกับการอยู่อาศัยมากกว่าที่คิด เพดานสูงพอจะทำให้รู้สึกโปร่ง สบาย ไม่อึดอัด แต่ถ้าเตี้ยเกินไป ห้องที่ใหญ่แค่ไหนก็จะรู้สึกแคบและกดดัน</p>
 
 <p>วันนี้ไคสบอยจะมาสรุปให้ฟังครับ ว่าเพดานคอนโดมาตรฐานในไทยอยู่ที่เท่าไหร่ และเลือกระบบฝ้ายังไงให้รักษาความสูงเอาไว้ได้มากที่สุด</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ความสูงเพดานคอนโดมาตรฐานในไทยอยู่ที่เท่าไหร่</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความสูงเพดานคอนโดมาตรฐานในไทยอยู่ที่เท่าไหร่</strong>
 
 <p>คอนโดทั่วไปในไทย ส่วนใหญ่จะมีความสูงจากพื้นถึงเพดาน (Floor-to-Ceiling Height) อยู่ที่ประมาณ 2.40 - 2.60 เมตร ซึ่งเป็นมาตรฐานที่บริษัทอสังหาส่วนใหญ่เลือกใช้กัน</p>
 
@@ -2835,23 +2836,23 @@ export const articles = [
 
 <p>อย่างไรก็ตาม คอนโดระดับ Luxury หรือ Super Luxury หลายโครงการจะขยับความสูงเพดานไปที่ 2.80 - 3.00 เมตร บางห้องสูงพิเศษอาจถึง 3.50 เมตรเลยทีเดียว ซึ่งจะให้ความรู้สึกหรูหรา โปร่งโล่งทันทีที่เดินเข้าห้อง คอนโดกลุ่มนี้ไม่ได้สนใจขั้นต่ำความสูงเพดานตามข้อกฏหมายครับ เพราะต้องการความหรูหรา</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ความสูงเพดานที่แนะนำตามประเภทคอนโด</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความสูงเพดานที่แนะนำตามประเภทคอนโด</strong>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">ห้อง Studio (20-30 ตร.ม.)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">ห้อง Studio (20-30 ตร.ม.)</strong>
 <p>แนะนำความสูงเพดาน 2.60 - 2.80 เมตร เพราะห้องเล็กถ้าเพดานเตี้ยจะรู้สึกอึดอัดมาก เพดานที่สูงพอจะช่วยชดเชยพื้นที่ที่จำกัด ทำให้ดูเปิดโล่งขึ้น</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">ห้อง 1 Bedroom (30-45 ตร.ม.)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">ห้อง 1 Bedroom (30-45 ตร.ม.)</strong>
 <p>2.60 เมตร พอใช้งานได้ แต่ถ้าได้ 2.70 - 2.80 เมตร จะรู้สึกสบายตามาก โดยเฉพาะห้องนั่งเล่นที่ต้องวางโซฟา ทีวี และของตกแต่งหลายชิ้น</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">ห้อง 2 Bedroom ขึ้นไป (50 ตร.ม. ขึ้นไป)</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">ห้อง 2 Bedroom ขึ้นไป (50 ตร.ม. ขึ้นไป)</strong>
 <p>ความสูง 2.80 - 3.00 เมตรเหมาะสมที่สุด เพราะห้องใหญ่ขึ้น ความสูงต้องสมดุลกับพื้นที่ ถ้าเพดานเตี้ยจะดูแบนๆ ไม่หรู</p>
 
-<strong style="font-size:18px; display:block; margin:1.25rem 0 0.5rem;">ห้อง Penthouse</strong>
+<strong style="font-size:17px; display:block; margin:1.25rem 0 0.5rem;">ห้อง Penthouse</strong>
 <p>3.00 เมตรขึ้นไป บางห้องสูงถึง 4.5 - 6 เมตร (Double Volume) ซึ่งจะให้ความรู้สึก Luxury สุดๆ เป็นห้องที่ราคาแพงและหาได้ยาก</p>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">ตารางเปรียบเทียบความสูงเพดานคอนโดแต่ละประเภท</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตารางเปรียบเทียบความสูงเพดานคอนโดแต่ละประเภท</strong>
 
-<table style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:14px;">
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
   <thead>
     <tr style="background:#1a73e8; color:#fff;">
       <th style="padding:10px 12px; text-align:left; border:1px solid #d0d7e3;">ประเภทคอนโด</th>
@@ -2881,35 +2882,53 @@ export const articles = [
     </tr>
   </tbody>
 </table>
+<a href="/articles/ฝ้าเพดานควรสูงเท่าไหร่" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article26.webp" alt="ฝ้าเพดานควรสูงเท่าไหร่" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฝ้าเพดานควรสูงเท่าไหร่?</strong><span style="font-size:14.5px; color:#666;">ฝ้าเพดานควรสูงเท่าไหร่ดี? ไคสบอยรวมไอเดียและระดับความสูงที่มักใช้กันในงานจริง พร้อม 5 ปัจจัยที่ต้องคิดก่อนกำหนดให้พี่ๆ ครบจบในที่เดียว</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">เทคนิคทำให้เพดานคอนโดดูสูงขึ้น</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เทคนิคทำให้เพดานคอนโดดูสูงขึ้น</strong>
 
 <p>ถึงเพดานจริงจะไม่สูงมาก แต่มีหลายเทคนิคที่ช่วยให้ห้องดูโปร่งและเพดานสูงขึ้นได้:</p>
 
-<p><strong>1. เลือกสีฝ้าและผนังให้สว่าง:</strong> สีขาว ครีม หรือเทาอ่อน จะสะท้อนแสง ทำให้รู้สึกห้องโปร่งขึ้น</p>
+<ol style="list-style:decimal; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>เลือกสีฝ้าและผนังให้สว่าง:</strong> สีขาว ครีม หรือเทาอ่อน จะสะท้อนแสง ทำให้รู้สึกห้องโปร่งขึ้น</li>
+<li style="margin:0.4rem 0;"><strong>ใช้ม่านยาวจากเพดานถึงพื้น:</strong> ลากสายตาขึ้น ทำให้รู้สึกผนังสูงขึ้นกว่าจริง</li>
+<li style="margin:0.4rem 0;"><strong>เลือกเฟอร์นิเจอร์ต่ำๆ:</strong> โซฟาเตี้ย เตียงเตี้ย จะทำให้พื้นที่เหนือเฟอร์นิเจอร์ดูกว้าง</li>
+<li style="margin:0.4rem 0;"><strong>ใช้ไฟซ่อนในฝ้า (Cove Light):</strong> สร้างมิติให้เพดานดูลึกและสูงขึ้น เป็นเทคนิคที่นิยมกันมากครับแต่ข้อเสียคือเวลาไฟเส้นเสีย จะซ่อมแซมได้ลำบากครับ</li>
+</ol>
+<a href="/articles/ฝ้าเตี้ยออกแบบยังไงให้สวย" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article43.webp" alt="ฝ้าเตี้ยออกแบบยังไงให้สวย" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฝ้าเตี้ยออกแบบยังไงให้สวย ไม่ให้ห้องดูตันและอึดอัด</strong><span style="font-size:14.5px; color:#666;">ห้องฝ้าเตี้ยไม่จำเป็นต้องดูอึดอัดเสมอไป รวม 5 อย่างที่ควรเลี่ยงและสิ่งที่ควรเลือกแทน เพื่อให้ฝ้าดูเบาและห้องดูโปร่งขึ้น</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
-<p><strong>2. ใช้ม่านยาวจากเพดานถึงพื้น:</strong> ลากสายตาขึ้น ทำให้รู้สึกผนังสูงขึ้นกว่าจริง</p>
-
-<p><strong>3. เลือกเฟอร์นิเจอร์ต่ำๆ:</strong> โซฟาเตี้ย เตียงเตี้ย จะทำให้พื้นที่เหนือเฟอร์นิเจอร์ดูกว้าง</p>
-
-<p><strong>4. ใช้ไฟซ่อนในฝ้า (Cove Light):</strong> สร้างมิติให้เพดานดูลึกและสูงขึ้น เป็นเทคนิคที่นิยมกันมากครับแต่ข้อเสียคือเวลาไฟเส้นเสีย จะซ่อมแซมได้ลำบากครับ</p>
-
-<strong style="font-size:20px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
 
 <p>ความสูงเพดานคอนโดที่ดีในไทย ควรอยู่ที่ขั้นต่ำ 2.40 เมตรตามกฎหมาย แต่ถ้าให้ดีและอยู่สบาย ควรเลือกห้องที่มีเพดานสูง 2.60 - 2.80 เมตรขึ้นไป โดยเฉพาะถ้าเป็นห้องเล็กแบบ Studio และต้องอย่าลืมเผื่อความสูงที่หายไปจากการติดฝ้า 10 - 25 ซม. ด้วย เพื่อให้ห้องคอนโดของพี่ๆ น่าอยู่ที่สุด</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นยิปซั่ม ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นยิปซั่ม" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ยิปซั่ม/ยิปซั่ม9มิล%20ขอบลาด.webp" alt="แผ่นยิปซัมชนิดธรรมดา 9 มม. ขอบลาด" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นยิปซั่ม</strong><span style="font-size:14.5px; color:#666;">120x240 ซม. หนา 9 / 12 มม. ชนิดธรรมดาและทนชื้น</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> ฝ้าแบบไหนกินพื้นที่ความสูงน้อยที่สุด?<br /><strong>A:</strong> ฝ้าฉาบเรียบ (ฝ้ายิปซัม) กินพื้นที่น้อยที่สุด ประมาณ 10 - 15 ซม. แต่ต้องดูงานระบบประกอบด้วย ถ้าซ่อนท่อเยอะอาจต้องเผื่อมากกว่านี้</p>
 <p>&nbsp;</p>
 <p><strong>Q:</strong> คอนโดเพดาน 2.40 เมตรอยู่ได้ไหม?<br /><strong>A:</strong> อยู่ได้ครับ เป็นความสูงตามกฎหมาย แต่ถ้าเป็นคนตัวสูง หรือชอบบรรยากาศโปร่งๆ อาจรู้สึกอึดอัด ควรเลือก 2.60 เมตรขึ้นไปจะสบายกว่า</p>
 
-<p>อ่านต่อ: <a href="/articles/ฝ้าเพดานควรสูงเท่าไหร่" style="color:#1a73e8; text-decoration:underline;">ฝ้าเพดานควรสูงเท่าไหร่</a> / <a href="/articles/ฝ้าเตี้ยออกแบบยังไงให้สวย" style="color:#1a73e8; text-decoration:underline;">ฝ้าเตี้ยออกแบบยังไงให้สวย</a></p>
+
+<p>&nbsp;</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">สนใจระบบฝ้าเพดานคอนโดที่ช่วยรักษาความสูงห้อง?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">สนใจระบบฝ้าเพดานคอนโดที่ช่วยรักษาความสูงห้อง?</p>
   <p style="color:#fff; margin:0 0 12px;">ทีมไคสแตนดาร์ดให้คำปรึกษาฟรี เลือกระบบฝ้าที่เหมาะกับโปรเจ็คคอนโดของพี่ๆ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -5696,30 +5715,36 @@ export const articles = [
     date: "2026-10-01",
     readTime: "4",
     content: `
-<p style="font-size:28px; font-weight:700;">ฝ้าห้องน้ำควรสูงเท่าไหร่? พร้อมเรื่องที่ห้ามลืม "ช่องเซอร์วิส"</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; font-weight:700; line-height:1.3;">ฝ้าห้องน้ำควรสูงเท่าไหร่? พร้อมเรื่องที่ห้ามลืม "ช่องเซอร์วิส"</p>
 
 <p>สวัสดีครับ ห้องน้ำเป็นห้องที่หลายคนไม่ค่อยคิดเรื่องความสูงฝ้า เพราะห้องเล็กและใช้เวลาอยู่ไม่นาน แต่ถ้ากำหนดผิดตั้งแต่แรก ทั้งเรื่องความชื้น แสงสว่าง และการซ่อมท่อในอนาคตจะตามมาทีหลังครับ บทความนี้สรุปให้ว่าฝ้าห้องน้ำควรสูงเท่าไหร่ และมีอะไรที่ต้องเผื่อไว้ก่อนช่างปิดฝ้า</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำตอบสั้นๆ: ฝ้าห้องน้ำควรสูงเท่าไหร่?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำตอบสั้นๆ: ฝ้าห้องน้ำควรสูงเท่าไหร่?</strong>
 <p>ความสูงฝ้าห้องน้ำที่แนะนำคือ <strong>2.20–2.40 เมตร</strong> เป็นระยะที่ได้มาตรฐานและเหมาะกับการใช้งานจริง ไม่เตี้ยจนอึดอัด และยังเหลือพื้นที่เหนือฝ้าให้งานท่อครับ</p>
-<p>ใครอยากดูความสูงฝ้าของห้องอื่นๆ เทียบกัน อ่านต่อได้ที่ <a href="/articles/ฝ้าเพดานควรสูงเท่าไหร่" style="color:#1a73e8; text-decoration:underline;">ฝ้าเพดานควรสูงเท่าไหร่?</a></p>
+<p>ใครอยากดูความสูงฝ้าของห้องอื่นๆ เทียบกัน อ่านต่อได้ที่ ฝ้าเพดานควรสูงเท่าไหร่?</p>
+<a href="/articles/ฝ้าเพดานควรสูงเท่าไหร่" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article26.webp" alt="ฝ้าเพดานควรสูงเท่าไหร่" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฝ้าเพดานควรสูงเท่าไหร่?</strong><span style="font-size:14.5px; color:#666;">ฝ้าเพดานควรสูงเท่าไหร่ดี? ไคสบอยรวมไอเดียและระดับความสูงที่มักใช้กันในงานจริง พร้อม 5 ปัจจัยที่ต้องคิดก่อนกำหนดให้พี่ๆ ครบจบในที่เดียว</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าห้องน้ำมักต่ำกว่าห้องอื่น?</strong>
-<ul>
-  <li><strong>ท่อจากชั้นบน</strong> — ท่อน้ำทิ้งและท่อส้วมของห้องน้ำชั้นบนมักเดินอยู่เหนือฝ้า และต้องมีความลาดเอียงให้น้ำไหล จึงกินพื้นที่เหนือฝ้าพอสมควร</li>
-  <li><strong>พัดลมดูดอากาศ</strong> — ต้องมีที่ให้ตัวพัดลมและท่อระบายอากาศ</li>
-  <li><strong>ห้องเล็ก</strong> — ฝ้าต่ำลงหน่อยเพื่อให้ห้องดูไม่ชะลูดเกินไป</li>
-  <li><strong>ซ่อมง่ายกว่า</strong> — พื้นที่เหนือฝ้าเหลือเยอะ ช่างเข้าไปทำงานได้สะดวก</li>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ทำไมฝ้าห้องน้ำมักต่ำกว่าห้องอื่น?</strong>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>ท่อจากชั้นบน</strong> — ท่อน้ำทิ้งและท่อส้วมของห้องน้ำชั้นบนมักเดินอยู่เหนือฝ้า และต้องมีความลาดเอียงให้น้ำไหล จึงกินพื้นที่เหนือฝ้าพอสมควร</li>
+  <li style="margin:0.4rem 0;"><strong>พัดลมดูดอากาศ</strong> — ต้องมีที่ให้ตัวพัดลมและท่อระบายอากาศ</li>
+  <li style="margin:0.4rem 0;"><strong>ห้องเล็ก</strong> — ฝ้าต่ำลงหน่อยเพื่อให้ห้องดูไม่ชะลูดเกินไป</li>
+  <li style="margin:0.4rem 0;"><strong>ซ่อมง่ายกว่า</strong> — พื้นที่เหนือฝ้าเหลือเยอะ ช่างเข้าไปทำงานได้สะดวก</li>
 </ul>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เทียบความสูงฝ้าห้องน้ำแต่ละระดับ</strong>
-<table style="width:100%; border-collapse:collapse; font-size:14px;">
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เทียบความสูงฝ้าห้องน้ำแต่ละระดับ</strong>
+<table style="width:100%; border-collapse:collapse;">
   <thead>
     <tr>
       <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left;">ความสูงฝ้า</th>
@@ -5745,57 +5770,69 @@ export const articles = [
     </tr>
   </tbody>
 </table>
-<p style="font-size:13px; color:#666;">ตัวเลขเป็นแนวทางทั่วไป ควรวัดระยะจริงหน้างานทุกครั้ง</p>
+<p style="font-size:14.5px; color:#666;">ตัวเลขเป็นแนวทางทั่วไป ควรวัดระยะจริงหน้างานทุกครั้ง</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ความสูงฝ้ากับแสงสว่างในห้องน้ำ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ความสูงฝ้ากับแสงสว่างในห้องน้ำ</strong>
 <p>ห้องน้ำต้องการแสงที่สว่างทั่วถึง โดยเฉพาะตรงกระจกและอ่างล้างหน้า ความสูงฝ้ามีผลกับเรื่องนี้โดยตรงครับ</p>
-<ul>
-  <li><strong>ฝ้าไม่สูงเกินไป แสงลงถึงพื้นดี</strong> — ระยะ 2.20–2.40 เมตร โคมไฟบนฝ้าส่องได้ทั่วห้องโดยไม่ต้องใช้โคมหลายดวง</li>
-  <li><strong>เลือกสีฝ้าโทนสว่าง</strong> — ฝ้าสีขาวหรือสีอ่อนช่วยสะท้อนแสง ห้องดูสว่างและกว้างขึ้น</li>
-  <li><strong>ใช้โคมที่เหมาะกับพื้นที่ชื้น</strong> — ห้องน้ำมีไอน้ำตลอด ควรเลือกโคมไฟที่ออกแบบมาให้ใช้ในพื้นที่เปียกได้</li>
-  <li><strong>วางตำแหน่งโคมให้ดี</strong> — ไฟควรอยู่ด้านหน้ากระจก ไม่ใช่เหนือศีรษะตรงๆ จะได้ไม่เกิดเงาบนหน้า และอย่าให้ตำแหน่งโคมชนกับแนวท่อหรือช่องเซอร์วิส</li>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;"><strong>ฝ้าไม่สูงเกินไป แสงลงถึงพื้นดี</strong> — ระยะ 2.20–2.40 เมตร โคมไฟบนฝ้าส่องได้ทั่วห้องโดยไม่ต้องใช้โคมหลายดวง</li>
+  <li style="margin:0.4rem 0;"><strong>เลือกสีฝ้าโทนสว่าง</strong> — ฝ้าสีขาวหรือสีอ่อนช่วยสะท้อนแสง ห้องดูสว่างและกว้างขึ้น</li>
+  <li style="margin:0.4rem 0;"><strong>ใช้โคมที่เหมาะกับพื้นที่ชื้น</strong> — ห้องน้ำมีไอน้ำตลอด ควรเลือกโคมไฟที่ออกแบบมาให้ใช้ในพื้นที่เปียกได้</li>
+  <li style="margin:0.4rem 0;"><strong>วางตำแหน่งโคมให้ดี</strong> — ไฟควรอยู่ด้านหน้ากระจก ไม่ใช่เหนือศีรษะตรงๆ จะได้ไม่เกิดเงาบนหน้า และอย่าให้ตำแหน่งโคมชนกับแนวท่อหรือช่องเซอร์วิส</li>
 </ul>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าห้องน้ำควรใช้แผ่นแบบไหน?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฝ้าห้องน้ำควรใช้แผ่นแบบไหน?</strong>
 <p>ห้องน้ำมีไอน้ำและความชื้นสูงกว่าห้องอื่น แผ่นฝ้าที่ใช้จึงควรเป็นชนิดทนชื้น และควรมีพัดลมดูดอากาศช่วยไล่ไอน้ำที่สะสมใต้ฝ้า ถ้าใช้แผ่นธรรมดาในห้องที่ชื้นตลอด อาจเจอแผ่นบวม เป็นคราบ หรือขึ้นราเร็วกว่าที่ควรครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">อย่าลืม! ช่องเซอร์วิสในห้องน้ำ</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">อย่าลืม! ช่องเซอร์วิสในห้องน้ำ</strong>
 <p>เหนือฝ้าห้องน้ำคือจุดที่มีท่อเยอะที่สุดจุดหนึ่งในอาคาร ถ้าไม่มีช่องเซอร์วิส วันที่ท่อรั่วหรือน้ำซึมจากชั้นบน ต้องเจาะหรือรื้อฝ้าเพื่อเข้าไปซ่อม แล้วยังต้องซ่อมฝ้าตามอีกรอบครับ</p>
 <p><strong>ควรวางช่องเซอร์วิสตรงไหน</strong></p>
-<ul>
-  <li>ใต้ท่อน้ำทิ้งและข้อต่อท่อจากห้องน้ำชั้นบน</li>
-  <li>ใกล้วาล์วน้ำหรือจุดแยกท่อ</li>
-  <li>ใกล้พัดลมดูดอากาศ เพื่อทำความสะอาดหรือเปลี่ยนได้ง่าย</li>
-  <li>จุดต่อสายไฟที่อยู่เหนือฝ้า</li>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+  <li style="margin:0.4rem 0;">ใต้ท่อน้ำทิ้งและข้อต่อท่อจากห้องน้ำชั้นบน</li>
+  <li style="margin:0.4rem 0;">ใกล้วาล์วน้ำหรือจุดแยกท่อ</li>
+  <li style="margin:0.4rem 0;">ใกล้พัดลมดูดอากาศ เพื่อทำความสะอาดหรือเปลี่ยนได้ง่าย</li>
+  <li style="margin:0.4rem 0;">จุดต่อสายไฟที่อยู่เหนือฝ้า</li>
 </ul>
 <p><strong>เลือกช่องเซอร์วิสชนิดทนชื้น</strong></p>
-<p>ในห้องน้ำควรใช้ช่องเซอร์วิสชนิดทนชื้น ซึ่งผลิตจากแผ่นยิปซัมที่เติมสารต้านความชื้น เหมาะกับพื้นที่ชื้นอย่างห้องน้ำและห้องครัว ดูรุ่นและขนาดได้ที่ <a href="/products/category/ช่องเซอร์วิส" style="color:#1a73e8; text-decoration:underline;">หมวดช่องเซอร์วิส</a> ส่วนเรื่องขนาดและหลักการเลือก อ่านเพิ่มได้ที่ <a href="/articles/ช่องเซอร์วิสคืออะไร-ฝ้าเพดาน" style="color:#1a73e8; text-decoration:underline;">ช่องเซอร์วิสคืออะไร? เรื่องควรรู้ก่อนติดตั้งฝ้าเพดาน</a></p>
+<p>ในห้องน้ำควรใช้ช่องเซอร์วิสชนิดทนชื้น ซึ่งผลิตจากแผ่นยิปซัมที่เติมสารต้านความชื้น เหมาะกับพื้นที่ชื้นอย่างห้องน้ำและห้องครัว ดูรุ่นและขนาดได้ที่ หมวดช่องเซอร์วิส ส่วนเรื่องขนาดและหลักการเลือก อ่านเพิ่มได้ที่ ช่องเซอร์วิสคืออะไร? เรื่องควรรู้ก่อนติดตั้งฝ้าเพดาน</p>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบช่องเซอร์วิส ขนาดและสเปก</strong>
+<a href="/products/category/ช่องเซอร์วิส" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ช่องเซอร์วิส/ช่องเซอร์วิสทนชื้น%2060x60.webp" alt="ช่องเซอร์วิสชนิดทนชื้น 60x60" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ช่องเซอร์วิส</strong><span style="font-size:14.5px; color:#666;">ชนิดธรรมดาและทนชื้น 30x30 / 45x45 / 60x60 ซม. หนา 9 มม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 <p>Tip: กำหนดตำแหน่งช่องเซอร์วิสไว้ตั้งแต่ตอนวางแบบ อย่ารอให้ช่างปิดฝ้าเสร็จแล้วค่อยมาเจาะเพิ่มครับ</p>
+<a href="/articles/ช่องเซอร์วิสคืออะไร-ฝ้าเพดาน" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article22.webp" alt="ช่องเซอร์วิสคืออะไร ฝ้าเพดาน" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ช่องเซอร์วิสคืออะไร? เรื่องควรรู้ก่อนติดตั้งฝ้าเพดาน</strong><span style="font-size:14.5px; color:#666;">ช่องเซอร์วิสคืออะไร ทำไมฝ้าเพดานต้องมี และถ้าใช้ฝ้าอะคูสติกควรเลือกแบบไหน ไคสบอยเคลียร์ให้ครบในบทความเดียว</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> ฝ้าห้องน้ำควรต่ำกว่าห้องอื่นไหม?<br /><strong>A:</strong> ส่วนใหญ่จะต่ำกว่าครับ เพราะต้องเผื่อพื้นที่เหนือฝ้าให้ท่อจากชั้นบนและพัดลมดูดอากาศ ความสูงที่แนะนำคือ 2.20–2.40 เมตร</p>
-<p> </p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> ฝ้าห้องน้ำต่ำจะทำให้ห้องมืดไหม?<br /><strong>A:</strong> ไม่ครับ ฝ้าที่ไม่สูงเกินไปกลับช่วยให้แสงจากโคมลงถึงพื้นได้ดี ถ้าใช้ฝ้าสีสว่างและวางโคมไว้ด้านหน้ากระจก ห้องจะสว่างทั่วถึง</p>
-<p> </p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> ห้องน้ำจำเป็นต้องมีช่องเซอร์วิสไหม?<br /><strong>A:</strong> ควรมีครับ เพราะเหนือฝ้าห้องน้ำมีท่อและข้อต่อหลายจุด ถ้ามีช่องเซอร์วิส ช่างเปิดเข้าไปซ่อมได้เลยโดยไม่ต้องรื้อฝ้า</p>
-<p> </p>
+<p>&nbsp;</p>
 <p><strong>Q:</strong> ใช้ช่องเซอร์วิสแบบธรรมดาในห้องน้ำได้ไหม?<br /><strong>A:</strong> ไม่แนะนำครับ ห้องน้ำมีความชื้นสูงตลอด ควรใช้ช่องเซอร์วิสชนิดทนชื้นที่ออกแบบมาสำหรับพื้นที่ชื้นโดยเฉพาะ</p>
 
 <p>&nbsp;</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="color:#fff; font-weight:600; font-size:16px; margin:0 0 8px;">กำลังเตรียมงานฝ้าห้องน้ำอยู่?</p>
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">กำลังเตรียมงานฝ้าห้องน้ำอยู่?</p>
   <p style="color:#fff; margin:0 0 12px;">สอบถามช่องเซอร์วิสชนิดทนชื้นและวัสดุฝ้าเพดานได้เลย ทีมงานพร้อมแนะนำรุ่นและขนาดที่เหมาะกับงานของคุณ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
@@ -6026,13 +6063,14 @@ export const articles = [
     date: "2026-10-07",
     readTime: "5",
     content: `
-<p style="font-size:28px; font-weight:700;">แปสำเร็จรูป vs เหล็กกล่อง ทำโครงหลังคาแบบไหนดี? เทียบให้ชัดก่อนสั่งของ</p>
+<div style="font-size:18px; line-height:1.7;">
+<p style="font-size:40.5px; font-weight:700; line-height:1.3;">แปสำเร็จรูป vs เหล็กกล่อง ทำโครงหลังคาแบบไหนดี? เทียบให้ชัดก่อนสั่งของ</p>
 
 <p>สวัสดีครับ เวลาจะทำหลังคาใหม่หรือต่อเติม คำถามที่เจอบ่อยมากคือ "จะใช้แปสำเร็จรูป หรือใช้เหล็กกล่องดี" บทความนี้เทียบให้เห็นชัด ๆ ว่าสองแบบต่างกันตรงไหน และงานแบบไหนเหมาะกับแบบไหนครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">โครงหลังคามีหลายชั้น เทียบกันตรงไหนกันแน่?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">โครงหลังคามีหลายชั้น เทียบกันตรงไหนกันแน่?</strong>
 
 <p>โครงหลังคาเหล็กโดยทั่วไปแบ่งได้เป็น 3 ชั้น คือ โครงหลักที่ถ่ายน้ำหนักลงเสา จันทันที่วางพาดตามความลาดเอียง และแปที่วางขวางบนจันทันเพื่อรับวัสดุมุง</p>
 
@@ -6040,15 +6078,20 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">แปสำเร็จรูปคืออะไร?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">แปสำเร็จรูปคืออะไร?</strong>
 
-<p>แปสำเร็จรูปคือแปเหล็กที่ขึ้นรูปมาจากโรงงาน เคลือบผิวมาแล้ว เช่น อลูซิงค์หรือกัลวาไนซ์ ความยาวมาตรฐาน 6 เมตร ส่วนใหญ่ยึดกับจันทันด้วยสกรู ถ้าอยากเข้าใจพื้นฐานก่อน อ่านเพิ่มได้ที่ <a href="/articles/แปหลังคาคืออะไร" style="color:#1a73e8; text-decoration:underline;">แปหลังคาคืออะไร</a></p>
+<p>แปสำเร็จรูปคือแปเหล็กที่ขึ้นรูปมาจากโรงงาน เคลือบผิวมาแล้ว เช่น อลูซิงค์หรือกัลวาไนซ์ ความยาวมาตรฐาน 6 เมตร ส่วนใหญ่ยึดกับจันทันด้วยสกรู ถ้าอยากเข้าใจพื้นฐานก่อน อ่านเพิ่มได้ที่ แปหลังคาคืออะไร</p>
+<a href="/articles/แปหลังคาคืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article44.webp" alt="แปหลังคาคืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แปหลังคาคืออะไร? รู้จักโครงสร้างสำคัญใต้กระเบื้อง พร้อมวิธีเลือกแปสำเร็จรูป</strong><span style="font-size:14.5px; color:#666;">แปหลังคาคืออะไร ทำหน้าที่อะไรในโครงสร้างหลังคา รวมความต่างของแปอลูซิงค์กับแปกัลวาไนซ์ และวิธีเลือกความหนาให้เหมาะกับงาน</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ตารางเทียบ แปสำเร็จรูป vs เหล็กกล่อง</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตารางเทียบ แปสำเร็จรูป vs เหล็กกล่อง</strong>
 
-<table style="width:100%; border-collapse:collapse; margin:16px 0; font-size:15px;">
+<table style="width:100%; border-collapse:collapse; margin:16px 0;">
 <thead>
 <tr>
 <th style="background:#1a73e8; color:#fff; padding:10px; text-align:left; border-bottom:1px solid #d0d7e3;">หัวข้อ</th>
@@ -6097,24 +6140,33 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">เลือกแบบไหนดี?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">เลือกแบบไหนดี?</strong>
 
 <p>ไม่มีแบบไหนดีกว่ากันในทุกงานครับ ขึ้นอยู่กับลักษณะงานเป็นหลัก</p>
 
-<p>• <strong>แปสำเร็จรูป</strong> — เหมาะกับงานบ้านพัก งานต่อเติม หรือโรงจอดรถ ที่ระยะจันทันไม่ห่างมาก และอยากได้แปที่เคลือบผิวมาพร้อมใช้</p>
-<p>• <strong>เหล็กกล่อง</strong> — เหมาะกับงานที่ระยะจันทันห่าง วัสดุมุงมีน้ำหนักมาก หรือผู้ออกแบบกำหนดไว้ในแบบ</p>
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>แปสำเร็จรูป</strong> — เหมาะกับงานบ้านพัก งานต่อเติม หรือโรงจอดรถ ที่ระยะจันทันไม่ห่างมาก และอยากได้แปที่เคลือบผิวมาพร้อมใช้</li>
+<li style="margin:0.4rem 0;"><strong>เหล็กกล่อง</strong> — เหมาะกับงานที่ระยะจันทันห่าง วัสดุมุงมีน้ำหนักมาก หรือผู้ออกแบบกำหนดไว้ในแบบ</li>
+</ul>
 
 <p>ถ้ายังไม่แน่ใจ ให้ยึดตามแบบและสเปกของวิศวกร หรือคู่มือของผู้ผลิตวัสดุมุงเป็นหลักครับ</p>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ใช้ร่วมกันได้ไหม?</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ใช้ร่วมกันได้ไหม?</strong>
 
-<p>ได้ครับ และเป็นแบบที่เจอบ่อย คือใช้เหล็กกล่องหรือเหล็กตัวซีทำโครงหลักและจันทัน แล้ววางแปสำเร็จรูปด้านบนเพื่อรับวัสดุมุง ดูแปสำเร็จรูปทุกขนาดได้ที่ <a href="/products/category/แปหลังคา แปสำเร็จรูป" style="color:#1a73e8; text-decoration:underline;">แปหลังคา แปสำเร็จรูป</a></p>
+<p>ได้ครับ และเป็นแบบที่เจอบ่อย คือใช้เหล็กกล่องหรือเหล็กตัวซีทำโครงหลักและจันทัน แล้ววางแปสำเร็จรูปด้านบนเพื่อรับวัสดุมุง ดูแปสำเร็จรูปทุกขนาดได้ที่ แปหลังคา แปสำเร็จรูป</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแปหลังคา แปสำเร็จรูป ขนาดและสเปก</strong>
+<a href="/products/category/แปหลังคา แปสำเร็จรูป" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/แปหลังคา/แปอลูซิงค์%200.50.webp" alt="แปสำเร็จรูป อลูซิงค์ 0.50 มม." style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แปหลังคา แปสำเร็จรูป</strong><span style="font-size:14.5px; color:#666;">อลูซิงค์ / กัลวาไนซ์ / สังกะสี หนา 0.50–1.00 มม. ยาว 3 และ 6 เมตร</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
 
 <p>&nbsp;</p>
 
-<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
 
 <p><strong>Q:</strong> แปสำเร็จรูปใช้แทนเหล็กกล่องได้ทุกงานไหม<br /><strong>A:</strong> ไม่ทุกงานครับ แปสำเร็จรูปใช้แทนได้เฉพาะชั้นแป ไม่ได้ใช้ทำโครงหลักหรือจันทัน และถ้าระยะจันทันห่างหรือหลังคาหนัก ควรเช็คแบบก่อนเสมอ</p>
 
@@ -6132,14 +6184,20 @@ export const articles = [
 
 <p>&nbsp;</p>
 
-<p><strong>Q:</strong> ความหนาแปสำเร็จรูปควรเลือกเท่าไหร่<br /><strong>A:</strong> ขึ้นอยู่กับน้ำหนักวัสดุมุงและระยะพาดของงานครับ อ่านวิธีเลือกความหนาได้ที่ <a href="/articles/แปกัลวาไนซ์คืออะไร" style="color:#1a73e8; text-decoration:underline;">แปกัลวาไนซ์คืออะไร</a></p>
+<p><strong>Q:</strong> ความหนาแปสำเร็จรูปควรเลือกเท่าไหร่<br /><strong>A:</strong> ขึ้นอยู่กับน้ำหนักวัสดุมุงและระยะพาดของงานครับ อ่านวิธีเลือกความหนาได้ที่ แปกัลวาไนซ์คืออะไร</p>
+<a href="/articles/แปกัลวาไนซ์คืออะไร" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article49.webp" alt="แปกัลวาไนซ์คืออะไร" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แปกัลวาไนซ์คืออะไร ราคาต่อเส้นเท่าไหร่ เลือกความหนาไหนดี</strong><span style="font-size:14.5px; color:#666;">แปกัลวาไนซ์คือแปหลังคาสำเร็จรูปจากเหล็กเคลือบกันสนิม ยาว 6 เมตร สรุปราคาต่อเส้น ข้อดี และวิธีเลือกความหนา 0.50 / 0.55 / 0.70 มม. ให้เหมาะกับงาน</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 
 <p>&nbsp;</p>
 
 <div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
-  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">ยังไม่แน่ใจว่างานของคุณควรใช้แปแบบไหน?</p>
+  <p style="font-weight:600; font-size:18px; color:#fff; margin:0 0 8px;">ยังไม่แน่ใจว่างานของคุณควรใช้แปแบบไหน?</p>
   <p style="color:#fff; margin:0 0 12px;">ส่งแบบหรือรายละเอียดหลังคามาทาง LINE ทีมงานไคสแตนดาร์ดช่วยดูให้ได้ครับ มีแปสำเร็จรูปทั้งอลูซิงค์ กัลวาไนซ์ และสังกะสี</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
 </div>
 
 <script type="application/ld+json">
