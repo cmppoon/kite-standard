@@ -931,26 +931,31 @@ export const articles = [
     date: "2026-04-16",
     readTime: "5",
     content: `
+<div style="font-size:18px; line-height:1.7;">
 <p>ถ้าคุณกำลังจะทำฝ้าเพดานหรือผนังห้องแล้วเจอคำสองคำนี้บ่อยๆ แต่ไม่แน่ใจว่าต่างกันยังไง วันนี้ไคสแตนดาร์ดจะตอบให้ชัดถึงข้อดีในแต่ละแบบ เพราะถ้าเลือกผิดไม่ได้แค่สิ้นเปลืองค่าใช้จ่ายโครงการ แต่ยังไม่ได้ผลลัพธ์ที่ต้องการด้วยครับ</p>
 <p>&nbsp;</p>
-<h2>แผ่นยิปซั่มคืออะไร</h2>
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">แผ่นยิปซั่มคืออะไร</h2>
 <p>แผ่นยิปซั่ม หรือ ยิปซัม (Gypsum Board) คือแผ่นฉาบผิวที่ทำจากแร่ยิปซั่มอัดแน่นระหว่างกระดาษสองชั้น หน้าที่หลักคือการปิดผิวโครงสร้างให้เรียบสวยพร้อมทาสี ไม่ว่าจะเป็นฝ้าเพดานหรือผนังกั้นห้อง แผ่นยิปซั่มยังมีหลายรุ่น หลายคุณสมบัติ ทั้งช่วยเรื่องไฟได้บ้างในรุ่น Fire Rated หรือสามารถใช้ในห้องน้ำด้วยรุ่นทนชื้น</p>
 <img src="/articles/article15-1.webp" alt="ฝ้ายิปซั่มฉาบเรียบระหว่างติดตั้ง ยังไม่ได้ทาสี" style="width:100%; height:auto; margin:16px 0;" />
-<a href="/products/category/แผ่นยิปซั่ม" style="display:flex; justify-content:space-between; align-items:center; gap:12px; border:1px solid #ddd; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
-  <span><strong style="display:block;">แผ่นยิปซั่ม</strong><span style="font-size:13px; color:#666;">120x240 ซม. หนา 9 / 12 มม. ชนิดธรรมดาและทนชื้น</span></span>
-  <span style="background:#333; color:#fff; padding:8px 14px; border-radius:4px; font-size:14px; white-space:nowrap;">ดูสินค้า →</span>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นยิปซั่ม ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นยิปซั่ม" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ยิปซั่ม/ยิปซั่ม9มิล%20ขอบลาด.webp" alt="แผ่นยิปซัมชนิดธรรมดา 9 มม. ขอบลาด" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นยิปซั่ม</strong><span style="font-size:14.5px; color:#666;">120x240 ซม. หนา 9 / 12 มม. ชนิดธรรมดาและทนชื้น</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
 </a>
 <p>&nbsp;</p>
-<h2>แผ่นอะคูสติกคืออะไร</h2>
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">แผ่นอะคูสติกคืออะไร</h2>
 <p>แผ่นอะคูสติก (Acoustic Panel) วัสดุที่ออกแบบมาโดยเฉพาะเพื่อจัดการเสียงสะท้อนในห้องครับ วัสดุด้านในจะมีโครงสร้างรูพรุนหรือเส้นใยที่ดักจับคลื่นเสียงไว้ไม่ให้สะท้อนกลับ ลดเสียงก้องและเสียงสะท้อน เหมาะสำหรับโครงการที่ใช้เสียงมากทั้งในห้องประชุม ห้องเรียน อาคารสำนักงาน และอื่นๆครับ</p>
 <img src="/articles/article15-2.webp" alt="ฝ้าแผ่นอะคูสติกบนโครงทีบาร์ในสำนักงาน" style="width:100%; height:auto; margin:16px 0;" />
-<a href="/products/category/แผ่นอะคูสติก" style="display:flex; justify-content:space-between; align-items:center; gap:12px; border:1px solid #ddd; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
-  <span><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:13px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
-  <span style="background:#333; color:#fff; padding:8px 14px; border-radius:4px; font-size:14px; white-space:nowrap;">ดูสินค้า →</span>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นอะคูสติก ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/อะคูสติก/อะคูสติก%20ขนาด%2012mm.webp" alt="แผ่นฝ้าอะคูสติก KS-401" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นอะคูสติก KAI Standard</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 ซม. หนา 12–16 มม. NRC 0.55–0.65</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
 </a>
 <p>&nbsp;</p>
-<h2>เปรียบเทียบตรงๆ แผ่นอะคูสติก vs ยิปซั่ม</h2>
-<table style="width:100%; border-collapse:collapse; margin: 16px 0; font-size:14px;">
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">เปรียบเทียบตรงๆ แผ่นอะคูสติก vs ยิปซั่ม</h2>
+<table style="width:100%; border-collapse:collapse; margin: 16px 0;">
   <thead>
     <tr style="background-color:#f5f5f5;">
       <th style="border:1px solid #ddd; padding:10px; text-align:left; width:30%;">หัวข้อ</th>
@@ -992,36 +997,43 @@ export const articles = [
   </tbody>
 </table>
 <p>&nbsp;</p>
-<h2>ใช้แทนกันได้ไหม?</h2>
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">ใช้แทนกันได้ไหม?</h2>
 <p>ขึ้นกับจุดประสงค์การใช้งาน เพราะทั้งสองวัสดุทำงานคนละอย่างกัน ถ้าต้องการแค่ปิดผิวเพดานให้เรียบ แผ่นยิปซั่มก็เพียงพอครับ แต่ถ้าต้องการลดเสียงก้องในห้อง แผ่นอะคูสติกจะทำงานได้ดีกว่ามาก หลายโครงการเลือกใช้ทั้งสองอย่างร่วมกัน คือยิปซั่มปิดผิวส่วนที่ไม่เน้นความสำคัญเรื่องเสียง และใช้แผ่นอะคูสติกวางในจุดที่ต้องการควบคุมเสียงครับ</p>
 <p>&nbsp;</p>
-<h2>ยิปซั่มลดเสียงสะท้อน ทางเลือกตรงกลาง</h2>
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">ยิปซั่มลดเสียงสะท้อน ทางเลือกตรงกลาง</h2>
 <p>หากอยากได้ฝ้าที่ทาสีได้เหมือนกับแผ่นยิปซั่ม แต่ช่วยลดเสียงก้องได้ด้วย มีอีกหนึ่งตัวเลือกคือ "แผ่นยิปซั่มลดเสียงสะท้อน" ครับ ตัวแผ่นเจาะรูหรือมีลวดลายช่วยดักเสียงไว้ ลดเสียงก้องได้มากกว่ายิปซั่มธรรมดา</p>
 <img src="/articles/article15-3.webp" alt="ฝ้าแผ่นยิปซั่มลดเสียงสะท้อนแบบเจาะรู" style="width:100%; height:auto; margin:16px 0;" />
-<a href="/products/category/แผ่นยิปซั่มลดเสียงสะท้อน" style="display:flex; justify-content:space-between; align-items:center; gap:12px; border:1px solid #ddd; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
-  <span><strong style="display:block;">แผ่นยิปซั่มลดเสียงสะท้อน</strong><span style="font-size:13px; color:#666;">60x60 / 60x120 / 120x240 ซม. เจาะรูหลายลาย</span></span>
-  <span style="background:#333; color:#fff; padding:8px 14px; border-radius:4px; font-size:14px; white-space:nowrap;">ดูสินค้า →</span>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ตรวจสอบแผ่นยิปซั่มลดเสียงสะท้อน ขนาดและสเปก</strong>
+<a href="/products/category/แผ่นยิปซั่มลดเสียงสะท้อน" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/แผ่นลดเสียงสะท้อน/แผ่นลดเสียงสะท้อน%20เจาะรู%2060x60x9.webp" alt="แผ่นฝ้าลดเสียงสะท้อน เจาะรูลายวงกลม" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">แผ่นยิปซั่มลดเสียงสะท้อน</strong><span style="font-size:14.5px; color:#666;">60x60 / 60x120 / 120x240 ซม. เจาะรูหลายลาย</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
 </a>
 <p>&nbsp;</p>
-<h2>พื้นที่ที่ควรใช้แผ่นอะคูสติก</h2>
-<p>ห้องประชุมที่ใช้เสียงมาก หลีกเลี่ยงเสียงก้อง, สำนักงานที่เสียงสะท้อนมาก, ร้านอาหารและคาเฟ่ที่ต้องการบรรยากาศเงียบสบาย, โรงแรมและคอนโดที่ต้องการความเป็นส่วนตัวและอาคารราชการ อ่านเพิ่มเติม <a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก">พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</a></p>
+<h2 style="font-size:19px; font-weight:700; display:block; margin:1.75rem 0 0.75rem;">พื้นที่ที่ควรใช้แผ่นอะคูสติก</h2>
+<p>ห้องประชุมที่ใช้เสียงมาก หลีกเลี่ยงเสียงก้อง, สำนักงานที่เสียงสะท้อนมาก, ร้านอาหารและคาเฟ่ที่ต้องการบรรยากาศเงียบสบาย, โรงแรมและคอนโดที่ต้องการความเป็นส่วนตัวและอาคารราชการ อ่านเพิ่มเติม พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก</p>
+<a href="/articles/พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article14.webp" alt="พื้นที่แบบไหนที่ขาดไม่ได้สำหรับฝ้าอะคูสติก" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">พื้นที่แบบไหนที่ "ขาดไม่ได้" สำหรับฝ้าอะคูสติก?</strong><span style="font-size:14.5px; color:#666;">ฝ้าอะคูสติกไม่ได้เหมาะกับทุกพื้นที่ มาดูกันว่าห้องหรืออาคารแบบไหนที่ขาดไม่ได้เลยครับ</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
 <p>&nbsp;</p>
-<h2>คำถามที่พบบ่อย</h2>
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<p><strong>Q:</strong> แผ่นอะคูสติกกันเสียงจากห้องข้างได้ไหม?<br /><strong>A:</strong> ลดได้แต่ไม่มาก ถ้าต้องการกันเสียงจากห้องข้างแบบเห็นได้ชัด ต้องใช้ระบบผนังที่มีมวลและ air gap ซึ่งต้องออกแบบตั้งแต่ขั้นก่อสร้าง หรือติดตั้งฉนวนกันความร้อน ฉนวนกันเสียงครับ</p>
 <p>&nbsp;</p>
-<h3>แผ่นอะคูสติกกันเสียงจากห้องข้างได้ไหม?</h3>
-<p>ลดได้แต่ไม่มาก ถ้าต้องการกันเสียงจากห้องข้างแบบเห็นได้ชัด ต้องใช้ระบบผนังที่มีมวลและ air gap ซึ่งต้องออกแบบตั้งแต่ขั้นก่อสร้าง หรือติดตั้งฉนวนกันความร้อน ฉนวนกันเสียงครับ</p>
+<p><strong>Q:</strong> ติดตั้งบนฝ้ายิปซั่มเดิมได้เลยไหม?<br /><strong>A:</strong> ได้ครับ แผ่นอะคูสติกหลายรุ่นสามารถแขวนบนโครงฝ้าเดิมได้เลย ไม่จำเป็นต้องรื้อของเดิมออก หรือหากระบบฉาบเรียบติดทับฝ้าเดิมได้เลยครับ</p>
 <p>&nbsp;</p>
-<h3>ติดตั้งบนฝ้ายิปซั่มเดิมได้เลยไหม?</h3>
-<p>ได้ครับ แผ่นอะคูสติกหลายรุ่นสามารถแขวนบนโครงฝ้าเดิมได้เลย ไม่จำเป็นต้องรื้อของเดิมออก หรือหากระบบฉาบเรียบติดทับฝ้าเดิมได้เลยครับ</p>
+<p><strong>Q:</strong> แผ่นอะคูสติกต้องการบำรุงรักษาไหม?<br /><strong>A:</strong> หน้าผิวสามารถเช็ดฝุ่นเบาๆเพื่อลดคราบสกปรก แต่ต้องหลีกเลี่ยงพื้นที่ความชื้นสูงและห้ามติดตั้งในห้องน้ำเด็ดขาด เพราะจะทำให้แผ่นแอ่นและอ่อนตัวได้ครับ</p>
+
 <p>&nbsp;</p>
-<h3>แผ่นอะคูสติกต้องการบำรุงรักษาไหม?</h3>
-<p>หน้าผิวสามารถเช็ดฝุ่นเบาๆเพื่อลดคราบสกปรก แต่ต้องหลีกเลี่ยงพื้นที่ความชื้นสูงและห้ามติดตั้งในห้องน้ำเด็ดขาด เพราะจะทำให้แผ่นแอ่นและอ่อนตัวได้ครับ</p>
-<p>&nbsp;</p>
-<div style="background:#f9f9f9; border-left:4px solid #333; padding:16px 20px; margin-top:24px;">
-  <p style="font-weight:600; margin:0 0 8px;">หากสนใจแผ่นอะคูสติกติดต่อได้เลยครับ</p>
-  <p style="margin:0 0 12px;">พวกเรา KAI Standard พร้อมแนะนำรุ่นที่เหมาะกับพื้นที่และงบประมาณที่เหมาะสมครับ</p>
-  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#333; color:#fff; padding:10px 24px; border-radius:4px; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">หากสนใจแผ่นอะคูสติกติดต่อได้เลยครับ</p>
+  <p style="color:#fff; margin:0 0 12px;">พวกเรา KAI Standard พร้อมแนะนำรุ่นที่เหมาะกับพื้นที่และงบประมาณที่เหมาะสมครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
 </div>
+</div>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
