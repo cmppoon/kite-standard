@@ -270,10 +270,203 @@ function CategoryButton({
   );
 }
 
-const ACOUSTIC_FAQS = [
+// ---------------------------------------------------------------------------
+// FAQ price tables (acoustic / ซับเสียง / แป). Prices are read from
+// src/data/products.ts, so a price change updates the table by itself.
+// Each row also has a plain-text version ("speech") for the FAQ data Google reads.
+// ---------------------------------------------------------------------------
+type PriceCell = { text: string; href?: string };
+type PriceRow = { cells: PriceCell[]; speech: string };
+type PriceTableData = { headers: string[]; rows: PriceRow[] };
+
+type FaqItem = {
+  q: string;
+  a: string;
+  table?: () => PriceTableData; // shows a price table under the answer
+  notes?: string[]; // small lines under the table
+};
+
+function priceNumber(p: Product) {
+  const m = String(p.price ?? "").match(/\d[\d,]*/);
+  return m ? Number(m[0].replace(/,/g, "")) : NaN;
+}
+
+const fmt = (n: number) => n.toLocaleString("en-US");
+
+// Reads "600 x 1200 x 12มม" or "600x600x9มม." from a product name.
+function sheetSize(name: string) {
+  const m = name.match(/(\d{3,4})\s*[x×]\s*(\d{3,4})\s*[x×]\s*(\d+)\s*มม/);
+  if (!m) return null;
+  return { w: Number(m[1]), h: Number(m[2]), t: Number(m[3]) };
+}
+
+// Acoustic: one row per size + thickness (KS-401 and KS-403 at the same price
+// share a row). Boxes: 12 มม. = 12 แผ่น/กล่อง, 14 / 16 มม. and ขอบบังใบ = 10
+// (typed by hand — if box counts change, update ACOUSTIC_SHEETS_PER_BOX).
+const ACOUSTIC_SHEETS_PER_BOX = (t: number, edge: boolean) =>
+  edge ? 10 : t === 12 ? 12 : 10;
+
+function getAcousticPriceTable(): PriceTableData {
+  const map = new Map<
+    string,
+    { w: number; h: number; t: number; edge: boolean; min: number; max: number }
+  >();
+  for (const p of products) {
+    if (p.categoryId !== ACOUSTIC_CATEGORY_ID) continue;
+    const size = sheetSize(p.name);
+    const price = priceNumber(p);
+    if (!size || Number.isNaN(price)) continue;
+    const edge = p.name.includes("บังใบ");
+    const key = `${size.w}x${size.h}|${size.t}|${edge}`;
+    const row = map.get(key);
+    if (row) {
+      row.min = Math.min(row.min, price);
+      row.max = Math.max(row.max, price);
+    } else {
+      map.set(key, { ...size, edge, min: price, max: price });
+    }
+  }
+  const items = [...map.values()].sort(
+    (a, b) =>
+      a.w * a.h - b.w * b.h ||
+      Number(a.edge) - Number(b.edge) ||
+      a.t - b.t
+  );
+  return {
+    headers: ["ขนาด (ซม.)", "ความหนา", "บาท/แผ่น", "บาท/ตร.ม.", "แผ่น/กล่อง"],
+    rows: items.map((r) => {
+      const area = (r.w / 1000) * (r.h / 1000);
+      const size = `${r.w / 10}x${r.h / 10}`;
+      const price = r.min === r.max ? fmt(r.min) : `${fmt(r.min)}–${fmt(r.max)}`;
+      const perM2 =
+        r.min === r.max
+          ? fmt(Math.round(r.min / area))
+          : `${fmt(Math.round(r.min / area))}–${fmt(Math.round(r.max / area))}`;
+      const box = ACOUSTIC_SHEETS_PER_BOX(r.t, r.edge);
+      return {
+        cells: [
+          { text: size },
+          { text: `${r.t} มม.${r.edge ? " บังใบ" : ""}` },
+          { text: price },
+          { text: perM2 },
+          { text: String(box) },
+        ],
+        speech: `${size} ซม. หนา ${r.t} มม.${r.edge ? " ขอบบังใบ" : ""} ${price} บาท/แผ่น (${perM2} บาท/ตร.ม.) กล่องละ ${box} แผ่น`,
+      };
+    }),
+  };
+}
+
+// ซับเสียง: one row per product, in this model order, small sheets first.
+const SOUND_ABSORB_MODELS = ["KS-501", "KS-502", "Zandera", "Scenera"];
+
+function soundAbsorbModel(name: string) {
+  if (name.includes("Scenera")) return "Scenera";
+  if (name.includes("Zandera")) return "Zandera";
+  if (name.includes("KS-501")) return "KS-501";
+  if (name.includes("KS-502")) return "KS-502";
+  return "อื่นๆ";
+}
+
+function getSoundAbsorbPriceTable(): PriceTableData {
+  const items = products
+    .filter((p) => p.categoryId === SOUND_ABSORB_CATEGORY_ID)
+    .map((p) => ({
+      p,
+      size: sheetSize(p.name),
+      price: priceNumber(p),
+      model: soundAbsorbModel(p.name),
+    }))
+    .filter(
+      (r): r is { p: Product; size: { w: number; h: number; t: number }; price: number; model: string } =>
+        r.size !== null && !Number.isNaN(r.price)
+    )
+    .sort((a, b) => {
+      const ia = SOUND_ABSORB_MODELS.indexOf(a.model);
+      const ib = SOUND_ABSORB_MODELS.indexOf(b.model);
+      return (
+        (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) ||
+        a.size.w * a.size.h - b.size.w * b.size.h
+      );
+    });
+  return {
+    headers: ["รุ่น", "ขนาด (ซม.)", "บาท/แผ่น", "บาท/ตร.ม."],
+    rows: items.map((r) => {
+      const area = (r.size.w / 1000) * (r.size.h / 1000);
+      const size = `${r.size.w / 10}x${r.size.h / 10}`;
+      const perM2 = fmt(Math.round(r.price / area));
+      return {
+        cells: [
+          { text: r.model, href: `/products/${r.p.slug}` },
+          { text: size },
+          { text: fmt(r.price) },
+          { text: perM2 },
+        ],
+        speech: `${r.model} ${size} ซม. ${fmt(r.price)} บาท/แผ่น (${perM2} บาท/ตร.ม.)`,
+      };
+    }),
+  };
+}
+
+function FaqPriceTable({ data, notes }: { data: PriceTableData; notes?: string[] }) {
+  if (data.rows.length === 0) return null;
+  const cell = "border border-gray-200 px-2 py-1 text-left align-top";
+  return (
+    <div className="px-4 pb-4">
+      <table className="w-full border-collapse text-xs text-gray-700 sm:text-sm">
+        <thead>
+          <tr className="bg-gray-50">
+            {data.headers.map((h) => (
+              <th key={h} className={`${cell} font-semibold text-gray-900`}>
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {data.rows.map((row) => (
+            <tr key={row.speech}>
+              {row.cells.map((c, i) => (
+                <td key={i} className={cell}>
+                  {c.href ? (
+                    <Link href={c.href} className="text-primary hover:underline">
+                      {c.text}
+                    </Link>
+                  ) : (
+                    c.text
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {notes?.map((n) => (
+        <p key={n} className="mt-2 text-xs leading-relaxed text-gray-500">
+          {n}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+// Plain text of the answer + table + notes, for the FAQ data Google reads.
+function faqAnswerText(item: FaqItem) {
+  const parts = [item.a];
+  if (item.table) parts.push(item.table().rows.map((r) => r.speech).join(" | "));
+  if (item.notes) parts.push(...item.notes);
+  return parts.join(" ");
+}
+
+const ACOUSTIC_FAQS: FaqItem[] = [
   {
     q: "แผ่นอะคูสติกไคสแตนดาร์ดราคาเท่าไหร่?",
-    a: "ราคาเริ่มต้นประมาณ 65–263 บาทต่อแผ่น ขึ้นอยู่กับขนาดและความหนา (ยังไม่รวม VAT 7%) งานโครงการมีราคาพิเศษ ขอใบเสนอราคาได้ที่ 02-415-3676 หรือ Line @kaistandard",
+    a: "ราคาแผ่นอะคูสติก (ฝ้าอะคูสติก) ขนาด 60x60 และ 60x120 ซม. ตามความหนา ดังนี้",
+    table: getAcousticPriceTable,
+    notes: [
+      "ราคายังไม่รวม VAT 7% / ราคาต่อ ตร.ม. คิดจากพื้นที่แผ่น ยังไม่รวมเศษตัด",
+      "งานโครงการมีราคาพิเศษ ขอใบเสนอราคาได้ที่ 02-415-3676 หรือ Line @kaistandard",
+    ],
   },
   {
     q: "แผ่นอะคูสติกต่างจากฝ้าเพดานทั่วไปอย่างไร?",
@@ -336,7 +529,7 @@ const GYPSUM_ACOUSTIC_FAQS = [
   },
 ];
 
-const SOUND_ABSORB_FAQS = [
+const SOUND_ABSORB_FAQS: FaqItem[] = [
   {
     q: "แผ่นซับเสียง KS-501 คืออะไร ต่างจากแผ่นอะคูสติกฝ้าเพดานอย่างไร?",
     a: "KS-501 เป็นแผ่นซับเสียงโพลีเอสเตอร์สำหรับบุผนัง ส่วนแผ่นอะคูสติกเป็นฝ้าเพดาน ทั้งคู่ช่วยลดเสียงสะท้อน แต่ KS-501 เน้นติดผนังและตกแต่งได้สวยงาม ค่าดูดซับเสียง NRC 0.80",
@@ -351,7 +544,12 @@ const SOUND_ABSORB_FAQS = [
   },
   {
     q: "แผ่นซับเสียงราคาเท่าไหร่ มีขนาดและสีอะไรบ้าง?",
-    a: "KS-501 มี 3 ขนาด: 60x60, 60x120, 60x240 ซม. หนา 9มม. ราคา 400 / 700 / 1,200 บาท (+VAT 7%) มีให้เลือก 54 สี สอบถามเฉดสีกับพนักงานขาย และ KS-502 รุ่นราคาประหยัด สีดำ ขนาดเดียวกัน ราคา 350 / 625 / 1,050 บาท (+VAT 7%)",
+    a: "ราคาแผ่นซับเสียงติดผนังแต่ละรุ่น ดังนี้",
+    table: getSoundAbsorbPriceTable,
+    notes: [
+      "ราคายังไม่รวม VAT 7% / ราคาต่อ ตร.ม. คิดจากพื้นที่แผ่น ยังไม่รวมเศษตัด",
+      "KS-501 หนา 9 มม. มีให้เลือก 54 สี สอบถามเฉดสีกับพนักงานขาย / KS-502 หนา 9 มม. สีดำ / SCG Cylence Zandera หนา 25 มม. (Scenera มี 17 สี)",
+    ],
   },
   {
     q: "แผ่นซับเสียงติดตั้งอย่างไร?",
@@ -674,7 +872,7 @@ function AcousticFaqSection() {
       name: item.q,
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.a,
+        text: faqAnswerText(item),
       },
     })),
   };
@@ -694,9 +892,10 @@ function AcousticFaqSection() {
                 ▼
               </span>
             </summary>
-            <p className="px-4 pb-4 text-sm leading-relaxed text-gray-500">
+            <p className={`px-4 text-sm leading-relaxed text-gray-500 ${item.table ? "pb-2" : "pb-4"}`}>
               {item.a}
             </p>
+            {item.table && <FaqPriceTable data={item.table()} notes={item.notes} />}
           </details>
         ))}
       </div>
@@ -1099,7 +1298,7 @@ function SoundAbsorbFaqSection() {
       name: item.q,
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.a,
+        text: faqAnswerText(item),
       },
     })),
   };
@@ -1116,9 +1315,10 @@ function SoundAbsorbFaqSection() {
                 ▼
               </span>
             </summary>
-            <p className="px-4 pb-4 text-sm leading-relaxed text-gray-500">
+            <p className={`px-4 text-sm leading-relaxed text-gray-500 ${item.table ? "pb-2" : "pb-4"}`}>
               {item.a}
             </p>
+            {item.table && <FaqPriceTable data={item.table()} notes={item.notes} />}
           </details>
         ))}
       </div>
@@ -1138,7 +1338,7 @@ const ROOF_BATTEN_COATINGS = ["อลูซิงค์", "กัลวาไน
 function getRoofBattenPriceGroups() {
   const groups: {
     coating: string;
-    rows: { label: string; price: string; slug: string }[];
+    rows: { label: string; thick: string; length: string; price: string; slug: string }[];
   }[] = [];
   for (const p of products) {
     if (p.categoryId !== ROOF_BATTEN_CATEGORY_ID) continue;
@@ -1152,7 +1352,10 @@ function getRoofBattenPriceGroups() {
         : thick[1]
       : null;
     const priceNum = String(p.price ?? "").match(/\d[\d,]*/);
+    const len = p.name.match(/ยาว\s*(\d+)\s*เมตร/);
     const row = {
+      thick: thickText ? `${thickText} มม.` : p.name,
+      length: len ? `${len[1]} ม.` : "-",
       label: thickText
         ? `หนา ${thickText} มม.${p.name.includes("ยาว 3 เมตร") ? " (ยาว 3 ม.)" : ""}`
         : p.name,
@@ -1185,33 +1388,23 @@ function RoofBattenContentSection() {
   );
 }
 
-function RoofBattenPriceBoxes() {
-  const priceGroups = getRoofBattenPriceGroups();
-  if (priceGroups.length === 0) return null;
-  return (
-    <div className="grid grid-cols-1 gap-3 px-4 pb-4 sm:grid-cols-3">
-      {priceGroups.map((group) => (
-        <div key={group.coating} className="rounded-lg border bg-white p-3">
-          <p className="mb-2 text-sm font-semibold text-gray-900">
-            ราคาแป{group.coating}
-          </p>
-          <ul className="space-y-1">
-            {group.rows.map((row) => (
-              <li key={row.slug}>
-                <Link
-                  href={`/products/${row.slug}`}
-                  className="flex justify-between gap-3 text-sm text-gray-600 hover:text-primary"
-                >
-                  <span>{row.label}</span>
-                  <span className="font-medium">{row.price}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
-  );
+// แป FAQ price table: ชนิด / ความหนา / ความยาว / บาท/เส้น, built from products.ts.
+// Each ความหนา cell links to its product page.
+function getRoofBattenPriceTable(): PriceTableData {
+  return {
+    headers: ["ชนิด", "ความหนา", "ความยาว", "บาท/เส้น"],
+    rows: getRoofBattenPriceGroups().flatMap((g) =>
+      g.rows.map((r) => ({
+        cells: [
+          { text: g.coating },
+          { text: r.thick, href: `/products/${r.slug}` },
+          { text: r.length },
+          { text: r.price.replace(/\s*บาท$/, "") },
+        ],
+        speech: `แป${g.coating} ${r.label} ${r.price}`,
+      }))
+    ),
+  };
 }
 
 // Plain-text version of the price boxes, for the FAQ data Google reads.
@@ -1264,7 +1457,7 @@ function RoofBattenFaqSection() {
                 </>
               )}
             </p>
-            {item.priceTable && <RoofBattenPriceBoxes />}
+            {item.priceTable && <FaqPriceTable data={getRoofBattenPriceTable()} />}
           </details>
         ))}
       </div>
