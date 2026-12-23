@@ -7905,4 +7905,119 @@ export const articles = [
 <\/script>
     `,
   },
+{
+    id: 64,
+    title: "Coffered Ceiling หรือฝ้าตารางคืออะไร?",
+    slug: "coffered-ceiling-คืออะไร",
+    excerpt: "Coffered Ceiling คือฝ้าที่แบ่งเป็นช่องลึกเรียงกันเป็นตาราง ดูตัวอย่างอาคารดังอย่างแพนธีออน พร้อมรูปแบบ วัสดุ และเรื่องที่ต้องวางแผนก่อนทำ",
+    image: "/articles/article64.webp",
+    date: "2026-12-23",
+    readTime: "4",
+    content: `
+<p style="font-size:28px; font-weight:700;">Coffered Ceiling หรือฝ้าตารางคืออะไร?</p>
+<p>เคยเงยหน้าในล็อบบี้โรงแรมหรือห้องสมุดเก่าแล้วเห็นฝ้าเป็นช่องลึกเรียงกันเหมือนตารางหมากรุกไหมครับ</p>
+<p>ซึ่งวันนี้ไคสแตนดาร์ดจะพาไปรู้จักว่าฝ้าแบบนี้เรียกว่าอะไร อาคารดังที่ไหนใช้บ้าง ต่างจากฝ้าหลุมแบบอื่นยังไงกันครับ</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">Coffered Ceiling คืออะไร</strong>
+<p>Coffered Ceiling (คอฟเฟอร์ ซีลลิ่ง) คือฝ้าเพดานที่มีคานหรือขอบตัดกันเป็นตาราง ทำให้เกิดช่องลึกขึ้นไปหลายช่องเรียงต่อกัน ช่องแต่ละช่องเรียกว่า Coffer ส่วนใหญ่เป็นสี่เหลี่ยม แต่ทำเป็นหกเหลี่ยมหรือแปดเหลี่ยมก็ได้</p>
+<p>ในไทยมักเรียกรวม ๆ ว่าฝ้าช่องตาราง แต่เวลาคุยกับช่างควรมีรูปตัวอย่างไปด้วยนะครับ เพราะฝ้ารูปแบบนี้ไม่ได้พบบ่อย ถ้าบอกฝ้าตารางอย่างเดียว ทีมก่อสร้างอาจคิดว่าเป็นฝ้าทีบาร์ปกติได้ครับ</p>
+<p>ส่วนประกอบหลักมี 3 อย่าง</p>
+<p>• <strong>คานหรือขอบช่อง</strong>: เส้นที่ตัดกันเป็นตาราง อาจเป็นคานจริงของอาคารหรือคานตกแต่งที่ข้างในกลวง</p>
+<p>• <strong>แผ่นในช่อง</strong>: พื้นด้านในที่อยู่สูงกว่าขอบ จะเรียบ ทาสี หรือกรุวัสดุอื่นก็ได้</p>
+<p>• <strong>คิ้วหรือบัว</strong>: เก็บมุมระหว่างคานกับแผ่น ซึ่งแล้วแต่การออกแบบ ถ้าแบบคลาสสิกจะมีหลายชั้น แต่ถ้าแบบโมเดิร์นมักตัดออกให้เหลือเส้นเรียบ เพื่อให้เกิดลวดลายที่น้อย</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">Coffered Ceiling มีที่มาจากไหน</strong>
+<p>ฝ้าแบบนี้มีมาตั้งแต่สมัยกรีกและโรมันโบราณ ตัวอย่างเก่าแก่ที่ยังเหลืออยู่ส่วนใหญ่เป็นงานหิน แต่มีการใช้ไม้บางอาคารด้วยเช่นที่เมืองเฮอร์คิวเลเนียมในอิตาลี</p>
+<p>ในช่วงแรกฝ้าแบบนี้มีเหตุผลมาจากด้านโครงสร้าง เพราะช่วยลดน้ำหนักของเพดานหรือโดม ต่อมาในยุคเรเนซองส์จึงกลายเป็นงานตกแต่งเต็มตัว มีทั้งแกะสลัก ปิดทอง และวาดภาพไว้ในช่อง</p>
+<p>ส่วนงานตกแต่งภายในทุกวันนี้ส่วนใหญ่เป็นคานหลอกที่ทำขึ้นเพื่อความสวยงาม ไม่ได้ช่วยรับน้ำหนักอาคารและประหยัดต้นทุนกว่าด้วยครับ</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">อาคารตัวอย่างที่ใช้ Coffered Ceiling</strong>
+<p><strong>1. วิหารแพนธีออน (Pantheon) กรุงโรม อิตาลี</strong></p>
+<p><strong>2. พระราชวังเวคคิโอ (Palazzo Vecchio) ฟลอเรนซ์ อิตาลี</strong></p>
+<p><strong>3. มหาวิหารซานตามาเรีย มัจโจเร (Santa Maria Maggiore) กรุงโรม อิตาลี</strong></p>
+<p><strong>4. สถานียูเนียน (Union Station) วอชิงตัน ดี.ซี. สหรัฐอเมริกา</strong></p>
+<img src="/articles/article64-1.webp" alt="ฝ้าโค้งช่องแปดเหลี่ยมในโถงหลักสถานียูเนียน วอชิงตัน ดี.ซี." style="width:100%; height:auto; border-radius:6px; display:block; margin:8px 0 20px;" />
+<p><strong>5. สถานีรถไฟใต้ดินวอชิงตัน (Washington Metro) สหรัฐอเมริกา</strong></p>
+<img src="/articles/article64-2.webp" alt="เพดานโค้งคอนกรีตช่องตารางในสถานีรถไฟใต้ดินวอชิงตัน" style="width:100%; height:auto; border-radius:6px; display:block; margin:8px 0 20px;" />
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">รูปแบบของ Coffered Ceiling ที่พบบ่อย</strong>
+<p><strong>1. ช่องสี่เหลี่ยมจัตุรัส</strong><br />ดูเป็นระเบียบและสมดุล เข้ากับห้องที่กว้างและยาวใกล้เคียงกัน เช่น ห้องรับแขกหรือห้องทำงาน เป็นรูปแบบที่มีความนิยมสูง</p>
+<p><strong>2. ช่องสี่เหลี่ยมผืนผ้า</strong><br />ปรับสัดส่วนช่องตามรูปห้องได้ เหมาะกับห้องยาว เช่น ห้องอาหารหรือห้องประชุม แต่ต้องระวังเรื่องสัดส่วนให้ดี</p>
+<p><strong>3. ช่องหกเหลี่ยมหรือแปดเหลี่ยม</strong><br />เป็นจุดเด่นของห้องได้ทันที แต่มุมเยอะ งานตัดและเก็บรอยต่อจึงยากขึ้น เหมาะกับโถงหรือพื้นที่โชว์ ซึ่งต้องใช้ฝีมือช่างค่อนข้างสูง</p>
+<p><strong>4. แบบโมเดิร์น</strong><br />คานเส้นเรียบ ช่องตื้น ใช้สีเดียวทั้งฝ้า ดูเบากว่าและเข้ากับบ้านสมัยใหม่ได้ง่าย และการเก็บงานทำได้ง่ายกว่า</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">Coffered Ceiling ทำจากวัสดุอะไรได้บ้าง</strong>
+<p>• <strong>ยิปซั่ม</strong>: ขึ้นโครงคร่าวแล้วปิดด้วย<a href="/products/category/แผ่นยิปซั่ม" style="color:#1a73e8; text-decoration:underline;">แผ่นยิปซั่ม</a> ฉาบรอยต่อและทาสี ได้ผิวเรียบต่อเนื่อง เหมาะกับแบบโมเดิร์น</p>
+<p>• <strong>MDF</strong>: ทำคานและคิ้วได้คมชัด แต่ต้องเก็บรอยต่อให้ดี และไม่เหมาะกับพื้นที่มีความชื้นสูง</p>
+<p>• <strong>ไม้จริง</strong>: ลายไม้สวยเป็นธรรมชาติ แต่หนัก ราคาสูงกว่า MDF และควรหลีกเลี่ยงพื้นที่ความชื้นสูงเช่นกัน</p>
+<p>• <strong>ปูนปั้น</strong>: ได้รายละเอียดแบบคลาสสิก แต่ต้องใช้ช่างฝีมือและมีน้ำหนักมาก ต้องคำนวณน้ำหนักและปรึกษาวิศวกรก่อนอนุมัติ</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">Coffered Ceiling ต่างจากฝ้าหลุมชั้นเดียวและฝ้าทีบาร์ยังไง</strong>
+<p>ทั้งสามแบบถูกเรียกสลับกันบ่อย เพราะมีหลุมหรือมีเส้นตารางเหมือนกัน แต่หน้าตาและการใช้งานต่างกันครับ</p>
+<table style="width:100%; border-collapse:collapse; font-size:14px;">
+<thead><tr><th style="padding:10px 12px; text-align:left; background:#1a73e8; color:#fff;">หัวข้อ</th><th style="padding:10px 12px; text-align:left; background:#1a73e8; color:#fff;">Coffered Ceiling</th><th style="padding:10px 12px; text-align:left; background:#1a73e8; color:#fff;">ฝ้าหลุมชั้นเดียว (Tray)</th><th style="padding:10px 12px; text-align:left; background:#1a73e8; color:#fff;">ฝ้าทีบาร์</th></tr></thead>
+<tbody>
+<tr style="background:#eef2f7;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ลักษณะ</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">หลายช่องเรียงเป็นตาราง</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">หลุมใหญ่หลุมเดียวกลางห้อง</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">แผ่นวางบนโครงตาราง</td></tr>
+<tr style="background:#f8f9fc;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ความลึก</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ลึก เห็นแสงเงาชัด</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">มีระดับเดียวหรือไล่ชั้น</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">เรียบเกือบเสมอกัน</td></tr>
+<tr style="background:#eef2f7;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ความรู้สึก</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">หรู มีรายละเอียด</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">โปร่ง เรียบง่าย</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">เป็นระเบียบ ใช้งานจริง</td></tr>
+<tr style="background:#f8f9fc;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ระยะความสูงที่ใช้</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">มาก ตามความลึกของคาน</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ปานกลาง ลดระดับเฉพาะขอบ</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ตามระยะแขวนโครงและงานระบบ</td></tr>
+<tr style="background:#eef2f7;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">เปิดซ่อมเหนือฝ้า</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ต้องเผื่อช่องเซอร์วิส</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ต้องเผื่อช่องเซอร์วิส</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ยกแผ่นเปิดได้</td></tr>
+<tr style="background:#f8f9fc;"><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ห้องที่เข้ากัน</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">โถง ห้องรับแขก ห้องประชุมใหญ่</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ห้องนอน ห้องอาหาร</td><td style="padding:10px 12px; color:#1a1a1a; border-bottom:1px solid #d0d7e3;">ออฟฟิศ โรงเรียน ร้านค้า</td></tr>
+</tbody></table>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ก่อนทำ Coffered Ceiling ต้องวางแผนอะไรบ้าง</strong>
+<p><strong>1. ความสูงของห้อง</strong><br />ห้องควรสูงอย่างน้อยประมาณ 2.7 เมตร ถ้าอยากได้คานลึกก็ต้องสูงกว่านั้น คานตกแต่งแบบคลาสสิกมักลึกราว 15-30 ซม. ลองคิดง่าย ๆ ห้องสูง 3 เมตร ทำคานลึก 20 ซม. ใต้คานจะเหลือ 2.8 เมตร ควรหลีกเลี่ยงฝ้าเพดานต่ำ เพราะจะทำให้บรรยากาศอึดอัดและสัดส่วนห้องจะเพี้ยนทันที ดูความสูงที่เหมาะกับแต่ละห้องได้ที่ <a href="/articles/ฝ้าเพดานควรสูงเท่าไหร่" style="color:#1a73e8; text-decoration:underline;">ฝ้าเพดานควรสูงเท่าไหร่</a></p>
+<p><strong>2. น้ำหนักและจุดยึด</strong><br />คานไม้หรือปูนปั้นมีน้ำหนักมาก ต้องยึดกับโครงสร้างหรือโครงที่ออกแบบมารับน้ำหนัก ห้ามยึดกับแผ่นยิปซั่มอย่างเดียว ถ้างานใหญ่ควรให้วิศวกรช่วยดูครับ</p>
+<p><strong>3. สีของคานและช่อง</strong><br />สีขาวทั้งหมดดูสะอาดและปลอดภัยที่สุด ถ้าอยากให้ช่องเด่น ใช้สีในช่องต่างจากคาน แต่ห้องที่ฝ้าไม่สูงควรใช้โทนสว่างไว้ก่อน</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">ข้อผิดพลาดที่ทำให้ Coffered Ceiling ดูไม่สวย</strong>
+<p>• <strong>คานใหญ่เกินห้อง</strong>: ห้องจะดูหนักและเตี้ยลง ห้องขนาดกลางใช้คานบางและช่องตื้นจะพอดีกว่า หรือพูดง่ายๆ สัดส่วนควรสอดคล้องกับขนาดของห้อง</p>
+<p>• <strong>ช่องเล็กและถี่เกินไป</strong>: ดูลายตา และเพิ่มงานเก็บมุมโดยไม่จำเป็น ปัญหาข้อนี้คล้ายกับข้อข้างบน</p>
+<p>• <strong>ไฟไม่ตรงศูนย์ช่อง</strong>: เบี้ยวนิดเดียวก็เห็น เพราะมีเส้นตารางเป็นตัวเทียบ ซึ่งจะเห็นชัดกว่าฝ้าฉาบเรียบมาก</p>
+<p>&nbsp;</p>
+<strong style="font-size:17px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+<p><strong>Q:</strong> Coffered Ceiling กับฝ้าหลุม เหมือนกันไหม?<br /><strong>A:</strong> Coffered Ceiling เป็นฝ้าหลุมแบบหนึ่ง มีหลายช่องเรียงกันเป็นตาราง ส่วนคำว่า<a href="/articles/ข้อดีข้อเสียฝ้าหลุม" style="color:#1a73e8; text-decoration:underline;">ฝ้าหลุม</a>ในไทยใช้เรียกกว้างกว่า รวมถึงแบบที่มีหลุมใหญ่หลุมเดียวกลางห้องด้วย ควรบอกให้ละเอียดก่อนก่อสร้าง</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> ห้องฝ้าเตี้ยทำ Coffered Ceiling ได้ไหม?<br /><strong>A:</strong> ถ้าห้องต่ำกว่า 2.7 เมตรไม่ค่อยแนะนำ เพราะคานจะทำให้ห้องดูเตี้ยลง ถ้าชอบลุคนี้จริง ๆ ให้ใช้คิ้วบาง ๆ ตีเป็นตารางบนฝ้าเรียบแทน จะได้เส้นตารางโดยเสียความสูงน้อยกว่า</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> มีฝ้าเรียบอยู่แล้ว ทำ Coffered Ceiling เพิ่มได้ไหม?<br /><strong>A:</strong> ทำได้ โดยเพิ่มคานตกแต่งใต้ฝ้าเดิม แต่ต้องเช็คความสูงที่เหลือ ตำแหน่งไฟเดิม และหาโครงหรือโครงสร้างที่ยึดคานได้ก่อน</p>
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="font-weight:600; font-size:16px; color:#fff; margin:0 0 8px;">อยากปรึกษาเรื่องฝ้าเพดาน เริ่มตรงไหนดี?</p>
+  <p style="color:#fff; margin:0 0 12px;">ส่งรูปหน้างานและขนาดห้องมาได้เลย ทีมงานช่วยแนะนำแผ่นฝ้าและโครงคร่าวที่เหมาะกับงานให้ครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; font-weight:600; text-decoration:none; font-size:14px;">ติดต่อสอบถามได้เลย →</a>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Coffered Ceiling กับฝ้าหลุม เหมือนกันไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Coffered Ceiling เป็นฝ้าหลุมแบบหนึ่ง มีหลายช่องเรียงกันเป็นตาราง ส่วนคำว่าฝ้าหลุมในไทยใช้เรียกกว้างกว่า รวมถึงแบบที่มีหลุมใหญ่หลุมเดียวกลางห้องด้วย ควรบอกให้ละเอียดก่อนก่อสร้าง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ห้องฝ้าเตี้ยทำ Coffered Ceiling ได้ไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าห้องต่ำกว่า 2.7 เมตรไม่ค่อยแนะนำ เพราะคานจะทำให้ห้องดูเตี้ยลง ถ้าชอบลุคนี้จริง ๆ ให้ใช้คิ้วบาง ๆ ตีเป็นตารางบนฝ้าเรียบแทน จะได้เส้นตารางโดยเสียความสูงน้อยกว่า"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "มีฝ้าเรียบอยู่แล้ว ทำ Coffered Ceiling เพิ่มได้ไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ทำได้ โดยเพิ่มคานตกแต่งใต้ฝ้าเดิม แต่ต้องเช็คความสูงที่เหลือ ตำแหน่งไฟเดิม และหาโครงหรือโครงสร้างที่ยึดคานได้ก่อน"
+      }
+    }
+  ]
+}
+<\/script>
+    `,
+  },
 ];
