@@ -1618,6 +1618,7 @@ const ROOF_INSULATION_FAQS = [
 ];
 
 const ROOF_INSULATION_LINKS = [
+  { label: "ฉนวนกันความร้อนหลังคา คืออะไร?", href: "/articles/ฉนวนกันความร้อนหลังคาคืออะไร" },
   { label: "ฉนวน Stay Cool / ฉนวนใยหิน ปูบนฝ้า", href: "/products/category/ฉนวนกันความร้อน" },
   { label: "แปหลังคา แปสำเร็จรูป", href: "/products/category/แปหลังคา แปสำเร็จรูป" },
 ];
