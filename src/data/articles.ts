@@ -8020,4 +8020,195 @@ export const articles = [
 <\/script>
     `,
   },
+  {
+    id: 65,
+    title: "ฉนวนกันความร้อนหลังคา คืออะไร? ใยแก้วปิดฟอยล์ 1 ด้าน 2 ด้าน ต่างกันยังไง",
+    slug: "ฉนวนกันความร้อนหลังคาคืออะไร",
+    excerpt: "ฉนวนกันความร้อนหลังคาคืออะไร ใยแก้วปิดฟอยล์ 1 ด้าน 2 ด้าน และหุ้มรอบด้านต่างกันยังไง หนา 1 นิ้วหรือ 2 นิ้วดี พร้อมตารางราคาฉนวนหลังคา SCG",
+    image: "/articles/article65.webp",
+    date: "2026-12-30",
+    readTime: "4",
+    content: `
+<div style="font-size:18px; line-height:1.7;">
+
+<p style="font-size:40.5px; line-height:1.3; font-weight:700;">ฉนวนกันความร้อนหลังคา คืออะไร? ใยแก้วปิดฟอยล์ 1 ด้าน 2 ด้าน ต่างกันยังไง</p>
+
+<p style="margin:0 0 0.75rem;">หลังคาเป็นส่วนที่รับแดดตรงๆ ทั้งวัน บ้านหรือโกดังจึงร้อนอบอ้าว และอย่างที่รู้กันเมืองไทยร้อนแค่ไหน วันนี้ไคสแตนดาร์ดจะมาแนะนำวัสดุกันความร้อนยอดนิยมอย่าง “ฉนวนกันความร้อนหลังคา” ว่าคืออะไร และเลือกแบบไหนเหมาะกับประเภทอาคารครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฉนวนกันความร้อนหลังคา คืออะไร?</strong>
+
+<p style="margin:0 0 0.75rem;">คือวัสดุที่ใส่ไว้ใต้หลังคา เพื่อต้านความร้อนและลดปริมาณความร้อนที่เข้ามาในอาคารครับ ฉนวนไม่ได้ทำให้ความร้อนหายไป แต่ช่วยให้ผ่านเข้ามาน้อยลง</p>
+
+<p style="margin:0 0 0.75rem;">ฉนวนหลังคาในตลาดมีหลายชนิด เช่น ใยแก้ว PU Foam และ PE ซึ่งบทความนี้จะขอเจาะลึกฉนวนใยแก้วครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ฉนวนใยแก้ว กันความร้อนได้ยังไง?</strong>
+
+<p style="margin:0 0 0.75rem;">ฉนวนใยแก้วเป็นวัสดุเส้นใยที่ทำจากแก้ว (ของ SCG ใช้แก้วรีไซเคิล 100%) จุดเด่นคือนำความร้อนต่ำ ความร้อนจึงผ่านได้ยาก และเนื้อที่มีรูพรุนยังช่วยดูดซับเสียงได้ด้วย ซึ่งเป็นอีกหนึ่งข้อดีที่ไม่ควรมองข้าม</p>
+
+<p style="margin:0 0 0.75rem;">ส่วนฟอยล์ที่เคลือบอยู่ด้านนอกช่วยสะท้อนรังสีความร้อนครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ปิดฟอยล์ 1 ด้าน 2 ด้าน และหุ้มรอบด้าน ต่างกันยังไง?</strong>
+
+<p style="margin:0 0 0.75rem;">ทั้ง 3 รุ่นต่างกันดังนี้ครับ</p>
+
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>ปิดฟอยล์ 1 ด้าน (FSO-G)</strong> มีฟอยล์หน้าเดียว อีกหน้าเป็นเนื้อใยแก้ว<br /><strong>เหมาะกับ:</strong> งานที่ต้องการคุมงบ เพราะเมื่อเทียบพื้นที่ที่ปูได้ รุ่นนี้ราคาถูกที่สุดใน 3 รุ่น</li>
+<li style="margin:0.4rem 0;"><strong>ปิดฟอยล์ 2 ด้าน (CRB-G)</strong> มีฟอยล์ทั้งหน้าบนและหน้าล่าง<br /><strong>เหมาะกับ:</strong> หลังคาพื้นที่ใหญ่ที่อยากได้ฟอยล์ทั้งสองหน้า รุ่นหนา 1 นิ้วม้วนยาวถึง 30 เมตร</li>
+<li style="margin:0.4rem 0;"><strong>หุ้มฟอยล์รอบด้าน (Super Cool-G)</strong> ฟอยล์หุ้มเนื้อใยแก้วไว้รอบด้าน รวมถึงด้านข้าง<br /><strong>เหมาะกับ:</strong> พื้นที่ไม่ใหญ่ เพราะม้วนสั้น 10 เมตร หนักแค่ราว 6-8 กก. ยกง่าย หรืออาคารที่อยากได้ฟอยล์ปิดมิดทุกด้าน เช่น โรงงาน ห้างสรรพสินค้า มหาวิทยาลัย</li>
+</ul>
+
+<img src="/products/ฉนวนหลังคา/scg-super-cool-g.webp" alt="ฉนวนกันความร้อนหลังคา SCG Super Cool-G หุ้มฟอยล์รอบด้าน" style="width:100%; max-width:400px; height:auto; display:block; margin:16px auto; border-radius:6px;" />
+
+<p style="margin:0 0 0.75rem;"><strong>สรุปสั้นๆ:</strong> คุมงบเลือก 1 ด้าน อยากได้ฟอยล์ทั้งสองหน้าเลือก 2 ด้าน พื้นที่ไม่ใหญ่เลือกหุ้มรอบด้าน ส่วนจะกันร้อนได้มากหรือน้อย ให้ดูที่ความหนาเป็นหลักครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">หนา 1 นิ้ว กับ 2 นิ้ว เลือกแบบไหนดี?</strong>
+
+<p style="margin:0 0 0.75rem;">พูดแบบง่ายๆ คือ ยิ่งหนา ยิ่งกันความร้อนได้ดี แต่แลกกับงบประมาณที่ต้องเพิ่มครับ</p>
+
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>หนา 25 มม. (1 นิ้ว)</strong> ค่าต้านทานความร้อน (ค่า R) 0.658 เท่ากันทั้ง 3 รุ่น<br /><strong>เหมาะกับ:</strong> อาคารที่ไม่ร้อนมาก หรือต้องการคุมงบ</li>
+<li style="margin:0.4rem 0;"><strong>หนา 50 มม. (2 นิ้ว)</strong> ค่า R ของ FSO-G และ CRB-G คือ 1.316 หรือ 2 เท่าของ 1 นิ้ว ส่วน Super Cool-G คือ 1.190 หรือราว 1.8 เท่า<br /><strong>เหมาะกับ:</strong> อาคารที่ร้อนมาก หรือมีคนอยู่ทั้งวัน</li>
+</ul>
+
+<p style="margin:0 0 0.75rem;"><strong>สรุปสั้นๆ:</strong> งบจำกัดและอาคารไม่ร้อนมาก เลือก FSO-G หนา 1 นิ้ว ถ้าอยากกันร้อนให้มากที่สุด เลือก FSO-G หรือ CRB-G หนา 2 นิ้วครับ</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ใช้กับหลังคาเมทัลชีทได้ไหม?</strong>
+
+<p style="margin:0 0 0.75rem;">ได้ครับ ทั้ง 3 รุ่นใช้กับหลังคาเมทัลชีท โรงงาน โกดัง และอาคารพาณิชย์ได้ แคตตาล็อก SCG แนะนำวิธีติดตั้งกับเมทัลชีทไว้ 3 แบบ</p>
+
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>ตะแกรงเหล็กบนแป</strong> ปูฉนวนขวางแป ทำได้เฉพาะอาคารใหม่ พร้อมกับการมุงหลังคา</li>
+<li style="margin:0.4rem 0;"><strong>ตะแกรงเหล็กใต้แป</strong> ปูฉนวนในช่องแป ทำได้ทั้งอาคารเก่าและใหม่ที่โครงหลังคาเป็นโลหะ</li>
+<li style="margin:0.4rem 0;"><strong>ผูกลวดบนแปหรือใต้แป</strong> ทำได้ทั้งอาคารเก่าและใหม่ ทั้งโครงไม้และโครงโลหะ</li>
+</ul>
+
+<p style="margin:0 0 0.75rem;">ถ้าปูฉนวนบนแป ควรให้ช่างใช้ตัวยึดแผ่นหลังคา เพื่อไม่ให้แผ่นหลังคากดทับฉนวนตรงแนวแปครับ</p>
+
+<a href="/articles/แปหลังคาเมทัลชีท" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/articles/article59.webp" alt="หลังคาเมทัลชีทใช้แปแบบไหนดี" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">หลังคาเมทัลชีทใช้แปแบบไหนดี?</strong><span style="font-size:14.5px; color:#666;">สรุปชนิดแปสำเร็จรูป และวิธีเลือกความหนาตามระยะห่างจันทัน</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">อ่านต่อ →</span>
+</a>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ราคาฉนวนกันความร้อนหลังคา และ 1 ม้วนปูได้เท่าไหร่?</strong>
+
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+<thead>
+<tr style="background:#1a73e8; color:#fff;">
+<th style="padding:10px; text-align:left; border:1px solid #d0d7e3;">รุ่น</th>
+<th style="padding:10px; text-align:left; border:1px solid #d0d7e3;">ขนาดม้วน</th>
+<th style="padding:10px; text-align:left; border:1px solid #d0d7e3;">ราคา/ม้วน</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#eef2f7;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">FSO-G ฟอยล์ 1 ด้าน<br />หนา 25 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x30 ม.<br />ปูได้ 30 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">2,250 บาท</td>
+</tr>
+<tr style="background:#f8f9fc;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">FSO-G ฟอยล์ 1 ด้าน<br />หนา 50 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x15 ม.<br />ปูได้ 15 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1,700 บาท</td>
+</tr>
+<tr style="background:#eef2f7;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">CRB-G ฟอยล์ 2 ด้าน<br />หนา 25 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x30 ม.<br />ปูได้ 30 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">3,150 บาท</td>
+</tr>
+<tr style="background:#f8f9fc;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">CRB-G ฟอยล์ 2 ด้าน<br />หนา 50 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x15 ม.<br />ปูได้ 15 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">2,200 บาท</td>
+</tr>
+<tr style="background:#eef2f7;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">Super Cool-G หุ้มรอบด้าน<br />หนา 25 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x10 ม.<br />ปูได้ 10 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">999 บาท</td>
+</tr>
+<tr style="background:#f8f9fc;">
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">Super Cool-G หุ้มรอบด้าน<br />หนา 50 มม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1x10 ม.<br />ปูได้ 10 ตร.ม.</td>
+<td style="padding:10px; border:1px solid #d0d7e3; color:#1a1a1a;">1,350 บาท</td>
+</tr>
+</tbody>
+</table>
+
+<p style="margin:0 0 0.75rem; font-size:14px; color:#666;">*ราคา ณ วันที่ 30.12.2026 ยังไม่รวม VAT 7%</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ข้อควรรู้ก่อนใช้ฉนวนใยแก้ว</strong>
+
+<ul style="list-style:disc; padding-left:1.5rem; margin:0.75rem 0;">
+<li style="margin:0.4rem 0;"><strong>เลี่ยงน้ำและความชื้น</strong> ไม่ควรติดตั้งในจุดที่โดนน้ำหรือความชื้นโดยตรง และเก็บม้วนในห่อที่ปิดสนิท ให้พ้นความชื้นและแสงแดด</li>
+<li style="margin:0.4rem 0;"><strong>ห้ามปูทับดาวน์ไลท์หรือแหล่งความร้อน</strong></li>
+<li style="margin:0.4rem 0;"><strong>ฟอยล์ฉีกขาดให้ปิดด้วยเทปอลูมิเนียมฟอยล์</strong> ติดตั้งเสร็จแล้วควรตรวจอีกรอบว่าไม่มีรอยขาด</li>
+<li style="margin:0.4rem 0;"><strong>ใส่ชุดป้องกันตอนทำงาน</strong> ถุงมือ เสื้อผ้ามิดชิด รองเท้าหุ้มส้น แว่นตานิรภัย และผ้าปิดจมูก</li>
+</ul>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">ดูฉนวนกันความร้อนหลังคา ขนาดและราคา</strong>
+
+<a href="/products/category/ฉนวนกันความร้อนใต้หลังคา" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d0d7e3; border-left:5px solid #1a73e8; background:#f8f9fc; border-radius:6px; padding:12px 16px; margin:16px 0; text-decoration:none; color:#1a1a1a;">
+  <img src="/products/ฉนวนหลังคา/scg-crb-g.webp" alt="ฉนวนกันความร้อนหลังคา SCG ปิดฟอยล์ 2 ด้าน CRB-G" style="width:96px; height:72px; object-fit:cover; border-radius:4px; flex-shrink:0; margin:0;">
+  <span style="flex:1; min-width:180px;"><strong style="display:block;">ฉนวนกันความร้อนใต้หลังคา SCG</strong><span style="font-size:14.5px; color:#666;">ใยแก้วปิดฟอยล์ 1 ด้าน / 2 ด้าน / หุ้มรอบด้าน หนา 25 และ 50 มม.</span></span>
+  <span style="background:#1a73e8; color:#fff; padding:8px 14px; border-radius:4px; font-size:16px; white-space:nowrap;">ดูสินค้า →</span>
+</a>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">คำถามที่พบบ่อย</strong>
+
+<p><strong>Q:</strong> ฉนวนใยแก้วอันตรายไหม?<br /><strong>A:</strong> ตอนติดตั้ง เส้นใยอาจทำให้คันหรือระคายเคืองได้ จึงควรใส่ชุดป้องกันครับ ถ้าโดนผิวให้ล้างด้วยน้ำอุ่น ถ้ามีอาการรุนแรงควรพบแพทย์</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> ฉนวนใยแก้วติดไฟไหม?<br /><strong>A:</strong> แคตตาล็อก SCG ระบุว่าเป็นวัสดุไม่ลามไฟ ทดสอบตามมาตรฐาน ASTM E84 และ BS476 ครับ แต่ยังห้ามปูทับดาวน์ไลท์หรือแหล่งความร้อน</p>
+<p>&nbsp;</p>
+<p><strong>Q:</strong> ช่วยลดเสียงฝนบนหลังคาเมทัลชีทได้ไหม?<br /><strong>A:</strong> ช่วยลดได้ครับ เพราะเนื้อใยแก้วมีรูพรุน ช่วยดูดซับเสียง แต่ไม่ได้ทำให้เงียบสนิท</p>
+
+<p>&nbsp;</p>
+
+<strong style="font-size:19px; display:block; margin:1.75rem 0 0.75rem;">สรุป</strong>
+
+<p style="margin:0 0 0.75rem;">ฉนวนกันความร้อนหลังคาเป็นหนึ่งในวัสดุสำคัญที่ไม่ควรมองข้าม โดยเฉพาะอาคารสาธารณะ เพราะช่วยประหยัดพลังงานและลดค่าแอร์ รวมถึงข้อดีที่คนไม่ค่อยพูดถึง คือช่วยลดเสียงฝนที่กระทบกับหลังคา ซึ่งมักเป็นปัญหาหลักของหลังคาเมทัลชีทครับ</p>
+
+<div style="background:#1a73e8; padding:20px 24px; border-radius:6px; margin-top:24px;">
+  <p style="color:#fff; font-weight:600; font-size:18px; margin:0 0 8px;">ไม่แน่ใจว่าหลังคาของคุณควรใช้รุ่นไหน?</p>
+  <p style="color:#fff; margin:0 0 12px;">ส่งขนาดหลังคามาทาง Line @kaistandard หรือโทร 02-415-3676 ทีมงานช่วยเลือกรุ่นและคิดจำนวนม้วนให้ครับ</p>
+  <a href="https://line.me/ti/p/@kaistandard" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#fff; color:#1a73e8; padding:10px 24px; border-radius:4px; text-decoration:none; font-weight:600; font-size:16px;">ติดต่อสอบถามได้เลย →</a>
+</div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ฉนวนใยแก้วอันตรายไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ตอนติดตั้ง เส้นใยอาจทำให้คันหรือระคายเคืองได้ จึงควรใส่ชุดป้องกันครับ ถ้าโดนผิวให้ล้างด้วยน้ำอุ่น ถ้ามีอาการรุนแรงควรพบแพทย์"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ฉนวนใยแก้วติดไฟไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "แคตตาล็อก SCG ระบุว่าเป็นวัสดุไม่ลามไฟ ทดสอบตามมาตรฐาน ASTM E84 และ BS476 ครับ แต่ยังห้ามปูทับดาวน์ไลท์หรือแหล่งความร้อน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ช่วยลดเสียงฝนบนหลังคาเมทัลชีทได้ไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ช่วยลดได้ครับ เพราะเนื้อใยแก้วมีรูพรุน ช่วยดูดซับเสียง แต่ไม่ได้ทำให้เงียบสนิท"
+      }
+    }
+  ]
+}
+<\/script>
+    `,
+  },
+
 ];
